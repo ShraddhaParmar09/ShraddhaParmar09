@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-labelledby="title desc">
+  <title id="title">Stellar Section Divider</title>
+  <desc id="desc">A transparent horizontal gradient divider with purple, blue, and pink constellation details and a subtle glowing central accent.</desc>
+  <defs>
+    <linearGradient id="lineGrad" x1="40" y1="0" x2="1160" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0.16" stop-color="#38BDF8" stop-opacity="0.58"/>
+      <stop offset="0.38" stop-color="#8B5CF6" stop-opacity="0.88"/>
+      <stop offset="0.5" stop-color="#F0ABFC" stop-opacity="1"/>
+      <stop offset="0.62" stop-color="#8B5CF6" stop-opacity="0.88"/>
+      <stop offset="0.84" stop-color="#38BDF8" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lineGlowGrad" x1="40" y1="0" x2="1160" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="0.5" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="0.75" stop-color="#F0ABFC" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F0ABFC" stop-opacity="0.45"/>
+      <stop offset="0.38" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="0.72" stop-color="#38BDF8" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="572" y1="35" x2="628" y2="35" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="0.5" stop-color="#F0ABFC" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="starCoreGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7FBFF"/>
+      <stop offset="0.5" stop-color="#F0ABFC"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <filter id="glow" x="0" y="0" width="1200" height="70" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="0" y="0" width="1200" height="70" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
+  </defs>
+
+  <!-- Subtle glowing horizontal base line -->
+  <rect x="40" y="33.5" width="1120" height="3" rx="1.5" fill="url(#lineGlowGrad)" filter="url(#softGlow)"/>
+  <rect x="40" y="34.25" width="522" height="1.5" rx="0.75" fill="url(#lineGrad)"/>
+  <rect x="638" y="34.25" width="522" height="1.5" rx="0.75" fill="url(#lineGrad)"/>
+
+  <!-- Delicate left and right constellation paths -->
+  <g stroke="#B8DEFF" stroke-width="0.9" fill="none" opacity="0.38" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M158 49 L206 23 L254 44 L305 18"/>
+    <path d="M895 52 L946 21 L994 46 L1044 19"/>
+  </g>
+
+  <!-- Constellation nodes -->
+  <g filter="url(#glow)">
+    <circle cx="158" cy="49" r="1.5" fill="#DCEFFF"/>
+    <circle cx="206" cy="23" r="1.8" fill="#38BDF8"/>
+    <circle cx="254" cy="44" r="1.4" fill="#DCEFFF"/>
+    <circle cx="305" cy="18" r="1.7" fill="#F0ABFC"/>
+
+    <circle cx="895" cy="52" r="1.5" fill="#DCEFFF"/>
+    <circle cx="946" cy="21" r="1.8" fill="#8B5CF6"/>
+    <circle cx="994" cy="46" r="1.4" fill="#DCEFFF"/>
+    <circle cx="1044" cy="19" r="1.7" fill="#38BDF8"/>
+  </g>
+
+  <!-- Restrained star field -->
+  <g>
+    <circle cx="96" cy="27" r="1" fill="#38BDF8" opacity="0.62"/>
+    <circle cx="128" cy="48" r="0.85" fill="#D9CCFF" opacity="0.55"/>
+    <circle cx="282" cy="53" r="1.05" fill="#8B5CF6" opacity="0.58"/>
+    <circle cx="372" cy="22" r="1.15" fill="#DCEFFF" opacity="0.65"/>
+    <circle cx="436" cy="47" r="0.9" fill="#F0ABFC" opacity="0.6"/>
+    <circle cx="496" cy="20" r="1.1" fill="#38BDF8" opacity="0.68"/>
+    <circle cx="534" cy="49" r="0.85" fill="#DCEFFF" opacity="0.52"/>
+
+    <circle cx="666" cy="21" r="0.85" fill="#DCEFFF" opacity="0.52"/>
+    <circle cx="704" cy="50" r="1.1" fill="#F0ABFC" opacity="0.68"/>
+    <circle cx="764" cy="23" r="0.9" fill="#38BDF8" opacity="0.6"/>
+    <circle cx="828" cy="48" r="1.15" fill="#DCEFFF" opacity="0.65"/>
+    <circle cx="918" cy="17" r="1.05" fill="#8B5CF6" opacity="0.58"/>
+    <circle cx="1072" cy="49" r="0.85" fill="#D9CCFF" opacity="0.55"/>
+    <circle cx="1104" cy="28" r="1" fill="#F0ABFC" opacity="0.62"/>
+  </g>
+
+  <!-- Delicate four-point accent stars -->
+  <g fill="#DCEFFF" opacity="0.78">
+    <path d="M402 45 L403.1 48.9 L407 50 L403.1 51.1 L402 55 L400.9 51.1 L397 50 L400.9 48.9 Z"/>
+    <path d="M798 15 L799.1 18.9 L803 20 L799.1 21.1 L798 25 L796.9 21.1 L793 20 L796.9 18.9 Z"/>
+  </g>
+
+  <!-- Subtle glowing central accent -->
+  <ellipse cx="600" cy="35" rx="72" ry="23" fill="url(#centerGlow)"/>
+  <g fill="none" stroke-linecap="round">
+    <ellipse cx="600" cy="35" rx="31" ry="10.5" transform="rotate(14 600 35)" stroke="#8B5CF6" stroke-width="0.9" opacity="0.38"/>
+    <ellipse cx="600" cy="35" rx="25" ry="8.5" transform="rotate(-14 600 35)" stroke="url(#ringGrad)" stroke-width="1.2" opacity="0.85"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="562" cy="35" r="1.7" fill="#38BDF8" opacity="0.9"/>
+    <circle cx="638" cy="35" r="1.7" fill="#F0ABFC" opacity="0.9"/>
+    <circle cx="575.7" cy="41" r="1.9" fill="#38BDF8" opacity="0.88"/>
+    <circle cx="624.3" cy="29" r="1.9" fill="#F0ABFC" opacity="0.88"/>
+    <path d="M600 22 L602.8 32.2 L613 35 L602.8 37.8 L600 48 L597.2 37.8 L587 35 L597.2 32.2 Z" fill="url(#starCoreGrad)"/>
+  </g>
+  <circle cx="600" cy="35" r="2" fill="#F7FBFF" opacity="0.95"/>
+</svg>

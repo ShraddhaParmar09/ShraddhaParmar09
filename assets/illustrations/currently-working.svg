@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="245" viewBox="0 0 880 245" role="img" aria-labelledby="cw-title cw-desc">
+  <title id="cw-title">Currently Working Dashboard</title>
+  <desc id="cw-desc">Compact dashboard highlighting Shraddha Parmar's active AI and ML projects and learning interests.</desc>
+  <defs>
+    <linearGradient id="cwBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071226"/>
+      <stop offset="0.5" stop-color="#0B1430"/>
+      <stop offset="1" stop-color="#130B2E"/>
+    </linearGradient>
+    <linearGradient id="cwBorder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#8B5CF6" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#F0ABFC" stop-opacity="0.5"/>
+    </linearGradient>
+    <radialGradient id="cwGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#0B1430" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="1" y="1" width="878" height="243" rx="16" fill="url(#cwBg)" stroke="url(#cwBorder)" stroke-width="1.4"/>
+  <ellipse cx="440" cy="122" rx="320" ry="110" fill="url(#cwGlow)"/>
+
+  <!-- Header row -->
+  <text x="28" y="34" fill="#38BDF8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.8">CURRENTLY WORKING</text>
+  <g transform="translate(658 17)">
+    <rect width="194" height="24" rx="12" fill="#0F1C42" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="15" cy="12" r="3.5" fill="#38BDF8"/>
+    <text x="27" y="16" fill="#DCE9F7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500">Active Projects &amp; Focus</text>
+  </g>
+  <line x1="28" y1="48" x2="852" y2="48" stroke="#A8C7E8" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- Card 1: OSV5M -->
+  <g transform="translate(28 66)">
+    <rect width="262" height="154" rx="12" fill="#0D193B" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="16" y="16" width="116" height="22" rx="11" fill="#8B5CF6" fill-opacity="0.18"/>
+    <circle cx="28" cy="27" r="3.2" fill="#8B5CF6"/>
+    <text x="38" y="31" fill="#D9CCFF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.5">ACTIVE PROJECT</text>
+    <text x="16" y="62" fill="#F7FBFF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">OSV5M Location</text>
+    <text x="16" y="83" fill="#F7FBFF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">Image Classifier</text>
+    <text x="16" y="110" fill="#B8D4F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13">ResNet18 · PyTorch · FastAPI</text>
+    <text x="16" y="133" fill="#A8C7E8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5">81.73% pilot validation accuracy</text>
+  </g>
+
+  <!-- Card 2: DocuMind AI -->
+  <g transform="translate(309 66)">
+    <rect width="262" height="154" rx="12" fill="#0D193B" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="16" y="16" width="116" height="22" rx="11" fill="#38BDF8" fill-opacity="0.16"/>
+    <circle cx="28" cy="27" r="3.2" fill="#38BDF8"/>
+    <text x="38" y="31" fill="#B5E8FF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.5">ACTIVE PROJECT</text>
+    <text x="16" y="62" fill="#F7FBFF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">DocuMind AI</text>
+    <text x="16" y="83" fill="#DCE9F7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600">Grounded RAG System</text>
+    <text x="16" y="110" fill="#B8D4F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13">ChromaDB · Ollama · Streamlit</text>
+    <text x="16" y="133" fill="#A8C7E8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5">Quote verification &amp; eval suite</text>
+  </g>
+
+  <!-- Card 3: Core Interests -->
+  <g transform="translate(590 66)">
+    <rect width="262" height="154" rx="12" fill="#0D193B" fill-opacity="0.88" stroke="#F0ABFC" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="16" y="16" width="128" height="22" rx="11" fill="#F0ABFC" fill-opacity="0.15"/>
+    <circle cx="28" cy="27" r="3.2" fill="#F0ABFC"/>
+    <text x="38" y="31" fill="#F8D7FE" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.5">CORE INTERESTS</text>
+    <text x="16" y="62" fill="#F7FBFF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">AI / ML &amp; Systems</text>
+    <text x="16" y="88" fill="#DCE9F7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5">• Computer Vision &amp; Edge AI</text>
+    <text x="16" y="111" fill="#DCE9F7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5">• RAG Pipelines &amp; LLMs</text>
+    <text x="16" y="134" fill="#DCE9F7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5">• AI Agents &amp; MLOps</text>
+  </g>
+</svg>

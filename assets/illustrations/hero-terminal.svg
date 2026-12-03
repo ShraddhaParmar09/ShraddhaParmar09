@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" role="img" aria-labelledby="term-title term-desc">
+  <title id="term-title">Shraddha Parmar Terminal Introduction</title>
+  <desc id="term-desc">Terminal-styled introduction for Shraddha Parmar, AI and ML Engineer based in Ahmedabad, Gujarat.</desc>
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071226"/>
+      <stop offset="0.55" stop-color="#0B1430"/>
+      <stop offset="1" stop-color="#130B2E"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#8B5CF6" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#F0ABFC" stop-opacity="0.5"/>
+    </linearGradient>
+    <radialGradient id="termGlowLeft" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#071226" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="termGlowRight" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#130B2E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Card base -->
+  <rect x="1" y="1" width="878" height="268" rx="16" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.5"/>
+
+  <!-- Subtle ambient corner washes -->
+  <ellipse cx="140" cy="70" rx="190" ry="110" fill="url(#termGlowLeft)"/>
+  <ellipse cx="750" cy="210" rx="210" ry="120" fill="url(#termGlowRight)"/>
+
+  <!-- Decorative subtle dots & 4-point accents -->
+  <g fill="#F7FBFF">
+    <circle cx="826" cy="64" r="1.3" opacity="0.65"/>
+    <circle cx="848" cy="96" r="1" opacity="0.48"/>
+    <circle cx="802" cy="232" r="1.2" opacity="0.55"/>
+    <circle cx="52" cy="242" r="1" opacity="0.42"/>
+  </g>
+  <path d="M844 214 L845.3 218.7 L850 220 L845.3 221.3 L844 226 L842.7 221.3 L838 220 L842.7 218.7 Z" fill="#F0ABFC" opacity="0.65"/>
+
+  <!-- Title bar -->
+  <path d="M1 17 A16 16 0 0 1 17 1 H863 A16 16 0 0 1 879 17 V44 H1 Z" fill="#0A1736" opacity="0.9"/>
+  <line x1="1" y1="44" x2="879" y2="44" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- Window controls -->
+  <circle cx="26" cy="22.5" r="5.5" fill="#F0ABFC"/>
+  <circle cx="46" cy="22.5" r="5.5" fill="#8B5CF6"/>
+  <circle cx="66" cy="22.5" r="5.5" fill="#38BDF8"/>
+
+  <text x="440" y="27" text-anchor="middle" fill="#A8C7E8" font-family="Consolas, 'Courier New', ui-monospace, monospace" font-size="13.5" letter-spacing="0.4">shraddha@ai-ml: ~/profile</text>
+
+  <rect x="738" y="11" width="122" height="23" rx="11.5" fill="#8B5CF6" fill-opacity="0.16" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="799" y="26.5" text-anchor="middle" fill="#DCE9F7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.6">AI / ML ENGINEER</text>
+
+  <!-- Terminal lines -->
+  <g font-family="Consolas, 'Courier New', ui-monospace, monospace" font-size="15.5">
+    <!-- Line 1: command -->
+    <text x="30" y="78" fill="#F0ABFC" font-weight="700">$</text>
+    <text x="48" y="78" fill="#38BDF8">whoami</text>
+    <text x="30" y="103" fill="#F7FBFF" font-weight="600">&gt; Shraddha Parmar</text>
+    <text x="206" y="103" fill="#DCE9F7">— AI / ML Engineer · Ahmedabad, Gujarat</text>
+
+    <!-- Line 2: focus -->
+    <text x="30" y="138" fill="#F0ABFC" font-weight="700">$</text>
+    <text x="48" y="138" fill="#38BDF8">cat focus.txt</text>
+    <text x="30" y="163" fill="#DCE9F7">&gt; Building practical AI systems across Computer Vision, RAG &amp; LLMs, and Edge AI.</text>
+    <text x="30" y="187" fill="#B8D4F0">&gt; Background: ISRO — Space Applications Centre · Convasys Technologies · InfoLabz</text>
+
+    <!-- Line 3: status -->
+    <text x="30" y="222" fill="#F0ABFC" font-weight="700">$</text>
+    <text x="48" y="222" fill="#38BDF8">status --active</text>
+    <circle cx="38" cy="243" r="4.5" fill="#38BDF8"/>
+    <text x="52" y="248" fill="#F7FBFF">Building OSV5M Location Classifier &amp; DocuMind AI · Exploring AI Agents</text>
+  </g>
+</svg>
