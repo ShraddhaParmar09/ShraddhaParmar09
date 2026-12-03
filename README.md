@@ -198,7 +198,7 @@
       <img src="assets/illustrations/link-github.svg" alt="GitHub: ShraddhaParmar09" width="210" />
     </a>
     &nbsp;
-    <a href="https://www.linkedin.com/in/shraddha-parmar-93cc96243/">
+    <a href="https://www.linkedin.com/in/shraddhaa-parmar/">
       <img src="assets/illustrations/link-linkedin.svg" alt="LinkedIn: Shraddha Parmar" width="210" />
     </a>
     &nbsp;
@@ -209,7 +209,7 @@
   <p>
     <sub>
       <a href="https://github.com/ShraddhaParmar09">GitHub</a> ·
-      <a href="https://www.linkedin.com/in/shraddha-parmar-93cc96243/">LinkedIn</a> ·
+      <a href="https://www.linkedin.com/in/shraddhaa-parmar/">LinkedIn</a> ·
       <a href="mailto:shraddhaparmar2709@gmail.com">shraddhaparmar2709@gmail.com</a>
     </sub>
   </p>
