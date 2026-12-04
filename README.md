@@ -214,9 +214,9 @@
 ## GitHub Statistics
 
 <div align="center">
-  <p>
-    <em>Contribution activity is tracked directly on GitHub. Automated custom contribution artwork is planned for the next stage via the GitHub GraphQL API.</em>
-  </p>
+  <a href="https://github.com/ShraddhaParmar09">
+    <img src="assets/illustrations/contribution-art.svg" alt="GitHub contribution activity calendar for ShraddhaParmar09" width="100%" />
+  </a>
   <p>
     <a href="https://github.com/ShraddhaParmar09"><strong>GitHub Profile</strong></a> &nbsp;·&nbsp;
     <a href="https://github.com/ShraddhaParmar09?tab=repositories"><strong>Repositories</strong></a> &nbsp;·&nbsp;
