@@ -1,22 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250" role="img" aria-labelledby="cd-title cd-desc">
-  <title id="cd-title">Nature &amp; Telemetry Constellation</title>
-  <desc id="cd-desc">Minimalist wireframe terrain and star-node constellation in gold, cyan, and emerald on a transparent background.</desc>
+  <title id="cd-title">Animated Exploration Constellation</title>
+  <desc id="cd-desc">Cosmic periwinkle and cyan constellation with rotating HUD target ring and pulsing nodes.</desc>
   <defs>
-    <radialGradient id="cdGold" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#F5C451" stop-opacity="0.26"/>
-      <stop offset="1" stop-color="#050811" stop-opacity="0"/>
+    <radialGradient id="cdGlowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#818CF8" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#0E0F29" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="cdCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#050811" stop-opacity="0"/>
+    <radialGradient id="cdGlowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#0E0F29" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="cdLine" x1="56" y1="168" x2="346" y2="108" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.68"/>
-      <stop offset="0.5" stop-color="#F5C451" stop-opacity="0.82"/>
-      <stop offset="1" stop-color="#34D399" stop-opacity="0.72"/>
-    </linearGradient>
-    <filter id="cdGlow" x="0" y="0" width="400" height="250" filterUnits="userSpaceOnUse">
-      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+    <filter id="cdFilt" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -24,34 +19,37 @@
     </filter>
   </defs>
 
-  <ellipse cx="196" cy="112" rx="92" ry="60" fill="url(#cdGold)"/>
-  <ellipse cx="102" cy="146" rx="64" ry="44" fill="url(#cdCyan)"/>
+  <rect x="1" y="1" width="398" height="248" rx="20" fill="#0B0D24" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.3"/>
+  <ellipse cx="196" cy="118" rx="110" ry="70" fill="url(#cdGlowA)"/>
+  <ellipse cx="110" cy="148" rx="70" ry="48" fill="url(#cdGlowB)"/>
 
-  <!-- Subtle wireframe ridge & botanical triangulation -->
-  <g stroke="#34D399" stroke-width="0.8" fill="none" opacity="0.36" stroke-linecap="round">
+  <g stroke="#818CF8" stroke-opacity="0.4" stroke-width="1" fill="none">
+    <path d="M56 168 L104 134 L146 154 L196 112 L248 138 L298 86 L346 108"/>
     <path d="M104 134 L126 76 L196 112"/>
-    <path d="M146 154 L126 76"/>
     <path d="M248 138 L268 192 L328 174 L298 86"/>
-    <path d="M56 196 L112 182 L170 202 L232 178 L292 198 L346 184" stroke="#38BDF8" stroke-opacity="0.25" stroke-dasharray="2.5 3"/>
   </g>
 
-  <path d="M56 168 L104 134 L146 154 L196 112 L248 138 L298 86 L346 108" fill="none" stroke="url(#cdLine)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <circle cx="196" cy="112" r="16" fill="none" stroke="#F5C451" stroke-width="0.9" stroke-dasharray="2.5 3.5" opacity="0.55"/>
-  <circle cx="196" cy="112" r="7" fill="#09132B" fill-opacity="0.75" stroke="#38BDF8" stroke-width="0.9"/>
-
-  <g filter="url(#cdGlow)">
-    <circle cx="56" cy="168" r="2.2" fill="#38BDF8"/>
-    <circle cx="104" cy="134" r="2.7" fill="#F5C451"/>
-    <circle cx="126" cy="76" r="2.2" fill="#34D399"/>
-    <circle cx="146" cy="154" r="2.1" fill="#38BDF8"/>
-    <circle cx="248" cy="138" r="2.5" fill="#F5C451"/>
-    <circle cx="268" cy="192" r="2.1" fill="#34D399"/>
-    <circle cx="328" cy="174" r="2.3" fill="#38BDF8"/>
-    <circle cx="346" cy="108" r="2.2" fill="#34D399"/>
-
-    <path d="M196 101 L198.2 109.8 L207 112 L198.2 114.2 L196 123 L193.8 114.2 L185 112 L193.8 109.8 Z" fill="#F5C451"/>
-    <path d="M298 78 L299.6 84.4 L306 86 L299.6 87.6 L298 94 L296.4 87.6 L290 86 L296.4 84.4 Z" fill="#34D399"/>
+  <!-- Rotating HUD Target Ring -->
+  <g transform="translate(196 112)" fill="none">
+    <circle r="24" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.2" stroke-dasharray="10 5">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="15" stroke="#FB923C" stroke-opacity="0.6" stroke-width="1" stroke-dasharray="4 4">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="9s" repeatCount="indefinite"/>
+    </circle>
   </g>
-  <circle cx="196" cy="112" r="2" fill="#FFFBEB"/>
+
+  <g filter="url(#cdFilt)">
+    <circle cx="56" cy="168" r="3" fill="#22D3EE"/>
+    <circle cx="104" cy="134" r="3.5" fill="#FB923C"/>
+    <circle cx="126" cy="76" r="3" fill="#34D399"/>
+    <circle cx="146" cy="154" r="3" fill="#22D3EE"/>
+    <circle cx="196" cy="112" r="5" fill="#F8FAFC">
+      <animate attributeName="r" values="4;6;4" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="248" cy="138" r="3.5" fill="#FB923C"/>
+    <circle cx="268" cy="192" r="3" fill="#34D399"/>
+    <circle cx="328" cy="174" r="3.2" fill="#22D3EE"/>
+    <circle cx="346" cy="108" r="3" fill="#A5B4FC"/>
+  </g>
 </svg>

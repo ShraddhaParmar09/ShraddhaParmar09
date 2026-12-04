@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="500" viewBox="0 0 1160 500" role="img" aria-labelledby="shb-title shb-desc">
+  <title id="shb-title">Animated AI / ML Bento HUD &amp; Tech Stack</title>
+  <desc id="shb-desc">Six chamfered sci-fi HUD bento cards with rotating circular reticles, animated equalizer bars, and pulsing status indicators across Computer Vision, Generative AI, LLMs, Edge AI, Data Systems, and Currently Exploring.</desc>
+  <defs>
+    <linearGradient id="shbBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E0F29"/>
+      <stop offset="0.55" stop-color="#191746"/>
+      <stop offset="1" stop-color="#282468"/>
+    </linearGradient>
+    <linearGradient id="shbCardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0D24"/>
+      <stop offset="1" stop-color="#141338"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="barOrange" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="barEmerald" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <filter id="shbGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="1158" height="498" rx="24" fill="url(#shbBg)" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Top HUD Telemetry Header -->
+  <g font-family="ui-monospace, Menlo, Consolas, monospace">
+    <circle cx="38" cy="34" r="5" fill="#22D3EE" filter="url(#shbGlow)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="54" y="38" fill="#22D3EE" font-size="12" font-weight="700" letter-spacing="2">SKILL_MODULES // APPLIED · LEARNING · EXPLORING</text>
+
+    <!-- Animated DATA 02 Slanted Equalizer (Ref 2 srmodernhud) -->
+    <g transform="translate(950 26)">
+      <polygon points="0,14 8,0 16,0 8,14" fill="#22D3EE">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" begin="0s" repeatCount="indefinite"/>
+      </polygon>
+      <polygon points="14,14 22,0 30,0 22,14" fill="#22D3EE">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" begin="0.2s" repeatCount="indefinite"/>
+      </polygon>
+      <polygon points="28,14 36,0 44,0 36,14" fill="#818CF8">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" begin="0.4s" repeatCount="indefinite"/>
+      </polygon>
+      <polygon points="42,14 50,0 58,0 50,14" fill="#818CF8">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" begin="0.6s" repeatCount="indefinite"/>
+      </polygon>
+      <polygon points="56,14 64,0 72,0 64,14" fill="#FB923C">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" begin="0.8s" repeatCount="indefinite"/>
+      </polygon>
+      <text x="82" y="11" fill="#A5B4FC" font-size="11" font-weight="700">DATA 02</text>
+    </g>
+    <line x1="28" y1="56" x2="1132" y2="56" stroke="#818CF8" stroke-opacity="0.3" stroke-width="1"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- ROW 1: 3 CHAMFERED HUD BENTO CARDS (y=76..268)                        -->
+  <!-- ===================================================================== -->
+  <!-- Card 1: Computer Vision & DL -->
+  <g transform="translate(28 76)">
+    <path d="M16 0 H334 L352 18 V174 L334 192 H16 L0 176 V16 Z" fill="url(#shbCardBg)" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.3"/>
+    <path d="M0 32 V16 L16 0 H48" fill="none" stroke="#22D3EE" stroke-width="2.5"/>
+
+    <!-- Rotating Circular HUD Emblem (Ref 3) -->
+    <g transform="translate(306 46)" fill="none">
+      <circle r="22" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1.4" stroke-dasharray="12 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="14" stroke="#818CF8" stroke-opacity="0.8" stroke-width="1.2" stroke-dasharray="6 4">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="10s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4" fill="#22D3EE" filter="url(#shbGlow)"/>
+    </g>
+
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <text x="20" y="34" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">01 // APPLIED</text>
+      <text x="20" y="60" fill="#F8FAFC" font-size="18" font-weight="700">Computer Vision &amp; DL</text>
+      <text x="20" y="92" fill="#CBD5E1" font-size="13.5">PyTorch · TensorFlow · scikit-learn</text>
+      <text x="20" y="114" fill="#A5B4FC" font-size="13.5">YOLO · ResNet18</text>
+      <rect x="20" y="148" width="312" height="6" rx="3" fill="#1E1B4B"/>
+      <rect x="20" y="148" width="286" height="6" rx="3" fill="url(#barCyan)">
+        <animate attributeName="opacity" values="0.75;1;0.75" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="20" y="175" fill="#94A3B8" font-size="11">Production &amp; published research pipelines</text>
+    </g>
+  </g>
+
+  <!-- Card 2: Generative AI & RAG -->
+  <g transform="translate(404 76)">
+    <path d="M16 0 H334 L352 18 V174 L334 192 H16 L0 176 V16 Z" fill="url(#shbCardBg)" stroke="#818CF8" stroke-opacity="0.6" stroke-width="1.3"/>
+    <path d="M0 32 V16 L16 0 H48" fill="none" stroke="#818CF8" stroke-width="2.5"/>
+
+    <g transform="translate(306 46)" fill="none">
+      <circle r="22" stroke="#818CF8" stroke-opacity="0.7" stroke-width="1.4" stroke-dasharray="14 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="13" stroke="#22D3EE" stroke-opacity="0.75" stroke-width="1.2" stroke-dasharray="4 5">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="11s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4" fill="#A5B4FC" filter="url(#shbGlow)"/>
+    </g>
+
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <text x="20" y="34" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">02 // HANDS-ON + APPLIED</text>
+      <text x="20" y="60" fill="#F8FAFC" font-size="18" font-weight="700">Generative AI &amp; RAG</text>
+      <text x="20" y="92" fill="#CBD5E1" font-size="13.5">RAG · Embeddings · ChromaDB</text>
+      <text x="20" y="114" fill="#A5F3FC" font-size="13.5">Ollama · Llama · Qwen</text>
+      <rect x="20" y="148" width="312" height="6" rx="3" fill="#1E1B4B"/>
+      <rect x="20" y="148" width="268" height="6" rx="3" fill="url(#barCyan)">
+        <animate attributeName="opacity" values="0.75;1;0.75" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="20" y="175" fill="#94A3B8" font-size="11">Grounded verification &amp; local inference</text>
+    </g>
+  </g>
+
+  <!-- Card 3: Edge & Embedded AI -->
+  <g transform="translate(780 76)">
+    <path d="M16 0 H334 L352 18 V174 L334 192 H16 L0 176 V16 Z" fill="url(#shbCardBg)" stroke="#FB923C" stroke-opacity="0.58" stroke-width="1.3"/>
+    <path d="M0 32 V16 L16 0 H48" fill="none" stroke="#FB923C" stroke-width="2.5"/>
+
+    <g transform="translate(306 46)" fill="none">
+      <circle r="22" stroke="#FB923C" stroke-opacity="0.7" stroke-width="1.4" stroke-dasharray="10 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="13" stroke="#22D3EE" stroke-opacity="0.75" stroke-width="1.2">
+        <animate attributeName="r" values="10;15;10" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4" fill="#FB923C" filter="url(#shbGlow)"/>
+    </g>
+
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <text x="20" y="34" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">03 // APPLIED</text>
+      <text x="20" y="60" fill="#F8FAFC" font-size="18" font-weight="700">Edge &amp; Speech AI</text>
+      <text x="20" y="92" fill="#CBD5E1" font-size="13.5">NVIDIA Jetson · Hailo · RTX GPUs</text>
+      <text x="20" y="114" fill="#FED7AA" font-size="13.5">Quantization · Pruning · Speech DL</text>
+      <rect x="20" y="148" width="312" height="6" rx="3" fill="#1E1B4B"/>
+      <rect x="20" y="148" width="276" height="6" rx="3" fill="url(#barOrange)">
+        <animate attributeName="opacity" values="0.75;1;0.75" dur="2.8s" repeatCount="indefinite"/>
+      </rect>
+      <text x="20" y="175" fill="#94A3B8" font-size="11">ISRO Gaganyaan &amp; LOFT edge pipelines</text>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- ROW 2: 3 CHAMFERED HUD BENTO CARDS (y=286..478)                       -->
+  <!-- ===================================================================== -->
+  <!-- Card 4: Languages & Data -->
+  <g transform="translate(28 286)">
+    <path d="M16 0 H334 L352 18 V174 L334 192 H16 L0 176 V16 Z" fill="url(#shbCardBg)" stroke="#22D3EE" stroke-opacity="0.48" stroke-width="1.3"/>
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <text x="20" y="34" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">04 // CORE &amp; DATA</text>
+      <text x="20" y="60" fill="#F8FAFC" font-size="18" font-weight="700">Languages &amp; Storage</text>
+      <text x="20" y="92" fill="#CBD5E1" font-size="13.5">Python · SQL · PostgreSQL · SQLite</text>
+      <text x="20" y="114" fill="#A5F3FC" font-size="13.5">ChromaDB · Django ORM</text>
+      <rect x="20" y="148" width="312" height="6" rx="3" fill="#1E1B4B"/>
+      <rect x="20" y="148" width="292" height="6" rx="3" fill="url(#barCyan)"/>
+      <text x="20" y="175" fill="#94A3B8" font-size="11">Relational &amp; vector data workflows</text>
+    </g>
+  </g>
+
+  <!-- Card 5: APIs & Infrastructure -->
+  <g transform="translate(404 286)">
+    <path d="M16 0 H334 L352 18 V174 L334 192 H16 L0 176 V16 Z" fill="url(#shbCardBg)" stroke="#818CF8" stroke-opacity="0.52" stroke-width="1.3"/>
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <text x="20" y="34" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">05 // SYSTEMS</text>
+      <text x="20" y="60" fill="#F8FAFC" font-size="18" font-weight="700">APIs &amp; Infrastructure</text>
+      <text x="20" y="92" fill="#CBD5E1" font-size="13.5">FastAPI · Django · REST APIs</text>
+      <text x="20" y="114" fill="#E0E7FF" font-size="13.5">MQTT · Docker · Streamlit</text>
+      <rect x="20" y="148" width="312" height="6" rx="3" fill="#1E1B4B"/>
+      <rect x="20" y="148" width="260" height="6" rx="3" fill="url(#barCyan)"/>
+      <text x="20" y="175" fill="#94A3B8" font-size="11">Service endpoints &amp; IoT messaging</text>
+    </g>
+  </g>
+
+  <!-- Card 6: Currently Exploring & Dev Tools (Git) -->
+  <g transform="translate(780 286)">
+    <path d="M16 0 H334 L352 18 V174 L334 192 H16 L0 176 V16 Z" fill="url(#shbCardBg)" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.3"/>
+    <g transform="translate(306 46)" fill="none">
+      <circle r="20" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.3" stroke-dasharray="4 4">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4" fill="#34D399" filter="url(#shbGlow)"/>
+    </g>
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <text x="20" y="34" fill="#6EE7B7" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">06 // EXPLORING &amp; TOOLS</text>
+      <text x="20" y="60" fill="#F8FAFC" font-size="18" font-weight="700">Agents &amp; Dev Tools</text>
+      <text x="20" y="92" fill="#CBD5E1" font-size="13.5">AI Agents · Advanced RAG · Agentic</text>
+      <text x="20" y="114" fill="#A7F3D0" font-size="13.5">Development Tools: Git (Version Control)</text>
+      <rect x="20" y="148" width="312" height="6" rx="3" fill="#1E1B4B"/>
+      <rect x="20" y="148" width="210" height="6" rx="3" fill="url(#barEmerald)"/>
+      <text x="20" y="175" fill="#94A3B8" font-size="11">Ongoing R&amp;D + version control</text>
+    </g>
+  </g>
+</svg>

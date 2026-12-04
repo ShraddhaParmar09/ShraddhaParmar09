@@ -1,29 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="dm-title dm-desc">
-  <title id="dm-title">DocuMind AI — Illuminated Knowledge Prism</title>
-  <desc id="dm-desc">Artistic dark-academia and botanical illustration where illuminated manuscript pages and organic fern silhouettes dissolve into golden and cyan light threads converging through a crystal prism into a verified beam of starlight.</desc>
+  <title id="dm-title">DocuMind AI — Animated Grounded RAG HUD</title>
+  <desc id="dm-desc">Animated sci-fi bento HUD illustration showing TXT and PDF chunks flowing as live light packets through ChromaDB retrieval and Ollama qwen2.5:3b into deterministic quote and entailment verification.</desc>
   <defs>
-    <linearGradient id="dmArtBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#04070F"/>
-      <stop offset="0.52" stop-color="#08132B"/>
-      <stop offset="1" stop-color="#0B1938"/>
+    <linearGradient id="dmBentoBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E0F29"/>
+      <stop offset="0.55" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#3730A3"/>
     </linearGradient>
-    <radialGradient id="dmPrismGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#F5C451" stop-opacity="0.45"/>
-      <stop offset="0.4" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#08132B" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="dmPrismBody" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.35"/>
-      <stop offset="0.5" stop-color="#0E2A5C" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#F5C451" stop-opacity="0.4"/>
-    </linearGradient>
-    <linearGradient id="dmBeam" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFFBEB" stop-opacity="0.95"/>
-      <stop offset="0.45" stop-color="#F5C451" stop-opacity="0.88"/>
-      <stop offset="1" stop-color="#F5C451" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="dmArtGlow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+    <filter id="dmGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -31,79 +16,95 @@
     </filter>
   </defs>
 
-  <rect x="1" y="1" width="598" height="358" rx="18" fill="url(#dmArtBg)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+  <path d="M18 2 H580 L598 20 V340 L580 358 H18 L2 342 V18 Z" fill="url(#dmBentoBg)" stroke="#818CF8" stroke-opacity="0.65" stroke-width="1.5"/>
+  <path d="M2 42 V18 L18 2 H54" fill="none" stroke="#818CF8" stroke-width="3"/>
+  <path d="M598 318 V340 L580 358 H544" fill="none" stroke="#22D3EE" stroke-width="2.6"/>
 
-  <!-- Subtle Starry Swirls & Astrolabe Rings behind Prism -->
-  <ellipse cx="326" cy="172" rx="145" ry="125" fill="url(#dmPrismGlow)"/>
-  <g fill="none">
-    <circle cx="326" cy="172" r="96" stroke="#F5C451" stroke-opacity="0.2" stroke-width="0.9"/>
-    <circle cx="326" cy="172" r="122" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="0.9" stroke-dasharray="3 5"/>
-    <path d="M20 72 C140 24 235 110 340 58 C430 14 505 78 585 44" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="28" cy="26" r="4" fill="#818CF8">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="40" y="30" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">PROJECT 02 // DOCUMIND AI</text>
+  <text x="574" y="30" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">FAIL-CLOSED RAG</text>
+  <line x1="22" y1="42" x2="578" y2="42" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- Left: Floating TXT/PDF Chunks -->
+  <rect x="22" y="56" width="160" height="278" rx="18" fill="#0B0D24" fill-opacity="0.88" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="38" y="80" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="700">INGEST · CHUNK</text>
+
+  <g transform="translate(38 96)">
+    <rect width="58" height="72" rx="10" fill="#17163B" stroke="#818CF8" stroke-width="1.2"/>
+    <text x="12" y="22" fill="#A5B4FC" font-family="Inter, sans-serif" font-size="10" font-weight="700">TXT</text>
+    <line x1="12" y1="36" x2="46" y2="36" stroke="#6366F1" stroke-width="2" stroke-linecap="round"/>
+    <line x1="12" y1="48" x2="40" y2="48" stroke="#6366F1" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(88 108)">
+    <rect width="66" height="78" rx="10" fill="#1E1B4B" stroke="#22D3EE" stroke-width="1.3"/>
+    <text x="12" y="22" fill="#22D3EE" font-family="Inter, sans-serif" font-size="10" font-weight="700">PDF</text>
+    <line x1="12" y1="36" x2="54" y2="36" stroke="#A5F3FC" stroke-width="2" stroke-linecap="round"/>
+    <line x1="12" y1="48" x2="46" y2="48" stroke="#FB923C" stroke-width="2" stroke-linecap="round"/>
+    <line x1="12" y1="60" x2="50" y2="60" stroke="#A5F3FC" stroke-width="2" stroke-linecap="round"/>
   </g>
 
-  <!-- Botanical Fern / Cypress Accent (Nature element bottom-left, clear of caption) -->
-  <g fill="none" stroke="#34D399" stroke-opacity="0.52" stroke-linecap="round">
-    <path d="M54 316 Q76 254 112 204" stroke-width="1.6"/>
-    <path d="M64 286 Q44 276 36 262 M68 272 Q90 266 102 254 M78 254 Q58 242 50 228 M86 236 Q108 230 120 218 M98 220 Q80 208 76 196" stroke-width="1.2"/>
+  <g transform="translate(36 206)" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="700">
+    <rect x="0" y="0" width="132" height="28" rx="8" fill="#17163B" stroke="#22D3EE" stroke-width="1.1"/>
+    <text x="14" y="18" fill="#A5F3FC">E1 · Chunk</text>
+    <rect x="0" y="36" width="132" height="28" rx="8" fill="#17163B" stroke="#818CF8" stroke-width="1.1"/>
+    <text x="14" y="54" fill="#E0E7FF">E2 · Chunk</text>
+    <rect x="0" y="72" width="132" height="28" rx="8" fill="#17163B" stroke="#34D399" stroke-width="1.1"/>
+    <text x="14" y="90" fill="#A7F3D0">E3 · Chunk</text>
   </g>
 
-  <!-- Illuminated Floating Manuscript Pages (Left) -->
-  <g transform="translate(56 84) rotate(-8)">
-    <path d="M0 6 Q0 0 6 0 H68 L84 16 V112 Q84 118 78 118 H6 Q0 118 0 112 Z" fill="#0B1B3E" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.2"/>
-    <path d="M68 0 V16 H84" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
-    <line x1="14" y1="30" x2="68" y2="30" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
-    <line x1="14" y1="44" x2="62" y2="44" stroke="#F5C451" stroke-opacity="0.72" stroke-width="2" stroke-linecap="round"/>
-    <line x1="14" y1="58" x2="70" y2="58" stroke="#94A3B8" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round"/>
-    <line x1="14" y1="72" x2="54" y2="72" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
-    <line x1="14" y1="86" x2="66" y2="86" stroke="#94A3B8" stroke-opacity="0.38" stroke-width="2" stroke-linecap="round"/>
+  <!-- Center: ChromaDB Vector Retrieval + Animated Pulses -->
+  <rect x="198" y="56" width="174" height="278" rx="18" fill="#0B0D24" fill-opacity="0.88" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="214" y="80" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="700">CHROMADB SEARCH</text>
+
+  <g transform="translate(285 162)" fill="none">
+    <circle r="54" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="14 8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <line x1="-22" y1="0" x2="26" y2="-22" stroke="#22D3EE" stroke-width="1.6"/>
+    <line x1="-22" y1="0" x2="32" y2="4" stroke="#818CF8" stroke-width="1.6"/>
+    <line x1="-22" y1="0" x2="22" y2="26" stroke="#34D399" stroke-width="1.6"/>
+    <circle cx="-22" cy="0" r="6" fill="#FB923C" filter="url(#dmGlow)"/>
+    <circle cx="26" cy="-22" r="4.5" fill="#22D3EE"/>
+    <circle cx="32" cy="4" r="4.5" fill="#818CF8"/>
+    <circle cx="22" cy="26" r="4.5" fill="#34D399"/>
+  </g>
+  <text x="285" y="246" text-anchor="middle" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11" font-weight="600">all-MiniLM-L6-v2</text>
+  <text x="285" y="266" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Cosine Top-k + Filter</text>
+  <rect x="218" y="286" width="134" height="30" rx="9" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.5"/>
+  <text x="285" y="305" text-anchor="middle" fill="#A5F3FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="700">SIM &gt;= 0.30</text>
+
+  <!-- Animated Token Stream across pipeline -->
+  <path d="M182 220 C190 220 190 162 198 162" fill="none" stroke="#22D3EE" stroke-width="1.6"/>
+  <path d="M372 162 C380 162 380 124 388 124" fill="none" stroke="#FB923C" stroke-width="1.6"/>
+  <circle r="3.8" fill="#22D3EE" filter="url(#dmGlow)">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M168,220 C190,220 220,162 285,162 C340,162 370,124 415,124"/>
+  </circle>
+
+  <!-- Right: Ollama + Quote & Entailment Verification -->
+  <rect x="388" y="56" width="190" height="278" rx="18" fill="#0B0D24" fill-opacity="0.88" stroke="#FB923C" stroke-opacity="0.5" stroke-width="1.2"/>
+  <text x="404" y="80" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="700">VERIFY · CITE</text>
+
+  <g transform="translate(483 130)" fill="none">
+    <circle r="34" stroke="#FB923C" stroke-opacity="0.65" stroke-width="1.4" stroke-dasharray="10 6">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="26" fill="#1E1B4B" stroke="#22D3EE" stroke-width="1.5"/>
+    <text y="-2" text-anchor="middle" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="11" font-weight="700">Ollama</text>
+    <text y="11" text-anchor="middle" fill="#A5F3FC" font-family="Inter, sans-serif" font-size="9" font-weight="600">qwen2.5:3b</text>
   </g>
 
-  <g transform="translate(106 116) rotate(4)">
-    <path d="M0 6 Q0 0 6 0 H72 L90 18 V116 Q90 122 84 122 H6 Q0 122 0 116 Z" fill="#0E224B" fill-opacity="0.92" stroke="#F5C451" stroke-opacity="0.75" stroke-width="1.3"/>
-    <path d="M72 0 V18 H90" fill="none" stroke="#F5C451" stroke-opacity="0.65" stroke-width="1.1"/>
-    <line x1="14" y1="32" x2="74" y2="32" stroke="#F8FAFC" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
-    <line x1="14" y1="46" x2="64" y2="46" stroke="#34D399" stroke-opacity="0.78" stroke-width="2" stroke-linecap="round"/>
-    <line x1="14" y1="60" x2="76" y2="60" stroke="#F8FAFC" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
-    <line x1="14" y1="74" x2="68" y2="74" stroke="#F5C451" stroke-opacity="0.82" stroke-width="2" stroke-linecap="round"/>
-    <line x1="14" y1="88" x2="52" y2="88" stroke="#94A3B8" stroke-opacity="0.42" stroke-width="2" stroke-linecap="round"/>
-  </g>
+  <g transform="translate(404 184)" font-family="Inter, sans-serif">
+    <rect width="158" height="36" rx="10" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.6"/>
+    <circle cx="16" cy="18" r="4" fill="#22D3EE"/>
+    <text x="28" y="22" fill="#F8FAFC" font-size="11" font-weight="600">Exact Quote Match</text>
 
-  <!-- Flowing Knowledge Light Filaments into Prism -->
-  <g fill="none" stroke-linecap="round">
-    <path d="M168 128 C222 128 242 152 282 162" stroke="#38BDF8" stroke-opacity="0.82" stroke-width="1.6"/>
-    <path d="M192 162 C232 162 252 170 280 172" stroke="#F5C451" stroke-opacity="0.9" stroke-width="1.8"/>
-    <path d="M188 192 C230 198 254 184 282 182" stroke="#34D399" stroke-opacity="0.8" stroke-width="1.5"/>
-    <path d="M166 226 C216 232 248 206 286 190" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="3 3"/>
-  </g>
+    <rect y="46" width="158" height="36" rx="10" fill="#17163B" stroke="#34D399" stroke-opacity="0.6"/>
+    <circle cx="16" cy="64" r="4" fill="#34D399"/>
+    <text x="28" y="68" fill="#F8FAFC" font-size="11" font-weight="600">Claim Entailment</text>
 
-  <!-- Faceted Luminous Crystal Prism (Truth & Grounded Verification Core) -->
-  <g transform="translate(326 172)">
-    <polygon points="0,-64 54,0 0,64 -54,0" fill="url(#dmPrismBody)" stroke="#F5C451" stroke-width="1.5"/>
-    <polygon points="0,-64 22,0 0,64 -22,0" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="0.9"/>
-    <line x1="-54" y1="0" x2="54" y2="0" stroke="#FFFBEB" stroke-opacity="0.5" stroke-width="0.9"/>
-    <circle cx="0" cy="0" r="8" fill="#FFFBEB" filter="url(#dmArtGlow)"/>
+    <rect y="94" width="158" height="40" rx="10" fill="#1E1B4B" stroke="#FB923C" stroke-width="1.2"/>
+    <text x="79" y="118" text-anchor="middle" fill="#FED7AA" font-size="11" font-weight="700">Cited or Safe Refusal</text>
   </g>
-
-  <!-- Radiant Verified Beam & Constellation Output (Right) -->
-  <path d="M380 172 L572 172" stroke="url(#dmBeam)" stroke-width="3.2" stroke-linecap="round" filter="url(#dmArtGlow)"/>
-  <g fill="none" stroke-linecap="round">
-    <path d="M380 172 Q455 152 536 142" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.1"/>
-    <path d="M380 172 Q455 192 528 206" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.1"/>
-  </g>
-  <g filter="url(#dmArtGlow)">
-    <circle cx="486" cy="172" r="4.5" fill="#F5C451"/>
-    <circle cx="536" cy="142" r="3.5" fill="#38BDF8"/>
-    <circle cx="528" cy="206" r="3.5" fill="#34D399"/>
-    <path d="M552 162 L554.4 169.6 L562 172 L554.4 174.4 L552 182 L549.6 174.4 L542 172 L549.6 169.6 Z" fill="#FFFBEB"/>
-  </g>
-
-  <!-- Floating Stardust Motes -->
-  <g fill="#F5C451" opacity="0.78">
-    <circle cx="222" cy="146" r="1.6"/>
-    <circle cx="246" cy="184" r="1.4"/>
-    <circle cx="426" cy="158" r="1.5"/>
-    <circle cx="452" cy="192" r="1.3"/>
-  </g>
-
-  <text x="24" y="340" fill="#CBD5E1" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.8" opacity="0.88">DOCUMIND AI · GROUNDED KNOWLEDGE</text>
 </svg>

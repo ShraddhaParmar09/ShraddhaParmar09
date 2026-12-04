@@ -41,11 +41,11 @@ query($login: String!) {
 """
 
 LEVEL_STYLE = {
-    "NONE": ("#0B152B", "#18284D", 0.92),
-    "FIRST_QUARTILE": ("#0F3D3E", "#1B5E5F", 1.0),
-    "SECOND_QUARTILE": ("#0E7490", "#2297B6", 1.0),
-    "THIRD_QUARTILE": ("#38BDF8", "#7DD3FC", 1.0),
-    "FOURTH_QUARTILE": ("#F5C451", "#FDE68A", 1.0),
+    "NONE": ("#151438", "#2B2866", 0.92),
+    "FIRST_QUARTILE": ("#2C2972", "#4338CA", 1.0),
+    "SECOND_QUARTILE": ("#4F46E5", "#6366F1", 1.0),
+    "THIRD_QUARTILE": ("#06B6D4", "#22D3EE", 1.0),
+    "FOURTH_QUARTILE": ("#FB923C", "#FDBA74", 1.0),
 }
 
 MONTH_NAMES = [
@@ -231,34 +231,45 @@ def render_contribution_svg(calendar: dict, login: str) -> str:
   <desc id="ca-desc">Verified GitHub contribution calendar for {safe_login}: {total:,} {contrib_noun} across {safe_range}.</desc>
   <defs>
     <linearGradient id="caBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#050811"/>
-      <stop offset="0.52" stop-color="#09132B"/>
-      <stop offset="1" stop-color="#0D1B3E"/>
+      <stop offset="0" stop-color="#0E0F29"/>
+      <stop offset="0.52" stop-color="#191746"/>
+      <stop offset="1" stop-color="#282468"/>
     </linearGradient>
     <linearGradient id="caBorder" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#F5C451" stop-opacity="0.45"/>
-      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#34D399" stop-opacity="0.45"/>
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.6"/>
+      <stop offset="0.5" stop-color="#818CF8" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#FB923C" stop-opacity="0.55"/>
     </linearGradient>
     <radialGradient id="caAura" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#F5C451" stop-opacity="0.14"/>
-      <stop offset="1" stop-color="#09132B" stop-opacity="0"/>
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#191746" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="18" fill="url(#caBg)" stroke="url(#caBorder)" stroke-width="1.4"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="20" fill="url(#caBg)" stroke="url(#caBorder)" stroke-width="1.5"/>
   <ellipse cx="{width * 0.55:.1f}" cy="{height * 0.52:.1f}" rx="{width * 0.36:.1f}" ry="95" fill="url(#caAura)"/>
 
   <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
-    <text x="30" y="34" fill="#F5C451" font-size="11" font-weight="700" letter-spacing="2">CONTRIBUTION CALENDAR</text>
-    <text x="30" y="53" fill="#F8FAFC" font-size="14" font-weight="600">{total:,} {contrib_noun}</text>
-    <text x="{width - 30}" y="34" text-anchor="end" fill="#38BDF8" font-size="11.5" font-weight="600">@{safe_login}</text>
+    <circle cx="34" cy="30" r="4.2" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="46" y="34" fill="#22D3EE" font-size="11" font-weight="700" letter-spacing="2">CONTRIBUTION TELEMETRY</text>
+    <text x="30" y="54" fill="#F8FAFC" font-size="14" font-weight="600">{total:,} {contrib_noun}</text>
+    <text x="{width - 30}" y="34" text-anchor="end" fill="#A5B4FC" font-size="11.5" font-weight="600">@{safe_login}</text>
     <text x="{width - 30}" y="52" text-anchor="end" fill="#94A3B8" font-size="11">{safe_range}</text>
-    <line x1="30" y1="64" x2="{width - 30}" y2="64" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1"/>
+    <line x1="30" y1="64" x2="{width - 30}" y2="64" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1"/>
 
     {''.join(month_labels)}
     {''.join(day_labels_svg)}
     {''.join(cells_svg)}
+
+    <!-- Animated HUD Contribution Scanner / Snake Path across grid -->
+    <rect x="{grid_x:.1f}" y="{grid_y:.1f}" width="12" height="{7 * step - gap:.1f}" rx="4" fill="#22D3EE" opacity="0.16">
+      <animate attributeName="x" values="{grid_x:.1f};{grid_x + grid_w - 12:.1f};{grid_x:.1f}" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <circle r="3.6" fill="#FB923C" opacity="0.92">
+      <animateMotion dur="9s" repeatCount="indefinite" path="M{grid_x + 6:.1f},{grid_y + 6:.1f} H{grid_x + grid_w - 6:.1f} V{grid_y + 3 * step + 6:.1f} H{grid_x + 6:.1f} V{grid_y + 6 * step + 6:.1f} H{grid_x + grid_w - 6:.1f}"/>
+    </circle>
 
     <line x1="30" y1="{height - 46}" x2="{width - 30}" y2="{height - 46}" stroke="#A8C7E8" stroke-opacity="0.12" stroke-width="1"/>
     <text x="30" y="{legend_y}" fill="#8EAED2" font-size="10.5">Live data via GitHub GraphQL API</text>

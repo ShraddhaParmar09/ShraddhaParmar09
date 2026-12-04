@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/ShraddhaParmar09">
-    <img src="assets/banners/hero-starry-circuit.jpg" alt="Starry Night circuitry, cosmic astrolabe, cypress silhouette, and wireframe horizon — Shraddha Parmar" width="100%" />
+    <img src="assets/banners/hero-cosmic-bento.svg" alt="Animated cosmic bento HUD banner for Shraddha Parmar, AI / ML Engineer" width="100%" />
   </a>
 
   <p>
@@ -19,89 +19,45 @@
 
   <p>
     <sub>
-      <a href="#about-me">About</a> &nbsp;·&nbsp;
-      <a href="#skills-network">Focus Radar</a> &nbsp;·&nbsp;
+      <a href="#about-me">Operator Bento</a> &nbsp;·&nbsp;
+      <a href="#skills-network">Skill Modules</a> &nbsp;·&nbsp;
       <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
       <a href="#experience">Experience</a> &nbsp;·&nbsp;
-      <a href="#github-statistics">Contributions</a> &nbsp;·&nbsp;
+      <a href="#github-statistics">Stats &amp; Streak</a> &nbsp;·&nbsp;
       <a href="#currently-exploring">Exploring</a> &nbsp;·&nbsp;
       <a href="#lets-connect">Connect</a>
     </sub>
   </p>
+
+  <img src="assets/illustrations/typing-hud.svg" alt="Animated focus ticker cycling through Computer Vision, Grounded RAG, and Edge AI" width="100%" />
 </div>
-
-<table width="100%">
-  <tr>
-    <td width="62%" valign="middle">
-      <h3><em>Where art, nature, and machine intelligence converge.</em></h3>
-      <p>
-        <strong>Shraddha Parmar</strong> — <strong>AI / ML Engineer</strong><br />
-        <code>Computer Vision</code> &nbsp;·&nbsp; <code>Machine Learning</code> &nbsp;·&nbsp; <code>Generative AI</code> &nbsp;·&nbsp; <code>Edge AI</code>
-      </p>
-      <p>
-        Building intelligent things, one experiment at a time. I craft practical AI systems from experimentation to deployment — spanning computer vision models, edge-optimized speech and sensor pipelines, and grounded retrieval workflows.
-      </p>
-    </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="assets/illustrations/art-astrolabe.jpg" alt="Cosmic astrolabe with concentric gold and cyan orbital rings, sun, Earth, and crescent moon on obsidian night canvas" width="250" />
-    </td>
-  </tr>
-</table>
-
-<img src="assets/dividers/art-strip-divider.jpg" alt="" width="100%" height="12" />
 
 <a id="about-me"></a>
-## About Me
-
-<table width="100%">
-  <tr>
-    <td width="60%" valign="top">
-      <p>
-        Grounded in <strong>Computer Engineering</strong> and driven by curiosity, I focus on turning machine learning ideas into dependable, measurable software systems.
-      </p>
-      <p>
-        My work brings together hands-on experimentation, careful evaluation, and creative problem-solving — from fine-tuning vision models and optimizing neural networks for embedded hardware to designing fail-closed retrieval pipelines.
-      </p>
-    </td>
-    <td width="40%" valign="top">
-      <p><strong>Education</strong></p>
-      <ul>
-        <li>
-          <strong>B.E. Computer Engineering</strong><br />
-          L.D. College of Engineering · <em>2022–2025</em><br />
-          CGPA: <strong>8.51</strong>
-        </li>
-        <li>
-          <strong>Diploma in Computer Engineering</strong><br />
-          Government Polytechnic for Girls, Surat · <em>2019–2022</em><br />
-          Score: <strong>9.71</strong>
-        </li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<img src="assets/dividers/section-divider.svg" alt="" width="100%" />
-
-<a id="skills-network"></a>
-## Technology Radar &amp; Stack
-
-<p>
-  <em>Central focus: <strong>AI / ML</strong> — balancing applied engineering across internships and published systems with active hands-on learning and exploration.</em>
-</p>
-
 <div align="center">
-  <img src="assets/illustrations/skills-radar.svg" alt="AI/ML Focus Radar and Technology Spectrum distinguishing Applied Experience, Hands-on Learning, Currently Exploring, and Git under Development Tools" width="100%" />
+  <img src="assets/illustrations/shraddha-hero.png" alt="Hi, I'm Shraddha — custom illustrated AI/ML engineer character sitting on a glowing cosmic island with laptop, space plushie, moon lamp, plant, and neural network icons" width="84%" />
 </div>
 
-<img src="assets/dividers/section-divider.svg" alt="" width="100%" />
+<div align="center">
+  <img src="assets/illustrations/hero-avatar-bento.svg" alt="Cosmic operator bento strip showing About Me, Education credentials, and Experience highlights" width="100%" />
+</div>
+
+<img src="assets/dividers/hud-divider.svg" alt="" width="100%" />
+
+<a id="skills-network"></a>
+## Skill Modules &amp; Tech HUD
+
+<div align="center">
+  <img src="assets/illustrations/skills-hud-bento.svg" alt="Animated 6-card sci-fi HUD bento grid covering Computer Vision, Generative AI and RAG, Edge and Speech AI, Core Data, APIs and Systems, and Exploring plus Git" width="100%" />
+</div>
+
+<img src="assets/dividers/hud-divider.svg" alt="" width="100%" />
 
 <a id="featured-projects"></a>
 ## Featured Projects
 
 <table width="100%">
   <tr>
-    <td width="54%" valign="top">
+    <td width="52%" valign="top">
       <p><code>PROJECT 01</code> &nbsp;·&nbsp; <sub>OSV5M · Computer Vision</sub></p>
       <h4>
         <a href="https://github.com/ShraddhaParmar09/location-image-classifier-mlops">Location Image Classifier (OSV5M)</a>
@@ -119,8 +75,8 @@
         <a href="https://github.com/ShraddhaParmar09/location-image-classifier-mlops"><strong>View Repository →</strong></a>
       </p>
     </td>
-    <td width="46%" align="center" valign="middle">
-      <img src="assets/illustrations/project-osv5m.svg" alt="Painterly night Earth cartography and geolocation light rays converging on an astrolabe star" width="100%" />
+    <td width="48%" align="center" valign="middle">
+      <img src="assets/illustrations/project-osv5m.svg" alt="Animated OSV5M geolocation HUD card with rotating reticle, pulsing pins, and ResNet18 skip-connection pipeline" width="100%" />
       <p><sub><strong>81.73%</strong> pilot validation accuracy · <code>0.7980</code> macro F1</sub></p>
     </td>
   </tr>
@@ -128,11 +84,11 @@
 
 <table width="100%">
   <tr>
-    <td width="46%" align="center" valign="middle">
-      <img src="assets/illustrations/project-documind.svg" alt="Illuminated manuscripts and botanical fern leaves streaming light into a crystal prism of grounded verification" width="100%" />
+    <td width="48%" align="center" valign="middle">
+      <img src="assets/illustrations/project-documind.svg" alt="Animated DocuMind AI grounded RAG HUD card showing chunk stream, ChromaDB cosine search, Ollama qwen2.5:3b, and claim verification" width="100%" />
       <p><sub><strong>100%</strong> safe refusal on unanswerable evals · <code>1.000</code> Precision@3 / Recall@3 / MRR</sub></p>
     </td>
-    <td width="54%" valign="top">
+    <td width="52%" valign="top">
       <p><code>PROJECT 02</code> &nbsp;·&nbsp; <sub>DocuMind AI · Grounded RAG System</sub></p>
       <h4>
         <a href="https://github.com/ShraddhaParmar09/DocuMind-AI">DocuMind AI — Grounded RAG System</a>
@@ -153,14 +109,14 @@
   </tr>
 </table>
 
-<img src="assets/dividers/section-divider.svg" alt="" width="100%" />
+<img src="assets/dividers/hud-divider.svg" alt="" width="100%" />
 
 <a id="experience"></a>
 ## Internship &amp; Research Experience
 
 <table width="100%">
   <tr>
-    <td width="54%" valign="top">
+    <td width="52%" valign="top">
       <p><code>FEATURED INTERNSHIP</code> &nbsp;·&nbsp; <sub>February – May 2026</sub></p>
       <h4>LOFT Smart-Home AI Platform</h4>
       <p><strong>Convasys Technologies</strong> · AI/ML Research Intern</p>
@@ -175,8 +131,8 @@
         <code>YOLO</code> · <code>Llama</code> · <code>Qwen</code> · <code>MQTT</code> · <code>PostgreSQL</code> · <code>SQLite</code>
       </p>
     </td>
-    <td width="46%" align="center" valign="middle">
-      <img src="assets/illustrations/project-loft.svg" alt="Twilight glass-loft architectural sanctuary among cypress trees with acoustic ripples and optical vision arcs" width="100%" />
+    <td width="48%" align="center" valign="middle">
+      <img src="assets/illustrations/project-loft.svg" alt="Animated LOFT Smart-Home AI HUD card with sweeping perception cone, pulsing voice waves, and sensor rings" width="100%" />
       <p><sub>Demonstrated live at <strong>Smart Home Expo 2026</strong>, Mumbai</sub></p>
     </td>
   </tr>
@@ -184,11 +140,11 @@
 
 <table width="100%">
   <tr>
-    <td width="46%" align="center" valign="middle">
-      <img src="assets/illustrations/project-isro.svg" alt="Cosmic acoustic aurora ribbons flowing through astrolabe rings onto a faceted edge-AI silicon jewel" width="100%" />
+    <td width="48%" align="center" valign="middle">
+      <img src="assets/illustrations/project-isro.svg" alt="Animated Gaganyaan Voice AI research HUD card with oscillating acoustic waveform, rotating recognition telemetry, and NVIDIA Jetson edge module" width="100%" />
       <p><sub>Edge speech recognition research · Space Applications Centre</sub></p>
     </td>
-    <td width="54%" valign="top">
+    <td width="52%" valign="top">
       <p><code>RESEARCH INTERNSHIP</code> &nbsp;·&nbsp; <sub>January – April 2025</sub></p>
       <h4>Gaganyaan Voice Interaction AI Research</h4>
       <p><strong>ISRO — Space Applications Centre</strong> · AI/ML Research Trainee</p>
@@ -215,14 +171,18 @@
   </tr>
 </table>
 
-<img src="assets/dividers/section-divider.svg" alt="" width="100%" />
+<img src="assets/dividers/hud-divider.svg" alt="" width="100%" />
 
 <a id="github-statistics"></a>
-## GitHub Statistics
+## GitHub Statistics &amp; Streak
 
 <div align="center">
   <a href="https://github.com/ShraddhaParmar09">
-    <img src="assets/illustrations/contribution-art.svg" alt="GitHub contribution activity calendar for ShraddhaParmar09" width="100%" />
+    <img src="assets/illustrations/github-stats-hud.svg" alt="GitHub Statistics and Streak HUD for ShraddhaParmar09 with Octocat logo, 4 public repos, 16 contributions, and 4-day streak" width="100%" />
+  </a>
+  <br />
+  <a href="https://github.com/ShraddhaParmar09">
+    <img src="assets/illustrations/contribution-art.svg" alt="Animated GitHub contribution telemetry calendar for ShraddhaParmar09" width="100%" />
   </a>
   <p>
     <a href="https://github.com/ShraddhaParmar09"><strong>GitHub Profile</strong></a> &nbsp;·&nbsp;
@@ -232,7 +192,7 @@
   </p>
 </div>
 
-<img src="assets/dividers/section-divider.svg" alt="" width="100%" />
+<img src="assets/dividers/hud-divider.svg" alt="" width="100%" />
 
 <a id="currently-exploring"></a>
 ## Currently Exploring
@@ -240,7 +200,7 @@
 <table width="100%">
   <tr>
     <td width="34%" align="center" valign="middle">
-      <img src="assets/illustrations/constellation-decoration.svg" alt="Connected nature and telemetry constellation in gold, cyan, and emerald" width="240" />
+      <img src="assets/illustrations/constellation-decoration.svg" alt="Animated cosmic constellation with rotating HUD target ring" width="240" />
     </td>
     <td width="66%" valign="top">
       <p><sub><em>Ongoing learning and experimentation — separate from applied internship and production work.</em></sub></p>
@@ -255,23 +215,53 @@
   </tr>
 </table>
 
-<img src="assets/dividers/art-strip-divider.jpg" alt="" width="100%" height="12" />
+<img src="assets/dividers/hud-divider.svg" alt="" width="100%" />
+
+<div align="center">
+  <img src="assets/illustrations/quote-hud.svg" alt="Engineering principle quote HUD: Build AI systems that stay measurable in evaluation, grounded in evidence, and dependable at the edge" width="100%" />
+</div>
+
+<img src="assets/dividers/hud-divider.svg" alt="" width="100%" />
 
 <a id="lets-connect"></a>
 ## Let's Connect
 
 <div align="center">
+  <img src="assets/illustrations/connect-cosmic-hud.svg" alt="Animated cosmic space bento footer with floating ringed planet, launching rocket, and open-to-opportunities HUD status" width="100%" />
+</div>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>CHANNEL 01 · CODE</code></p>
+      <h4><a href="https://github.com/ShraddhaParmar09">GitHub — @ShraddhaParmar09 →</a></h4>
+      <p><sub>Source code, reproducible ML pipelines, and public experiments across computer vision and RAG.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><code>CHANNEL 02 · NETWORK</code></p>
+      <h4><a href="https://www.linkedin.com/in/shraddhaa-parmar/">LinkedIn — Shraddha Parmar →</a></h4>
+      <p><sub>Research internships, engineering updates, and professional background.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>CHANNEL 03 · DIRECT INQUIRY</code></p>
+      <h4><a href="mailto:shraddhaparmar2709@gmail.com">Email — shraddhaparmar2709@gmail.com →</a></h4>
+      <p><sub>Open to AI/ML engineering roles, applied research collaborations, and thoughtful intelligent-systems work.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><code>CHANNEL 04 · QUICK JUMP</code></p>
+      <h4>
+        <a href="https://github.com/ShraddhaParmar09/location-image-classifier-mlops">OSV5M</a> &nbsp;·&nbsp;
+        <a href="https://github.com/ShraddhaParmar09/DocuMind-AI">DocuMind AI →</a>
+      </h4>
+      <p><sub>Explore flagship repositories with full evaluation notes, architectures, and API endpoints.</sub></p>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
   <p>
-    Open to AI / ML engineering roles, applied research collaborations, and thoughtful intelligent-systems work.
-  </p>
-  <p>
-    <img src="assets/illustrations/art-footer-connect.jpg" alt="Wireframe constellation hands cradling a blooming golden starlight seed and emerald leaves above still water" width="84%" />
-  </p>
-  <p>
-    <sub>
-      <a href="https://github.com/ShraddhaParmar09">GitHub</a> &nbsp;·&nbsp;
-      <a href="https://www.linkedin.com/in/shraddhaa-parmar/">LinkedIn</a> &nbsp;·&nbsp;
-      <a href="mailto:shraddhaparmar2709@gmail.com">shraddhaparmar2709@gmail.com</a>
-    </sub>
+    <img src="https://komarev.com/ghpvc/?username=ShraddhaParmar09&amp;color=6366f1&amp;style=for-the-badge&amp;label=PROFILE+VIEWS" alt="Profile Views counter for ShraddhaParmar09" />
   </p>
 </div>
