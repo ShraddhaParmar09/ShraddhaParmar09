@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="sr-title sr-desc">
+  <title id="sr-title">AI / ML Focus Radar &amp; Technology Stack</title>
+  <desc id="sr-desc">Dark editorial dashboard inspired by telemetry instrumentation, showing a five-axis AI/ML focus radar alongside Applied Experience, Hands-on Learning, Currently Exploring, and Git under Development Tools.</desc>
+  <defs>
+    <linearGradient id="srBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050811"/>
+      <stop offset="1" stop-color="#0A1326"/>
+    </linearGradient>
+    <linearGradient id="srBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5C451" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="radarFill" cx="50%" cy="50%" r="55%">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.38"/>
+      <stop offset="0.7" stop-color="#38BDF8" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#F5C451" stop-opacity="0.16"/>
+    </radialGradient>
+    <linearGradient id="barGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F5C451"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <filter id="srGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="1" y="1" width="958" height="428" rx="16" fill="url(#srBg)" stroke="url(#srBorder)" stroke-width="1.2"/>
+
+  <!-- ===================================================================== -->
+  <!-- LEFT PANEL: 5-AXIS FOCUS RADAR (x=20..448)                            -->
+  <!-- ===================================================================== -->
+  <g transform="translate(20 20)">
+    <rect width="428" height="390" rx="12" fill="#070D1C" stroke="#1E293B" stroke-width="1"/>
+    <text x="20" y="30" fill="#34D399" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700">AI / ML Focus Radar</text>
+    <text x="408" y="30" text-anchor="end" fill="#64748B" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5">DOMAIN BALANCE</text>
+
+    <!-- Radar center at (214, 206), radius = 112 -->
+    <!-- Pentagon rings (r=112, 84, 56, 28) -->
+    <g transform="translate(214 206)" fill="none">
+      <!-- Outer ring r=112 -->
+      <polygon points="0,-112 106.5,-34.6 65.8,90.6 -65.8,90.6 -106.5,-34.6" stroke="#1E293B" stroke-width="1.1"/>
+      <!-- r=84 -->
+      <polygon points="0,-84 79.9,-26 49.4,68 -49.4,68 -79.9,-26" stroke="#1E293B" stroke-width="1"/>
+      <!-- r=56 -->
+      <polygon points="0,-56 53.3,-17.3 32.9,45.3 -32.9,45.3 -53.3,-17.3" stroke="#1E293B" stroke-width="1"/>
+      <!-- r=28 -->
+      <polygon points="0,-28 26.6,-8.7 16.5,22.7 -16.5,22.7 -26.6,-8.7" stroke="#1E293B" stroke-width="0.9"/>
+
+      <!-- Axis spokes -->
+      <line x1="0" y1="0" x2="0" y2="-112" stroke="#334155" stroke-width="1"/>
+      <line x1="0" y1="0" x2="106.5" y2="-34.6" stroke="#334155" stroke-width="1"/>
+      <line x1="0" y1="0" x2="65.8" y2="90.6" stroke="#334155" stroke-width="1"/>
+      <line x1="0" y1="0" x2="-65.8" y2="90.6" stroke="#334155" stroke-width="1"/>
+      <line x1="0" y1="0" x2="-106.5" y2="-34.6" stroke="#334155" stroke-width="1"/>
+
+      <!-- Domain capability polygon: CV(0.9), GenAI/RAG(0.86), Edge AI(0.84), Data/APIs(0.82), Speech/DL(0.8) -->
+      <polygon points="0,-101 91.6,-29.8 55.3,76.1 -54.0,74.3 -85.2,-27.7" fill="url(#radarFill)" stroke="#34D399" stroke-width="2"/>
+
+      <!-- Glowing vertices -->
+      <g filter="url(#srGlow)">
+        <circle cx="0" cy="-101" r="4" fill="#F5C451"/>
+        <circle cx="91.6" cy="-29.8" r="4" fill="#38BDF8"/>
+        <circle cx="55.3" cy="76.1" r="4" fill="#34D399"/>
+        <circle cx="-54.0" cy="74.3" r="4" fill="#38BDF8"/>
+        <circle cx="-85.2" cy="-27.7" r="4" fill="#F5C451"/>
+      </g>
+    </g>
+
+    <!-- Axis Labels -->
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">
+      <text x="214" y="78" text-anchor="middle">Computer Vision</text>
+      <text x="334" y="166" text-anchor="start">GenAI &amp;</text>
+      <text x="334" y="180" text-anchor="start">Grounded RAG</text>
+      <text x="290" y="318" text-anchor="middle">Edge &amp; Embedded AI</text>
+      <text x="138" y="318" text-anchor="middle">APIs &amp; Data</text>
+      <text x="94" y="166" text-anchor="end">Speech &amp;</text>
+      <text x="94" y="180" text-anchor="end">Audio DL</text>
+    </g>
+
+    <text x="214" y="370" text-anchor="middle" fill="#64748B" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5">Qualitative focus across internships and published systems</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT PANEL: CORE STACK & LEARNING SPECTRUM (x=468..940)              -->
+  <!-- ===================================================================== -->
+  <g transform="translate(468 20)">
+    <rect width="472" height="390" rx="12" fill="#070D1C" stroke="#1E293B" stroke-width="1"/>
+    <text x="22" y="30" fill="#F5C451" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700">Technology Spectrum</text>
+    <text x="450" y="30" text-anchor="end" fill="#64748B" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5">APPLIED → EXPLORING</text>
+
+    <!-- Continuous multi-segment accent strip (inspired by Ref 3) -->
+    <g transform="translate(22 46)">
+      <rect x="0" y="0" width="228" height="6" rx="3" fill="url(#barGold)"/>
+      <rect x="234" y="0" width="102" height="6" rx="3" fill="#38BDF8"/>
+      <rect x="342" y="0" width="86" height="6" rx="3" fill="#34D399"/>
+    </g>
+
+    <!-- Tier 1: Applied Experience -->
+    <g transform="translate(22 76)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <circle cx="5" cy="7" r="4" fill="#F5C451"/>
+      <text x="16" y="11" fill="#F8FAFC" font-size="12.5" font-weight="700">Applied Experience</text>
+      <text x="428" y="11" text-anchor="end" fill="#FDE68A" font-size="10.5" font-weight="600">Internships &amp; Published</text>
+
+      <text x="16" y="32" fill="#CBD5E1" font-size="11.5">Python · PyTorch · TensorFlow · scikit-learn · YOLO · ResNet18</text>
+      <text x="16" y="50" fill="#94A3B8" font-size="11.5">Llama · Qwen · FastAPI · MQTT · Docker · SQL · PostgreSQL · SQLite</text>
+      <rect x="16" y="62" width="412" height="3" rx="1.5" fill="#1E293B"/>
+      <rect x="16" y="62" width="380" height="3" rx="1.5" fill="url(#barGold)"/>
+    </g>
+
+    <!-- Tier 2: Hands-on Learning -->
+    <g transform="translate(22 170)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <circle cx="5" cy="7" r="4" fill="#070D1C" stroke="#38BDF8" stroke-width="2"/>
+      <text x="16" y="11" fill="#F8FAFC" font-size="12.5" font-weight="700">Hands-on Learning</text>
+      <text x="428" y="11" text-anchor="end" fill="#7DD3FC" font-size="10.5" font-weight="600">Active Implementation</text>
+
+      <text x="16" y="32" fill="#CBD5E1" font-size="11.5">Retrieval-Augmented Generation · Embeddings · ChromaDB · Ollama</text>
+      <rect x="16" y="45" width="412" height="3" rx="1.5" fill="#1E293B"/>
+      <rect x="16" y="45" width="310" height="3" rx="1.5" fill="url(#barCyan)"/>
+    </g>
+
+    <!-- Tier 3: Currently Exploring -->
+    <g transform="translate(22 246)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <circle cx="5" cy="7" r="4" fill="none" stroke="#34D399" stroke-width="1.6" stroke-dasharray="2 1.5"/>
+      <text x="16" y="11" fill="#F8FAFC" font-size="12.5" font-weight="700">Currently Exploring</text>
+      <text x="428" y="11" text-anchor="end" fill="#A7F3D0" font-size="10.5" font-weight="600">Ongoing Research</text>
+
+      <text x="16" y="32" fill="#CBD5E1" font-size="11.5">AI Agents · Advanced RAG · Agentic Workflows</text>
+      <rect x="16" y="45" width="412" height="3" rx="1.5" fill="#1E293B"/>
+      <rect x="16" y="45" width="225" height="3" rx="1.5" fill="#34D399"/>
+    </g>
+
+    <!-- Development Tools Footer Dock -->
+    <g transform="translate(22 322)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <rect width="428" height="46" rx="9" fill="#050811" stroke="#1E293B" stroke-width="1"/>
+      <text x="16" y="27" fill="#F5C451" font-size="10.5" font-weight="700" letter-spacing="1.4">DEVELOPMENT TOOLS</text>
+      <line x1="184" y1="12" x2="184" y2="34" stroke="#1E293B" stroke-width="1"/>
+      <text x="202" y="28" fill="#F8FAFC" font-size="13" font-weight="600">Git</text>
+      <text x="230" y="27.5" fill="#94A3B8" font-size="11.5">· Version Control &amp; Collaboration</text>
+    </g>
+  </g>
+</svg>

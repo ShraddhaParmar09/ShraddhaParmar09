@@ -1,110 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-labelledby="title desc">
-  <title id="title">Orbital Planetary Decoration</title>
-  <desc id="desc">Minimalist planetary and orbital artwork with thin violet, blue, and pink rings, a glowing planet, and subtle stars on a transparent background.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-labelledby="od-title od-desc">
+  <title id="od-title">Celestial Astrolabe &amp; Circuitry Orb</title>
+  <desc id="od-desc">Minimalist astronomical astrolabe and swirling gold-cyan circuit orbital rings on a transparent background.</desc>
   <defs>
-    <radialGradient id="violetGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.34"/>
-      <stop offset="0.48" stop-color="#6D4DE2" stop-opacity="0.14"/>
-      <stop offset="1" stop-color="#130B2E" stop-opacity="0"/>
+    <radialGradient id="odGoldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F5C451" stop-opacity="0.32"/>
+      <stop offset="0.55" stop-color="#F59E0B" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#050811" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="blueGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.26"/>
-      <stop offset="0.55" stop-color="#1A8AC7" stop-opacity="0.08"/>
-      <stop offset="1" stop-color="#071226" stop-opacity="0"/>
+    <radialGradient id="odCyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#050811" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="pinkGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#F0ABFC" stop-opacity="0.24"/>
-      <stop offset="0.55" stop-color="#D867E9" stop-opacity="0.08"/>
-      <stop offset="1" stop-color="#130B2E" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="planetBody" x1="0.15" y1="0.1" x2="0.88" y2="0.92">
-      <stop offset="0" stop-color="#D9CCFF"/>
-      <stop offset="0.38" stop-color="#8B5CF6"/>
-      <stop offset="0.76" stop-color="#332069"/>
-      <stop offset="1" stop-color="#0B1430"/>
+    <linearGradient id="odOrbBody" x1="0.15" y1="0.1" x2="0.88" y2="0.92">
+      <stop offset="0" stop-color="#FFF7D6"/>
+      <stop offset="0.35" stop-color="#F5C451"/>
+      <stop offset="0.72" stop-color="#0E4A6E"/>
+      <stop offset="1" stop-color="#060D21"/>
     </linearGradient>
-    <radialGradient id="planetRim" cx="35%" cy="32%" r="65%">
-      <stop offset="0" stop-color="#F7FBFF" stop-opacity="0.26"/>
-      <stop offset="0.55" stop-color="#38BDF8" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#071226" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="frontRingGrad" x1="-68" y1="0" x2="68" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.85"/>
-      <stop offset="0.5" stop-color="#F0ABFC" stop-opacity="0.92"/>
-      <stop offset="1" stop-color="#B5E8FF" stop-opacity="0.85"/>
+    <linearGradient id="odRingFront" x1="-78" y1="0" x2="78" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.88"/>
+      <stop offset="0.5" stop-color="#F5C451" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0.88"/>
     </linearGradient>
-    <linearGradient id="outerArcGrad" x1="72" y1="186" x2="328" y2="114" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.1"/>
-      <stop offset="0.5" stop-color="#F0ABFC" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0.15"/>
-    </linearGradient>
-    <filter id="glow" x="0" y="0" width="400" height="300" filterUnits="userSpaceOnUse">
-      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+    <filter id="odGlow" x="0" y="0" width="400" height="300" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <filter id="planetAura" x="0" y="0" width="400" height="300" filterUnits="userSpaceOnUse">
-      <feGaussianBlur stdDeviation="8"/>
-    </filter>
   </defs>
 
-  <!-- Soft ambient nebula glows -->
-  <ellipse cx="200" cy="150" rx="116" ry="78" fill="url(#violetGlow)"/>
-  <ellipse cx="116" cy="178" rx="68" ry="46" fill="url(#blueGlow)"/>
-  <ellipse cx="286" cy="118" rx="66" ry="44" fill="url(#pinkGlow)"/>
+  <ellipse cx="200" cy="150" rx="126" ry="86" fill="url(#odGoldGlow)"/>
+  <ellipse cx="122" cy="176" rx="70" ry="48" fill="url(#odCyanGlow)"/>
 
-  <!-- Subtle stars -->
-  <g fill="#F7FBFF">
-    <circle cx="48" cy="64" r="1.2" opacity="0.75"/>
-    <circle cx="96" cy="48" r="0.9" opacity="0.55"/>
-    <circle cx="144" cy="76" r="1.1" opacity="0.68"/>
-    <circle cx="294" cy="54" r="1.25" opacity="0.78"/>
-    <circle cx="352" cy="86" r="0.95" opacity="0.6"/>
-    <circle cx="338" cy="222" r="1.2" opacity="0.72"/>
-    <circle cx="264" cy="246" r="0.9" opacity="0.55"/>
-    <circle cx="118" cy="242" r="1.15" opacity="0.68"/>
-    <circle cx="52" cy="214" r="0.95" opacity="0.58"/>
-  </g>
-  <g fill="#DCEFFF" opacity="0.82">
-    <path d="M84 102 L85.3 106.7 L90 108 L85.3 109.3 L84 114 L82.7 109.3 L78 108 L82.7 106.7 Z"/>
-    <path d="M316 196 L317.1 199.9 L321 201 L317.1 202.1 L316 206 L314.9 202.1 L311 201 L314.9 199.9 Z"/>
-  </g>
-
-  <!-- Thin outer orbital rings -->
+  <!-- Fine astrolabe crosshairs & concentric cartography rings -->
   <g fill="none" stroke-linecap="round">
-    <ellipse cx="200" cy="150" rx="146" ry="52" transform="rotate(-18 200 150)" stroke="#8B5CF6" stroke-width="1.15" opacity="0.45"/>
-    <ellipse cx="200" cy="150" rx="118" ry="40" transform="rotate(26 200 150)" stroke="#38BDF8" stroke-width="1" opacity="0.4"/>
-    <path d="M72 192 C136 106 254 90 334 134" stroke="url(#outerArcGrad)" stroke-width="1.4" opacity="0.72"/>
+    <line x1="56" y1="150" x2="344" y2="150" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="0.8"/>
+    <line x1="200" y1="34" x2="200" y2="266" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="0.8"/>
+    <circle cx="200" cy="150" r="108" stroke="#F5C451" stroke-opacity="0.26" stroke-width="1"/>
+    <circle cx="200" cy="150" r="88" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="0.9" stroke-dasharray="3 5"/>
+    <ellipse cx="200" cy="150" rx="146" ry="52" transform="rotate(-18 200 150)" stroke="#F5C451" stroke-opacity="0.45" stroke-width="1.15"/>
+    <ellipse cx="200" cy="150" rx="120" ry="40" transform="rotate(24 200 150)" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
   </g>
 
-  <!-- Planetary ring (back half behind planet) -->
-  <g transform="translate(200 150) rotate(-16)" fill="none" stroke-linecap="round">
-    <path d="M-68 0 A68 16 0 0 1 68 0" stroke="#F0ABFC" stroke-width="2.1" opacity="0.58"/>
-    <path d="M-82 0 A82 20 0 0 1 82 0" stroke="#8B5CF6" stroke-width="0.9" opacity="0.34"/>
+  <!-- Back ring -->
+  <g transform="translate(200 150) rotate(-15)" fill="none" stroke-linecap="round">
+    <path d="M-78 0 A78 18 0 0 1 78 0" stroke="#34D399" stroke-width="1.8" opacity="0.55"/>
   </g>
 
-  <!-- Glowing planet -->
-  <circle cx="200" cy="150" r="39" fill="#8B5CF6" opacity="0.24" filter="url(#planetAura)"/>
+  <!-- Central orb with subtle circuit-latitude lines -->
   <g transform="translate(200 150)">
-    <circle r="36" fill="url(#planetBody)"/>
-    <circle r="36" fill="url(#planetRim)"/>
-    <path d="M-32 13 C-12 0 14 2 33 -12" fill="none" stroke="#D7CCFF" stroke-width="2.2" opacity="0.26" stroke-linecap="round"/>
-    <path d="M-21 -21 C-4 -13 13 -14 27 -23" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.16" stroke-linecap="round"/>
-    <circle r="36" fill="none" stroke="#D9CCFF" stroke-width="0.7" opacity="0.28"/>
+    <circle r="36" fill="url(#odOrbBody)"/>
+    <path d="M-32 10 C-10 -2 14 2 33 -11" fill="none" stroke="#FFFBEB" stroke-width="1.6" opacity="0.32"/>
+    <path d="M-24 -16 C-6 -8 12 -10 26 -20" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.4"/>
+    <circle r="36" fill="none" stroke="#F5C451" stroke-width="0.9" opacity="0.45"/>
   </g>
 
-  <!-- Planetary ring (front half in front of planet) -->
-  <g transform="translate(200 150) rotate(-16)" fill="none" stroke-linecap="round">
-    <path d="M-68 0 A68 16 0 0 0 68 0" stroke="url(#frontRingGrad)" stroke-width="2.6" opacity="0.88"/>
-    <path d="M-82 0 A82 20 0 0 0 82 0" stroke="#38BDF8" stroke-width="0.95" opacity="0.42"/>
+  <!-- Front ring -->
+  <g transform="translate(200 150) rotate(-15)" fill="none" stroke-linecap="round">
+    <path d="M-78 0 A78 18 0 0 0 78 0" stroke="url(#odRingFront)" stroke-width="2.5"/>
   </g>
 
-  <!-- Glowing orbital satellites -->
-  <g filter="url(#glow)">
-    <circle cx="67.4" cy="170" r="4.2" fill="#38BDF8" opacity="0.92"/>
-    <circle cx="334.8" cy="126.7" r="3.4" fill="#F0ABFC" opacity="0.9"/>
-    <circle cx="290.6" cy="164.4" r="2.7" fill="#D9CCFF" opacity="0.85"/>
+  <!-- Telemetry solder-pad satellites -->
+  <g filter="url(#odGlow)">
+    <circle cx="68" cy="170" r="4.2" fill="#38BDF8"/>
+    <circle cx="334" cy="126" r="4" fill="#F5C451"/>
+    <circle cx="288" cy="176" r="3.2" fill="#34D399"/>
+    <circle cx="200" cy="42" r="3" fill="#F5C451"/>
   </g>
 </svg>

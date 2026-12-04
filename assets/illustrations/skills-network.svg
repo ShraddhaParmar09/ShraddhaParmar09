@@ -1,49 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="700" viewBox="0 0 1160 700" role="img" aria-labelledby="sn-title sn-desc">
   <title id="sn-title">Connected Technology Skills Network</title>
-  <desc id="sn-desc">Editorial node network centered on AI and ML, distinguishing Applied Experience, Hands-on Learning, Currently Exploring, and Git under Development Tools.</desc>
+  <desc id="sn-desc">Editorial astrolabe and circuitry node network centered on AI and ML, distinguishing Applied Experience, Hands-on Learning, Currently Exploring, and Git under Development Tools.</desc>
   <defs>
     <linearGradient id="snBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071226"/>
-      <stop offset="0.52" stop-color="#0B1430"/>
-      <stop offset="1" stop-color="#130B2E"/>
+      <stop offset="0" stop-color="#050811"/>
+      <stop offset="0.52" stop-color="#09132B"/>
+      <stop offset="1" stop-color="#0D1B3E"/>
     </linearGradient>
     <linearGradient id="snBorder" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.45"/>
-      <stop offset="0.5" stop-color="#8B5CF6" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#F0ABFC" stop-opacity="0.45"/>
+      <stop offset="0" stop-color="#F5C451" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0.45"/>
     </linearGradient>
     <radialGradient id="hubAura" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.34"/>
-      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.14"/>
-      <stop offset="1" stop-color="#0B1430" stop-opacity="0"/>
+      <stop offset="0" stop-color="#F5C451" stop-opacity="0.28"/>
+      <stop offset="0.52" stop-color="#38BDF8" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#09132B" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="leftAura" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.18"/>
-      <stop offset="1" stop-color="#071226" stop-opacity="0"/>
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#050811" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="rightAura" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#F0ABFC" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#130B2E" stop-opacity="0"/>
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#0D1B3E" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="linkBlueViolet" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.82"/>
-      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0.62"/>
+    <linearGradient id="linkGoldCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5C451" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0.68"/>
     </linearGradient>
-    <linearGradient id="linkVioletPink" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#F0ABFC" stop-opacity="0.82"/>
+    <linearGradient id="linkCyanEmerald" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0.82"/>
     </linearGradient>
     <linearGradient id="coreGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#152654"/>
-      <stop offset="1" stop-color="#1E1448"/>
+      <stop offset="0" stop-color="#0E224A"/>
+      <stop offset="1" stop-color="#09142E"/>
     </linearGradient>
-    <pattern id="microStars" width="84" height="84" patternUnits="userSpaceOnUse">
-      <circle cx="14" cy="18" r="0.85" fill="#DCEFFF" opacity="0.28"/>
-      <circle cx="62" cy="44" r="0.75" fill="#F0ABFC" opacity="0.22"/>
-      <circle cx="34" cy="70" r="0.7" fill="#38BDF8" opacity="0.24"/>
+    <pattern id="snGrid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0 H0 V56" fill="none" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="0.8"/>
     </pattern>
     <filter id="glowSoft" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -51,87 +49,64 @@
     </filter>
   </defs>
 
-  <!-- Canvas & atmospheric glows -->
+  <!-- Canvas & telemetry grid -->
   <rect x="1" y="1" width="1158" height="698" rx="20" fill="url(#snBg)" stroke="url(#snBorder)" stroke-width="1.4"/>
-  <rect x="1" y="1" width="1158" height="698" rx="20" fill="url(#microStars)"/>
+  <rect x="1" y="1" width="1158" height="698" rx="20" fill="url(#snGrid)"/>
   <ellipse cx="550" cy="330" rx="260" ry="190" fill="url(#hubAura)"/>
   <ellipse cx="230" cy="330" rx="240" ry="230" fill="url(#leftAura)"/>
   <ellipse cx="930" cy="370" rx="220" ry="220" fill="url(#rightAura)"/>
 
   <!-- Header & category legend -->
   <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
-    <text x="42" y="42" fill="#A8C7E8" font-size="11.5" font-weight="700" letter-spacing="2.2">CONNECTED TECHNOLOGY NETWORK</text>
+    <text x="42" y="42" fill="#F5C451" font-size="11.5" font-weight="700" letter-spacing="2.2">CONNECTED TECHNOLOGY NETWORK</text>
 
-    <!-- Legend right -->
     <g transform="translate(605 26)">
-      <circle cx="8" cy="11" r="5" fill="#38BDF8"/>
-      <text x="20" y="15" fill="#DCE9F7" font-size="12" font-weight="500">Applied Experience</text>
+      <circle cx="8" cy="11" r="5" fill="#F5C451"/>
+      <text x="20" y="15" fill="#F8FAFC" font-size="12" font-weight="500">Applied Experience</text>
 
-      <circle cx="164" cy="11" r="5.5" fill="#0B1430" stroke="#8B5CF6" stroke-width="2"/>
-      <circle cx="164" cy="11" r="2.2" fill="#38BDF8"/>
-      <text x="177" y="15" fill="#DCE9F7" font-size="12" font-weight="500">Hands-on Learning</text>
+      <circle cx="164" cy="11" r="5.5" fill="#09132B" stroke="#38BDF8" stroke-width="2"/>
+      <circle cx="164" cy="11" r="2.2" fill="#F5C451"/>
+      <text x="177" y="15" fill="#F8FAFC" font-size="12" font-weight="500">Hands-on Learning</text>
 
-      <circle cx="322" cy="11" r="6" fill="none" stroke="#F0ABFC" stroke-width="1.4" stroke-dasharray="2.5 2"/>
-      <circle cx="322" cy="11" r="2.2" fill="#F0ABFC"/>
-      <text x="335" y="15" fill="#F8D7FE" font-size="12" font-weight="500">Currently Exploring</text>
+      <circle cx="322" cy="11" r="6" fill="none" stroke="#34D399" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+      <circle cx="322" cy="11" r="2.2" fill="#34D399"/>
+      <text x="335" y="15" fill="#D1FAE5" font-size="12" font-weight="500">Currently Exploring</text>
     </g>
-    <line x1="42" y1="58" x2="1118" y2="58" stroke="#A8C7E8" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="42" y1="58" x2="1118" y2="58" stroke="#94A3B8" stroke-opacity="0.2" stroke-width="1"/>
   </g>
 
-  <!-- Subtle orbital guide arcs centered on AI / ML hub (550, 330) -->
+  <!-- Astrolabe concentric guide arcs centered on AI / ML hub (550, 330) -->
   <g fill="none">
-    <ellipse cx="550" cy="330" rx="215" ry="140" transform="rotate(-10 550 330)" stroke="#38BDF8" stroke-opacity="0.14" stroke-width="1"/>
-    <ellipse cx="550" cy="330" rx="345" ry="222" transform="rotate(6 550 330)" stroke="#8B5CF6" stroke-opacity="0.15" stroke-width="1" stroke-dasharray="4 6"/>
-    <ellipse cx="550" cy="330" rx="455" ry="275" transform="rotate(-3 550 330)" stroke="#F0ABFC" stroke-opacity="0.09" stroke-width="1"/>
+    <circle cx="550" cy="330" r="158" stroke="#F5C451" stroke-opacity="0.14" stroke-width="0.9"/>
+    <ellipse cx="550" cy="330" rx="225" ry="145" transform="rotate(-10 550 330)" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1"/>
+    <ellipse cx="550" cy="330" rx="345" ry="222" transform="rotate(6 550 330)" stroke="#F5C451" stroke-opacity="0.15" stroke-width="1" stroke-dasharray="4 6"/>
+    <ellipse cx="550" cy="330" rx="455" ry="275" transform="rotate(-3 550 330)" stroke="#34D399" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="550" y1="68" x2="550" y2="635" stroke="#94A3B8" stroke-opacity="0.1" stroke-width="0.8"/>
+    <line x1="65" y1="330" x2="1095" y2="330" stroke="#94A3B8" stroke-opacity="0.1" stroke-width="0.8"/>
   </g>
 
-  <!-- Scattered ambient star accents -->
-  <g fill="#F7FBFF">
-    <circle cx="62" cy="150" r="1.2" opacity="0.55"/>
-    <circle cx="490" cy="92" r="1.4" opacity="0.6"/>
-    <circle cx="660" cy="112" r="1.1" opacity="0.5"/>
-    <circle cx="1088" cy="148" r="1.2" opacity="0.55"/>
-    <circle cx="732" cy="322" r="1.3" opacity="0.5"/>
-    <circle cx="88" cy="605" r="1.2" opacity="0.52"/>
-    <circle cx="670" cy="638" r="1.1" opacity="0.48"/>
-  </g>
-  <path d="M510 198 L511.4 202.6 L516 204 L511.4 205.4 L510 210 L508.6 205.4 L504 204 L508.6 202.6 Z" fill="#DCEFFF" opacity="0.65"/>
-  <path d="M688 260 L689.2 263.8 L693 265 L689.2 266.2 L688 270 L686.8 266.2 L683 265 L686.8 263.8 Z" fill="#F0ABFC" opacity="0.6"/>
-
-  <!-- ===================================================================== -->
-  <!-- CONNECTING PATHS                                                      -->
-  <!-- ===================================================================== -->
-
-  <!-- Primary hub links to sub-anchors -->
+  <!-- Connecting paths -->
   <g fill="none" stroke-linecap="round">
-    <!-- Applied Experience sub-hubs -->
-    <path d="M502 302 C430 264 382 246 315 225" stroke="url(#linkBlueViolet)" stroke-width="1.8" opacity="0.8"/>
-    <path d="M495 344 C412 372 340 390 255 410" stroke="url(#linkBlueViolet)" stroke-width="1.8" opacity="0.8"/>
-    <path d="M542 384 C530 428 520 458 505 495" stroke="url(#linkBlueViolet)" stroke-width="1.8" opacity="0.8"/>
-
-    <!-- Hands-on Learning sub-hub -->
-    <path d="M598 302 C665 268 718 246 785 225" stroke="#8B5CF6" stroke-width="1.7" stroke-opacity="0.78"/>
-
-    <!-- Currently Exploring sub-hub (dashed) -->
-    <path d="M600 352 C680 388 742 410 815 430" stroke="url(#linkVioletPink)" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <path d="M502 302 C430 264 382 246 315 225" stroke="url(#linkGoldCyan)" stroke-width="1.8" opacity="0.85"/>
+    <path d="M495 344 C412 372 340 390 255 410" stroke="url(#linkGoldCyan)" stroke-width="1.8" opacity="0.85"/>
+    <path d="M542 384 C530 428 520 458 505 495" stroke="url(#linkGoldCyan)" stroke-width="1.8" opacity="0.85"/>
+    <path d="M598 302 C665 268 718 246 785 225" stroke="#38BDF8" stroke-width="1.7" stroke-opacity="0.82"/>
+    <path d="M600 352 C680 388 742 410 815 430" stroke="url(#linkCyanEmerald)" stroke-width="1.6" stroke-dasharray="5 5"/>
   </g>
 
-  <!-- Applied Experience leaf links (solid) -->
-  <g fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round">
-    <!-- From ML & Vision sub-hub (315, 225) -->
+  <!-- Applied Experience leaf links -->
+  <g fill="none" stroke="#F5C451" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round">
     <path d="M315 225 Q235 190 165 145"/>
     <path d="M315 225 Q302 170 295 118"/>
     <path d="M315 225 Q376 175 430 140"/>
     <path d="M315 225 Q220 220 125 225"/>
     <path d="M315 225 Q272 260 225 290"/>
 
-    <!-- From Languages & Data sub-hub (255, 410) -->
     <path d="M255 410 Q180 385 115 345"/>
     <path d="M255 410 Q178 432 105 445"/>
     <path d="M255 410 Q222 470 195 525"/>
     <path d="M255 410 Q290 462 320 510"/>
 
-    <!-- From LLMs & Infrastructure sub-hub (505, 495) -->
     <path d="M505 495 Q448 462 395 425"/>
     <path d="M505 495 Q462 538 425 575"/>
     <path d="M505 495 Q526 542 545 580"/>
@@ -139,235 +114,201 @@
     <path d="M505 495 Q600 525 685 545"/>
   </g>
 
-  <!-- Subtle cross-constellation links within Applied Experience -->
-  <g fill="none" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="0.9" stroke-dasharray="2 3">
+  <!-- Cross-constellation circuit links -->
+  <g fill="none" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="0.9" stroke-dasharray="2 3">
     <path d="M165 145 L295 118 L430 140"/>
     <path d="M125 225 L115 345"/>
     <path d="M225 290 L395 425"/>
     <path d="M320 510 L425 575"/>
   </g>
 
-  <!-- Hands-on Learning leaf links (violet/cyan dual tone) -->
-  <g fill="none" stroke="#8B5CF6" stroke-opacity="0.65" stroke-width="1.35" stroke-linecap="round">
+  <!-- Hands-on Learning leaf links -->
+  <g fill="none" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.35" stroke-linecap="round">
     <path d="M785 225 Q778 182 775 145"/>
     <path d="M785 225 Q862 195 930 175"/>
     <path d="M785 225 Q852 252 915 265"/>
   </g>
-  <path d="M775 145 L930 175 L915 265" fill="none" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="0.9" stroke-dasharray="2 3"/>
+  <path d="M775 145 L930 175 L915 265" fill="none" stroke="#F5C451" stroke-opacity="0.25" stroke-width="0.9" stroke-dasharray="2 3"/>
 
-  <!-- Currently Exploring leaf links (dashed pink) -->
-  <g fill="none" stroke="#F0ABFC" stroke-opacity="0.65" stroke-width="1.35" stroke-dasharray="4 4" stroke-linecap="round">
+  <!-- Currently Exploring leaf links -->
+  <g fill="none" stroke="#34D399" stroke-opacity="0.68" stroke-width="1.35" stroke-dasharray="4 4" stroke-linecap="round">
     <path d="M815 430 Q838 404 860 385"/>
     <path d="M815 430 Q908 430 995 435"/>
     <path d="M815 430 Q872 482 935 520"/>
   </g>
-  <path d="M860 385 L995 435 L935 520" fill="none" stroke="#F0ABFC" stroke-opacity="0.24" stroke-width="0.9" stroke-dasharray="2 3"/>
+  <path d="M860 385 L995 435 L935 520" fill="none" stroke="#34D399" stroke-opacity="0.24" stroke-width="0.9" stroke-dasharray="2 3"/>
 
-  <!-- ===================================================================== -->
-  <!-- CENTRAL HUB: AI / ML                                                  -->
-  <!-- ===================================================================== -->
+  <!-- Central Hub: AI / ML -->
   <g transform="translate(550 330)">
-    <circle r="66" fill="none" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 4"/>
-    <circle r="54" fill="url(#coreGrad)" stroke="#8B5CF6" stroke-width="2"/>
-    <circle r="46" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
-    <text y="-4" text-anchor="middle" fill="#F7FBFF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0.4">AI / ML</text>
-    <text y="16" text-anchor="middle" fill="#B5E8FF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6">CORE FOCUS</text>
+    <circle r="68" fill="none" stroke="#F5C451" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle r="54" fill="url(#coreGrad)" stroke="#F5C451" stroke-width="2"/>
+    <circle r="46" fill="none" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1"/>
+    <text y="-4" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0.4">AI / ML</text>
+    <text y="16" text-anchor="middle" fill="#FDE68A" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6">CORE FOCUS</text>
   </g>
 
-  <!-- ===================================================================== -->
-  <!-- GROUP 01: APPLIED EXPERIENCE (14 nodes)                               -->
-  <!-- ===================================================================== -->
+  <!-- GROUP 01: APPLIED EXPERIENCE -->
   <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
-    <text x="42" y="90" fill="#38BDF8" font-size="11.5" font-weight="700" letter-spacing="1.8">01 · APPLIED EXPERIENCE</text>
-    <text x="42" y="107" fill="#94B5D8" font-size="11">Internships &amp; published engineering</text>
+    <text x="42" y="90" fill="#F5C451" font-size="11.5" font-weight="700" letter-spacing="1.8">01 · APPLIED EXPERIENCE</text>
+    <text x="42" y="107" fill="#94A3B8" font-size="11">Internships &amp; published engineering</text>
 
-    <!-- Sub-anchors -->
     <g filter="url(#glowSoft)">
-      <circle cx="315" cy="225" r="8" fill="#132A5A" stroke="#38BDF8" stroke-width="1.8"/>
-      <circle cx="315" cy="225" r="3" fill="#F7FBFF"/>
-      <circle cx="255" cy="410" r="8" fill="#132A5A" stroke="#38BDF8" stroke-width="1.8"/>
-      <circle cx="255" cy="410" r="3" fill="#F7FBFF"/>
-      <circle cx="505" cy="495" r="8" fill="#1B1F54" stroke="#8B5CF6" stroke-width="1.8"/>
-      <circle cx="505" cy="495" r="3" fill="#F7FBFF"/>
+      <circle cx="315" cy="225" r="8" fill="#0E224A" stroke="#F5C451" stroke-width="1.8"/>
+      <circle cx="315" cy="225" r="3" fill="#FFFBEB"/>
+      <circle cx="255" cy="410" r="8" fill="#0E224A" stroke="#38BDF8" stroke-width="1.8"/>
+      <circle cx="255" cy="410" r="3" fill="#FFFBEB"/>
+      <circle cx="505" cy="495" r="8" fill="#0E224A" stroke="#F5C451" stroke-width="1.8"/>
+      <circle cx="505" cy="495" r="3" fill="#FFFBEB"/>
     </g>
-    <text x="328" y="238" fill="#A8C7E8" font-size="10.5" font-weight="600" letter-spacing="0.6">ML &amp; Vision</text>
-    <text x="268" y="405" fill="#A8C7E8" font-size="10.5" font-weight="600" letter-spacing="0.6">Core &amp; Data</text>
-    <text x="518" y="490" fill="#D9CCFF" font-size="10.5" font-weight="600" letter-spacing="0.6">LLMs &amp; Systems</text>
+    <text x="328" y="238" fill="#CBD5E1" font-size="10.5" font-weight="600" letter-spacing="0.6">ML &amp; Vision</text>
+    <text x="268" y="405" fill="#CBD5E1" font-size="10.5" font-weight="600" letter-spacing="0.6">Core &amp; Data</text>
+    <text x="518" y="490" fill="#FDE68A" font-size="10.5" font-weight="600" letter-spacing="0.6">LLMs &amp; Systems</text>
 
-    <!-- Applied leaf nodes (solid sky-blue / violet stars) -->
-    <!-- PyTorch -->
+    <!-- Applied leaf nodes -->
     <g transform="translate(165 145)">
-      <circle r="11" fill="#38BDF8" fill-opacity="0.16"/>
-      <circle r="6" fill="#38BDF8" filter="url(#glowSoft)"/>
-      <text y="-16" text-anchor="middle" fill="#F7FBFF" font-size="13.5" font-weight="600">PyTorch</text>
+      <circle r="11" fill="#F5C451" fill-opacity="0.16"/>
+      <circle r="6" fill="#F5C451" filter="url(#glowSoft)"/>
+      <text y="-16" text-anchor="middle" fill="#F8FAFC" font-size="13.5" font-weight="600">PyTorch</text>
     </g>
-    <!-- TensorFlow -->
     <g transform="translate(295 118)">
-      <circle r="11" fill="#38BDF8" fill-opacity="0.16"/>
-      <circle r="6" fill="#38BDF8" filter="url(#glowSoft)"/>
-      <text y="-16" text-anchor="middle" fill="#F7FBFF" font-size="13.5" font-weight="600">TensorFlow</text>
+      <circle r="11" fill="#F5C451" fill-opacity="0.16"/>
+      <circle r="6" fill="#F5C451" filter="url(#glowSoft)"/>
+      <text y="-16" text-anchor="middle" fill="#F8FAFC" font-size="13.5" font-weight="600">TensorFlow</text>
     </g>
-    <!-- scikit-learn -->
     <g transform="translate(430 140)">
       <circle r="10.5" fill="#38BDF8" fill-opacity="0.16"/>
       <circle r="5.5" fill="#38BDF8" filter="url(#glowSoft)"/>
-      <text y="-15" text-anchor="middle" fill="#F7FBFF" font-size="13" font-weight="600">scikit-learn</text>
+      <text y="-15" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="600">scikit-learn</text>
     </g>
-    <!-- YOLO -->
     <g transform="translate(125 225)">
-      <circle r="10.5" fill="#38BDF8" fill-opacity="0.16"/>
-      <circle r="5.5" fill="#38BDF8" filter="url(#glowSoft)"/>
-      <text x="-14" y="4" text-anchor="end" fill="#F7FBFF" font-size="13.5" font-weight="600">YOLO</text>
+      <circle r="10.5" fill="#F5C451" fill-opacity="0.16"/>
+      <circle r="5.5" fill="#F5C451" filter="url(#glowSoft)"/>
+      <text x="-14" y="4" text-anchor="end" fill="#F8FAFC" font-size="13.5" font-weight="600">YOLO</text>
     </g>
-    <!-- ResNet18 -->
     <g transform="translate(225 290)">
       <circle r="10.5" fill="#38BDF8" fill-opacity="0.16"/>
       <circle r="5.5" fill="#38BDF8" filter="url(#glowSoft)"/>
-      <text y="23" text-anchor="middle" fill="#F7FBFF" font-size="13" font-weight="600">ResNet18</text>
+      <text y="23" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="600">ResNet18</text>
     </g>
 
-    <!-- Python -->
     <g transform="translate(115 345)">
-      <circle r="11.5" fill="#38BDF8" fill-opacity="0.18"/>
-      <circle r="6.2" fill="#38BDF8" filter="url(#glowSoft)"/>
-      <text x="-14" y="4" text-anchor="end" fill="#F7FBFF" font-size="14" font-weight="700">Python</text>
+      <circle r="11.5" fill="#F5C451" fill-opacity="0.2"/>
+      <circle r="6.2" fill="#F5C451" filter="url(#glowSoft)"/>
+      <text x="-14" y="4" text-anchor="end" fill="#F8FAFC" font-size="14" font-weight="700">Python</text>
     </g>
-    <!-- SQL -->
     <g transform="translate(105 445)">
       <circle r="10.5" fill="#38BDF8" fill-opacity="0.16"/>
       <circle r="5.5" fill="#38BDF8" filter="url(#glowSoft)"/>
-      <text x="-14" y="4" text-anchor="end" fill="#F7FBFF" font-size="13.5" font-weight="600">SQL</text>
+      <text x="-14" y="4" text-anchor="end" fill="#F8FAFC" font-size="13.5" font-weight="600">SQL</text>
     </g>
-    <!-- PostgreSQL -->
     <g transform="translate(195 525)">
       <circle r="10.5" fill="#38BDF8" fill-opacity="0.16"/>
       <circle r="5.5" fill="#38BDF8" filter="url(#glowSoft)"/>
-      <text y="23" text-anchor="middle" fill="#F7FBFF" font-size="13" font-weight="600">PostgreSQL</text>
+      <text y="23" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="600">PostgreSQL</text>
     </g>
-    <!-- SQLite -->
     <g transform="translate(320 510)">
       <circle r="10.5" fill="#38BDF8" fill-opacity="0.16"/>
       <circle r="5.5" fill="#38BDF8" filter="url(#glowSoft)"/>
-      <text y="23" text-anchor="middle" fill="#F7FBFF" font-size="13" font-weight="600">SQLite</text>
+      <text y="23" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="600">SQLite</text>
     </g>
 
-    <!-- FastAPI -->
     <g transform="translate(395 425)">
-      <circle r="10.5" fill="#8B5CF6" fill-opacity="0.18"/>
-      <circle r="5.5" fill="#38BDF8" filter="url(#glowSoft)"/>
-      <text x="-12" y="-12" text-anchor="end" fill="#F7FBFF" font-size="13" font-weight="600">FastAPI</text>
+      <circle r="10.5" fill="#F5C451" fill-opacity="0.16"/>
+      <circle r="5.5" fill="#F5C451" filter="url(#glowSoft)"/>
+      <text x="-12" y="-12" text-anchor="end" fill="#F8FAFC" font-size="13" font-weight="600">FastAPI</text>
     </g>
-    <!-- Llama -->
     <g transform="translate(425 575)">
-      <circle r="10.5" fill="#8B5CF6" fill-opacity="0.18"/>
-      <circle r="5.5" fill="#8B5CF6" filter="url(#glowSoft)"/>
-      <text y="23" text-anchor="middle" fill="#F7FBFF" font-size="13.5" font-weight="600">Llama</text>
+      <circle r="10.5" fill="#F5C451" fill-opacity="0.16"/>
+      <circle r="5.5" fill="#F5C451" filter="url(#glowSoft)"/>
+      <text y="23" text-anchor="middle" fill="#F8FAFC" font-size="13.5" font-weight="600">Llama</text>
     </g>
-    <!-- Qwen -->
     <g transform="translate(545 580)">
-      <circle r="10.5" fill="#8B5CF6" fill-opacity="0.18"/>
-      <circle r="5.5" fill="#8B5CF6" filter="url(#glowSoft)"/>
-      <text y="23" text-anchor="middle" fill="#F7FBFF" font-size="13.5" font-weight="600">Qwen</text>
+      <circle r="10.5" fill="#F5C451" fill-opacity="0.16"/>
+      <circle r="5.5" fill="#F5C451" filter="url(#glowSoft)"/>
+      <text y="23" text-anchor="middle" fill="#F8FAFC" font-size="13.5" font-weight="600">Qwen</text>
     </g>
-    <!-- MQTT -->
     <g transform="translate(615 470)">
       <circle r="10.5" fill="#38BDF8" fill-opacity="0.16"/>
       <circle r="5.5" fill="#38BDF8" filter="url(#glowSoft)"/>
-      <text x="14" y="4" text-anchor="start" fill="#F7FBFF" font-size="13" font-weight="600">MQTT</text>
+      <text x="14" y="4" text-anchor="start" fill="#F8FAFC" font-size="13" font-weight="600">MQTT</text>
     </g>
-    <!-- Docker -->
     <g transform="translate(685 545)">
       <circle r="10.5" fill="#38BDF8" fill-opacity="0.16"/>
       <circle r="5.5" fill="#38BDF8" filter="url(#glowSoft)"/>
-      <text x="14" y="4" text-anchor="start" fill="#F7FBFF" font-size="13" font-weight="600">Docker</text>
+      <text x="14" y="4" text-anchor="start" fill="#F8FAFC" font-size="13" font-weight="600">Docker</text>
     </g>
   </g>
 
-  <!-- ===================================================================== -->
-  <!-- GROUP 02: HANDS-ON LEARNING (3 nodes)                                 -->
-  <!-- ===================================================================== -->
+  <!-- GROUP 02: HANDS-ON LEARNING -->
   <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
-    <text x="770" y="90" fill="#D9CCFF" font-size="11.5" font-weight="700" letter-spacing="1.8">02 · HANDS-ON LEARNING</text>
-    <text x="770" y="107" fill="#94B5D8" font-size="11">Active implementation &amp; evaluation</text>
+    <text x="770" y="90" fill="#38BDF8" font-size="11.5" font-weight="700" letter-spacing="1.8">02 · HANDS-ON LEARNING</text>
+    <text x="770" y="107" fill="#94A3B8" font-size="11">Active implementation &amp; evaluation</text>
 
-    <!-- Sub-anchor -->
     <g filter="url(#glowSoft)">
-      <circle cx="785" cy="225" r="8" fill="#0B1430" stroke="#8B5CF6" stroke-width="2"/>
-      <circle cx="785" cy="225" r="3.2" fill="#38BDF8"/>
+      <circle cx="785" cy="225" r="8" fill="#09132B" stroke="#38BDF8" stroke-width="2"/>
+      <circle cx="785" cy="225" r="3.2" fill="#F5C451"/>
     </g>
 
-    <!-- RAG -->
     <g transform="translate(775 145)">
-      <circle r="12" fill="#8B5CF6" fill-opacity="0.14"/>
-      <circle r="6.5" fill="#0B1430" stroke="#8B5CF6" stroke-width="2.2"/>
-      <circle r="2.6" fill="#38BDF8"/>
-      <text x="16" y="4" text-anchor="start" fill="#F7FBFF" font-size="13.5" font-weight="600">RAG</text>
+      <circle r="12" fill="#38BDF8" fill-opacity="0.14"/>
+      <circle r="6.5" fill="#09132B" stroke="#38BDF8" stroke-width="2.2"/>
+      <circle r="2.6" fill="#F5C451"/>
+      <text x="16" y="4" text-anchor="start" fill="#F8FAFC" font-size="13.5" font-weight="600">RAG</text>
     </g>
-    <!-- Embeddings -->
     <g transform="translate(930 175)">
-      <circle r="12" fill="#8B5CF6" fill-opacity="0.14"/>
-      <circle r="6.5" fill="#0B1430" stroke="#8B5CF6" stroke-width="2.2"/>
-      <circle r="2.6" fill="#38BDF8"/>
-      <text x="16" y="4" text-anchor="start" fill="#F7FBFF" font-size="13.5" font-weight="600">Embeddings</text>
+      <circle r="12" fill="#38BDF8" fill-opacity="0.14"/>
+      <circle r="6.5" fill="#09132B" stroke="#38BDF8" stroke-width="2.2"/>
+      <circle r="2.6" fill="#F5C451"/>
+      <text x="16" y="4" text-anchor="start" fill="#F8FAFC" font-size="13.5" font-weight="600">Embeddings</text>
     </g>
-    <!-- Ollama -->
     <g transform="translate(915 265)">
-      <circle r="12" fill="#8B5CF6" fill-opacity="0.14"/>
-      <circle r="6.5" fill="#0B1430" stroke="#8B5CF6" stroke-width="2.2"/>
-      <circle r="2.6" fill="#38BDF8"/>
-      <text x="16" y="4" text-anchor="start" fill="#F7FBFF" font-size="13.5" font-weight="600">Ollama</text>
+      <circle r="12" fill="#38BDF8" fill-opacity="0.14"/>
+      <circle r="6.5" fill="#09132B" stroke="#38BDF8" stroke-width="2.2"/>
+      <circle r="2.6" fill="#F5C451"/>
+      <text x="16" y="4" text-anchor="start" fill="#F8FAFC" font-size="13.5" font-weight="600">Ollama</text>
     </g>
   </g>
 
-  <!-- ===================================================================== -->
-  <!-- GROUP 03: CURRENTLY EXPLORING (3 nodes)                               -->
-  <!-- ===================================================================== -->
+  <!-- GROUP 03: CURRENTLY EXPLORING -->
   <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
-    <text x="770" y="340" fill="#F0ABFC" font-size="11.5" font-weight="700" letter-spacing="1.8">03 · CURRENTLY EXPLORING</text>
-    <text x="770" y="357" fill="#C4B5E3" font-size="11">Ongoing research &amp; prototyping</text>
+    <text x="770" y="340" fill="#34D399" font-size="11.5" font-weight="700" letter-spacing="1.8">03 · CURRENTLY EXPLORING</text>
+    <text x="770" y="357" fill="#94A3B8" font-size="11">Ongoing research &amp; prototyping</text>
 
-    <!-- Sub-anchor -->
     <g>
-      <circle cx="815" cy="430" r="11" fill="none" stroke="#F0ABFC" stroke-width="1.2" stroke-dasharray="2.5 2.5" opacity="0.75"/>
-      <circle cx="815" cy="430" r="4" fill="#F0ABFC" filter="url(#glowSoft)"/>
+      <circle cx="815" cy="430" r="11" fill="none" stroke="#34D399" stroke-width="1.2" stroke-dasharray="2.5 2.5" opacity="0.75"/>
+      <circle cx="815" cy="430" r="4" fill="#34D399" filter="url(#glowSoft)"/>
     </g>
 
-    <!-- AI Agents -->
     <g transform="translate(860 385)">
-      <circle r="11.5" fill="none" stroke="#F0ABFC" stroke-width="1.3" stroke-dasharray="2.5 2"/>
-      <circle r="4.5" fill="#F0ABFC" filter="url(#glowSoft)"/>
-      <text x="16" y="4" text-anchor="start" fill="#F8D7FE" font-size="13.5" font-weight="600">AI Agents</text>
+      <circle r="11.5" fill="none" stroke="#34D399" stroke-width="1.3" stroke-dasharray="2.5 2"/>
+      <circle r="4.5" fill="#34D399" filter="url(#glowSoft)"/>
+      <text x="16" y="4" text-anchor="start" fill="#D1FAE5" font-size="13.5" font-weight="600">AI Agents</text>
     </g>
-    <!-- Advanced RAG -->
     <g transform="translate(995 435)">
-      <circle r="11.5" fill="none" stroke="#F0ABFC" stroke-width="1.3" stroke-dasharray="2.5 2"/>
-      <circle r="4.5" fill="#F0ABFC" filter="url(#glowSoft)"/>
-      <text x="16" y="4" text-anchor="start" fill="#F8D7FE" font-size="13.5" font-weight="600">Advanced RAG</text>
+      <circle r="11.5" fill="none" stroke="#34D399" stroke-width="1.3" stroke-dasharray="2.5 2"/>
+      <circle r="4.5" fill="#34D399" filter="url(#glowSoft)"/>
+      <text x="16" y="4" text-anchor="start" fill="#D1FAE5" font-size="13.5" font-weight="600">Advanced RAG</text>
     </g>
-    <!-- Agentic Workflows -->
     <g transform="translate(935 520)">
-      <circle r="11.5" fill="none" stroke="#F0ABFC" stroke-width="1.3" stroke-dasharray="2.5 2"/>
-      <circle r="4.5" fill="#F0ABFC" filter="url(#glowSoft)"/>
-      <text x="16" y="4" text-anchor="start" fill="#F8D7FE" font-size="13.5" font-weight="600">Agentic Workflows</text>
+      <circle r="11.5" fill="none" stroke="#34D399" stroke-width="1.3" stroke-dasharray="2.5 2"/>
+      <circle r="4.5" fill="#34D399" filter="url(#glowSoft)"/>
+      <text x="16" y="4" text-anchor="start" fill="#D1FAE5" font-size="13.5" font-weight="600">Agentic Workflows</text>
     </g>
   </g>
 
-  <!-- ===================================================================== -->
-  <!-- SEPARATE DEVELOPMENT TOOLS DOCK (Git)                                 -->
-  <!-- ===================================================================== -->
+  <!-- DEVELOPMENT TOOLS DOCK (Git) -->
   <g transform="translate(770 612)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
-    <rect width="348" height="52" rx="12" fill="#0D193B" fill-opacity="0.88" stroke="#A8C7E8" stroke-opacity="0.28" stroke-width="1.1"/>
-    <text x="18" y="30" fill="#A8C7E8" font-size="11" font-weight="700" letter-spacing="1.6">DEVELOPMENT TOOLS</text>
-    <line x1="196" y1="13" x2="196" y2="39" stroke="#A8C7E8" stroke-opacity="0.24" stroke-width="1"/>
-    <!-- Minimal Git branch motif -->
+    <rect width="348" height="52" rx="12" fill="#09132B" fill-opacity="0.92" stroke="#F5C451" stroke-opacity="0.34" stroke-width="1.1"/>
+    <text x="18" y="30" fill="#FDE68A" font-size="11" font-weight="700" letter-spacing="1.6">DEVELOPMENT TOOLS</text>
+    <line x1="196" y1="13" x2="196" y2="39" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1"/>
     <g transform="translate(216 17)" stroke="#38BDF8" stroke-width="1.6" fill="none" stroke-linecap="round">
       <line x1="4" y1="2" x2="4" y2="16"/>
       <path d="M4 11 C4 7 13 9 13 5"/>
-      <circle cx="4" cy="3" r="2.2" fill="#0D193B"/>
-      <circle cx="4" cy="15" r="2.2" fill="#0D193B"/>
-      <circle cx="13" cy="4" r="2.2" fill="#38BDF8"/>
+      <circle cx="4" cy="3" r="2.2" fill="#09132B"/>
+      <circle cx="4" cy="15" r="2.2" fill="#09132B"/>
+      <circle cx="13" cy="4" r="2.2" fill="#F5C451"/>
     </g>
-    <text x="242" y="31" fill="#F7FBFF" font-size="14" font-weight="600">Git</text>
-    <text x="272" y="30.5" fill="#94B5D8" font-size="11.5">· Version Control</text>
+    <text x="242" y="31" fill="#F8FAFC" font-size="14" font-weight="600">Git</text>
+    <text x="272" y="30.5" fill="#94A3B8" font-size="11.5">· Version Control</text>
   </g>
 </svg>

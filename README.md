@@ -1,40 +1,54 @@
 <div align="center">
   <a href="https://github.com/ShraddhaParmar09">
-    <img src="assets/banners/profile-banner.svg" alt="Shraddha Parmar — AI / ML Engineer" width="100%" />
+    <img src="assets/banners/hero-starry-circuit.jpg" alt="Starry Night circuitry, cosmic astrolabe, cypress silhouette, and wireframe horizon — Shraddha Parmar" width="100%" />
   </a>
 
   <p>
-    <a href="#about-me">About</a> &nbsp;·&nbsp;
-    <a href="#skills-network">Skills Network</a> &nbsp;·&nbsp;
-    <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-    <a href="#experience">Experience</a> &nbsp;·&nbsp;
-    <a href="#github-statistics">Contributions</a> &nbsp;·&nbsp;
-    <a href="#currently-exploring">Exploring</a> &nbsp;·&nbsp;
-    <a href="#lets-connect">Connect</a>
+    <a href="https://github.com/ShraddhaParmar09">
+      <img src="assets/illustrations/link-github.svg" alt="GitHub: ShraddhaParmar09" width="188" />
+    </a>
+    &nbsp;
+    <a href="https://www.linkedin.com/in/shraddhaa-parmar/">
+      <img src="assets/illustrations/link-linkedin.svg" alt="LinkedIn: Shraddha Parmar" width="188" />
+    </a>
+    &nbsp;
+    <a href="mailto:shraddhaparmar2709@gmail.com">
+      <img src="assets/illustrations/link-email.svg" alt="Email: shraddhaparmar2709@gmail.com" width="234" />
+    </a>
   </p>
 
-  <img src="assets/illustrations/editorial-title.svg" alt="" width="380" />
+  <p>
+    <sub>
+      <a href="#about-me">About</a> &nbsp;·&nbsp;
+      <a href="#skills-network">Focus Radar</a> &nbsp;·&nbsp;
+      <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+      <a href="#experience">Experience</a> &nbsp;·&nbsp;
+      <a href="#github-statistics">Contributions</a> &nbsp;·&nbsp;
+      <a href="#currently-exploring">Exploring</a> &nbsp;·&nbsp;
+      <a href="#lets-connect">Connect</a>
+    </sub>
+  </p>
 </div>
 
 <table width="100%">
   <tr>
-    <td width="64%" valign="middle">
-      <h3><em>Building intelligent things, one experiment at a time.</em></h3>
+    <td width="62%" valign="middle">
+      <h3><em>Where art, nature, and machine intelligence converge.</em></h3>
       <p>
         <strong>Shraddha Parmar</strong> — <strong>AI / ML Engineer</strong><br />
-        <code>Computer Vision</code> &nbsp;·&nbsp; <code>Machine Learning</code> &nbsp;·&nbsp; <code>Generative AI</code>
+        <code>Computer Vision</code> &nbsp;·&nbsp; <code>Machine Learning</code> &nbsp;·&nbsp; <code>Generative AI</code> &nbsp;·&nbsp; <code>Edge AI</code>
       </p>
       <p>
-        I build practical AI systems from experimentation to deployment — spanning computer vision models, edge-optimized speech and sensor pipelines, and grounded retrieval workflows.
+        Building intelligent things, one experiment at a time. I craft practical AI systems from experimentation to deployment — spanning computer vision models, edge-optimized speech and sensor pipelines, and grounded retrieval workflows.
       </p>
     </td>
-    <td width="36%" align="center" valign="middle">
-      <img src="assets/illustrations/orbital-decoration.svg" alt="Minimalist orbital artwork in midnight navy, violet, blue, and soft pink" width="220" />
+    <td width="38%" align="center" valign="middle">
+      <img src="assets/illustrations/art-astrolabe.jpg" alt="Cosmic astrolabe with concentric gold and cyan orbital rings, sun, Earth, and crescent moon on obsidian night canvas" width="250" />
     </td>
   </tr>
 </table>
 
-<img src="assets/dividers/section-divider.svg" alt="" width="100%" />
+<img src="assets/dividers/art-strip-divider.jpg" alt="" width="100%" height="12" />
 
 <a id="about-me"></a>
 ## About Me
@@ -70,22 +84,15 @@
 <img src="assets/dividers/section-divider.svg" alt="" width="100%" />
 
 <a id="skills-network"></a>
-## Connected Technology Skills Network
+## Technology Radar &amp; Stack
 
 <p>
-  <em>Central focus: <strong>AI / ML</strong> — distinguishing technologies applied in production and published work from active hands-on learning and current exploration.</em>
+  <em>Central focus: <strong>AI / ML</strong> — balancing applied engineering across internships and published systems with active hands-on learning and exploration.</em>
 </p>
 
 <div align="center">
-  <img src="assets/illustrations/skills-network.svg" alt="Connected Technology Skills Network centered on AI / ML, distinguishing Applied Experience, Hands-on Learning, Currently Exploring, and Git under Development Tools" width="100%" />
+  <img src="assets/illustrations/skills-radar.svg" alt="AI/ML Focus Radar and Technology Spectrum distinguishing Applied Experience, Hands-on Learning, Currently Exploring, and Git under Development Tools" width="100%" />
 </div>
-
-<p align="center">
-  <sub>
-    <strong>Development Tools:</strong> <code>Git</code> &nbsp;·&nbsp; Version Control &nbsp;|&nbsp;
-    <strong>Key:</strong> Solid = Applied Experience · Dual-tone Ring = Hands-on Learning · Dashed = Currently Exploring
-  </sub>
-</p>
 
 <img src="assets/dividers/section-divider.svg" alt="" width="100%" />
 
@@ -113,7 +120,7 @@
       </p>
     </td>
     <td width="46%" align="center" valign="middle">
-      <img src="assets/illustrations/project-osv5m.svg" alt="OSV5M Location Image Classifier visual architecture showing stylized geolocation map, street-view input, ResNet18 residual skip connections, and FastAPI top-3 inference" width="100%" />
+      <img src="assets/illustrations/project-osv5m.svg" alt="Painterly night Earth cartography and geolocation light rays converging on an astrolabe star" width="100%" />
       <p><sub><strong>81.73%</strong> pilot validation accuracy · <code>0.7980</code> macro F1</sub></p>
     </td>
   </tr>
@@ -121,6 +128,10 @@
 
 <table width="100%">
   <tr>
+    <td width="46%" align="center" valign="middle">
+      <img src="assets/illustrations/project-documind.svg" alt="Illuminated manuscripts and botanical fern leaves streaming light into a crystal prism of grounded verification" width="100%" />
+      <p><sub><strong>100%</strong> safe refusal on unanswerable evals · <code>1.000</code> Precision@3 / Recall@3 / MRR</sub></p>
+    </td>
     <td width="54%" valign="top">
       <p><code>PROJECT 02</code> &nbsp;·&nbsp; <sub>DocuMind AI · Grounded RAG System</sub></p>
       <h4>
@@ -138,10 +149,6 @@
         &nbsp;—&nbsp;
         <a href="https://github.com/ShraddhaParmar09/DocuMind-AI"><strong>View Repository →</strong></a>
       </p>
-    </td>
-    <td width="46%" align="center" valign="middle">
-      <img src="assets/illustrations/project-documind.svg" alt="DocuMind AI grounded RAG pipeline showing TXT and PDF ingestion, page-aware chunking, all-MiniLM-L6-v2 embeddings and ChromaDB cosine retrieval, and Ollama qwen2.5:3b verification" width="100%" />
-      <p><sub><strong>100%</strong> safe refusal on unanswerable evals · <code>1.000</code> Precision@3 / Recall@3 / MRR</sub></p>
     </td>
   </tr>
 </table>
@@ -169,7 +176,7 @@
       </p>
     </td>
     <td width="46%" align="center" valign="middle">
-      <img src="assets/illustrations/project-loft.svg" alt="LOFT Smart-Home AI architecture showing connected Voice Assistant, CCTV Detection, and Sensor Automation modules for Convasys Technologies" width="100%" />
+      <img src="assets/illustrations/project-loft.svg" alt="Twilight glass-loft architectural sanctuary among cypress trees with acoustic ripples and optical vision arcs" width="100%" />
       <p><sub>Demonstrated live at <strong>Smart Home Expo 2026</strong>, Mumbai</sub></p>
     </td>
   </tr>
@@ -177,6 +184,10 @@
 
 <table width="100%">
   <tr>
+    <td width="46%" align="center" valign="middle">
+      <img src="assets/illustrations/project-isro.svg" alt="Cosmic acoustic aurora ribbons flowing through astrolabe rings onto a faceted edge-AI silicon jewel" width="100%" />
+      <p><sub>Edge speech recognition research · Space Applications Centre</sub></p>
+    </td>
     <td width="54%" valign="top">
       <p><code>RESEARCH INTERNSHIP</code> &nbsp;·&nbsp; <sub>January – April 2025</sub></p>
       <h4>Gaganyaan Voice Interaction AI Research</h4>
@@ -187,10 +198,6 @@
       <p>
         <code>Python</code> · <code>TensorFlow</code> · <code>NVIDIA Jetson</code> · <code>Quantization</code> · <code>Pruning</code>
       </p>
-    </td>
-    <td width="46%" align="center" valign="middle">
-      <img src="assets/illustrations/project-isro.svg" alt="Gaganyaan Voice AI research pipeline showing noisy speech processing, TensorFlow recognition model optimization, and NVIDIA Jetson edge platform" width="100%" />
-      <p><sub>Edge speech recognition research · Space Applications Centre</sub></p>
     </td>
   </tr>
 </table>
@@ -233,7 +240,7 @@
 <table width="100%">
   <tr>
     <td width="34%" align="center" valign="middle">
-      <img src="assets/illustrations/constellation-decoration.svg" alt="Connected star-node illustration in violet, sky blue, and soft pink" width="240" />
+      <img src="assets/illustrations/constellation-decoration.svg" alt="Connected nature and telemetry constellation in gold, cyan, and emerald" width="240" />
     </td>
     <td width="66%" valign="top">
       <p><sub><em>Ongoing learning and experimentation — separate from applied internship and production work.</em></sub></p>
@@ -248,7 +255,7 @@
   </tr>
 </table>
 
-<img src="assets/dividers/section-divider.svg" alt="" width="100%" />
+<img src="assets/dividers/art-strip-divider.jpg" alt="" width="100%" height="12" />
 
 <a id="lets-connect"></a>
 ## Let's Connect
@@ -258,17 +265,7 @@
     Open to AI / ML engineering roles, applied research collaborations, and thoughtful intelligent-systems work.
   </p>
   <p>
-    <a href="https://github.com/ShraddhaParmar09">
-      <img src="assets/illustrations/link-github.svg" alt="GitHub: ShraddhaParmar09" width="210" />
-    </a>
-    &nbsp;
-    <a href="https://www.linkedin.com/in/shraddhaa-parmar/">
-      <img src="assets/illustrations/link-linkedin.svg" alt="LinkedIn: Shraddha Parmar" width="210" />
-    </a>
-    &nbsp;
-    <a href="mailto:shraddhaparmar2709@gmail.com">
-      <img src="assets/illustrations/link-email.svg" alt="Email: shraddhaparmar2709@gmail.com" width="262" />
-    </a>
+    <img src="assets/illustrations/art-footer-connect.jpg" alt="Wireframe constellation hands cradling a blooming golden starlight seed and emerald leaves above still water" width="84%" />
   </p>
   <p>
     <sub>

@@ -1,203 +1,122 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="osv-title osv-desc">
-  <title id="osv-title">OSV5M Location Image Classifier — Visual Architecture</title>
-  <desc id="osv-desc">Editorial illustration showing a stylized geographical map, street-view image tiles, and a ResNet-style neural network with skip connections resolving to a location prediction.</desc>
+  <title id="osv-title">OSV5M Geolocation Vision — Artistic Illustration</title>
+  <desc id="osv-desc">Painterly night Earth horizon with Starry Night swirling gold and cyan sky currents, glowing cartographic globe arcs, wireframe coastal terrain, and converging geolocation light rays.</desc>
   <defs>
-    <linearGradient id="osvBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071226"/>
-      <stop offset="0.52" stop-color="#0B1430"/>
-      <stop offset="1" stop-color="#130B2E"/>
+    <linearGradient id="osvArtBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04070F"/>
+      <stop offset="0.55" stop-color="#08132B"/>
+      <stop offset="1" stop-color="#0B1B3E"/>
     </linearGradient>
-    <linearGradient id="osvBorder" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.48"/>
-      <stop offset="0.5" stop-color="#8B5CF6" stop-opacity="0.56"/>
-      <stop offset="1" stop-color="#F0ABFC" stop-opacity="0.45"/>
-    </linearGradient>
-    <radialGradient id="mapGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.2"/>
-      <stop offset="1" stop-color="#071226" stop-opacity="0"/>
+    <radialGradient id="osvSun" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFFBEB" stop-opacity="0.95"/>
+      <stop offset="0.25" stop-color="#F5C451" stop-opacity="0.55"/>
+      <stop offset="0.65" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#08132B" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="netGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.24"/>
-      <stop offset="1" stop-color="#130B2E" stop-opacity="0"/>
+    <radialGradient id="osvGlobe" cx="42%" cy="38%" r="62%">
+      <stop offset="0" stop-color="#133A6E"/>
+      <stop offset="0.55" stop-color="#0A1E44"/>
+      <stop offset="1" stop-color="#040914"/>
     </radialGradient>
-    <linearGradient id="flowGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.85"/>
-      <stop offset="0.55" stop-color="#8B5CF6" stop-opacity="0.85"/>
-      <stop offset="1" stop-color="#F0ABFC" stop-opacity="0.9"/>
+    <linearGradient id="osvSwirlGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F5C451" stop-opacity="0.08"/>
+      <stop offset="0.5" stop-color="#F5C451" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0.2"/>
     </linearGradient>
-    <linearGradient id="skipArcGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.7"/>
-      <stop offset="1" stop-color="#F0ABFC" stop-opacity="0.85"/>
+    <linearGradient id="osvSwirlCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.15"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0.35"/>
     </linearGradient>
-    <filter id="softPin" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+    <filter id="osvGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
+    <clipPath id="globeClip">
+      <circle cx="215" cy="224" r="136"/>
+    </clipPath>
   </defs>
 
-  <!-- Canvas -->
-  <rect x="1" y="1" width="598" height="358" rx="18" fill="url(#osvBg)" stroke="url(#osvBorder)" stroke-width="1.4"/>
-  <ellipse cx="170" cy="145" rx="150" ry="115" fill="url(#mapGlow)"/>
-  <ellipse cx="445" cy="185" rx="145" ry="115" fill="url(#netGlow)"/>
+  <!-- Night Sky Canvas -->
+  <rect x="1" y="1" width="598" height="358" rx="18" fill="url(#osvArtBg)" stroke="#F5C451" stroke-opacity="0.35" stroke-width="1.2"/>
 
-  <!-- Top editorial label -->
-  <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
-    <text x="26" y="34" fill="#38BDF8" font-size="10.5" font-weight="700" letter-spacing="2">OSV5M · GEOLOCATION VISION</text>
-    <text x="574" y="34" text-anchor="end" fill="#A8C7E8" font-size="10.5" font-weight="600" letter-spacing="1.2">RESNET18 INFERENCE</text>
-    <line x1="26" y1="46" x2="574" y2="46" stroke="#A8C7E8" stroke-opacity="0.16" stroke-width="1"/>
-  </g>
-
-  <!-- ===================================================================== -->
-  <!-- LEFT: STYLIZED WORLD MAP + GRATICULE + MARKERS                        -->
-  <!-- ===================================================================== -->
-  <g transform="translate(26 64)">
-    <rect width="268" height="164" rx="12" fill="#091636" fill-opacity="0.78" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
-
-    <!-- Latitude / longitude graticule lines -->
-    <g stroke="#38BDF8" stroke-opacity="0.12" stroke-width="0.8" fill="none">
-      <line x1="12" y1="44" x2="256" y2="44"/>
-      <line x1="12" y1="82" x2="256" y2="82"/>
-      <line x1="12" y1="120" x2="256" y2="120"/>
-      <path d="M74 12 Q56 82 74 152"/>
-      <line x1="134" y1="12" x2="134" y2="152"/>
-      <path d="M194 12 Q212 82 194 152"/>
-    </g>
-
-    <!-- Minimalist stylized world continent silhouettes -->
-    <g fill="#1A3366" fill-opacity="0.75" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="0.9">
-      <!-- Americas -->
-      <path d="M36 32 L68 28 L82 46 L72 68 L62 76 L76 92 L88 106 L74 138 L62 142 L58 112 L50 86 L34 62 Z"/>
-      <!-- Europe / Africa -->
-      <path d="M114 34 L144 30 L152 48 L138 58 L148 74 L156 100 L138 134 L126 128 L122 96 L110 74 L116 54 Z"/>
-      <!-- Asia / Oceania -->
-      <path d="M158 32 L218 28 L234 52 L214 78 L194 86 L176 72 L160 56 Z"/>
-      <path d="M206 106 L232 104 L238 124 L214 128 Z"/>
-    </g>
-
-    <!-- Geolocation marker pins & connections -->
-    <g stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="2.5 2.5" fill="none">
-      <path d="M62 56 L132 48 L196 58"/>
-      <path d="M74 108 L136 96 L222 115"/>
-    </g>
-
-    <g filter="url(#softPin)">
-      <circle cx="62" cy="56" r="3.5" fill="#38BDF8"/>
-      <circle cx="132" cy="48" r="4" fill="#F0ABFC"/>
-      <circle cx="196" cy="58" r="3.5" fill="#38BDF8"/>
-      <circle cx="74" cy="108" r="3.2" fill="#8B5CF6"/>
-      <circle cx="222" cy="115" r="3.5" fill="#38BDF8"/>
-    </g>
-    <!-- Active target reticle on selected location -->
-    <circle cx="132" cy="48" r="10" fill="none" stroke="#F0ABFC" stroke-width="1.1" stroke-dasharray="2 2"/>
-  </g>
-
-  <!-- ===================================================================== -->
-  <!-- BOTTOM LEFT: STREET-VIEW IMAGE TILES + CV RETICLE                     -->
-  <!-- ===================================================================== -->
-  <!-- Tile 1 (back tilted slightly) -->
-  <g transform="translate(36 248)">
-    <rect width="98" height="74" rx="8" fill="#0E1D45" stroke="#8B5CF6" stroke-opacity="0.5" stroke-width="1.1"/>
-    <!-- Minimalist horizon + street perspective -->
-    <path d="M8 52 L90 52" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
-    <path d="M36 52 L20 68 M62 52 L78 68" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.2"/>
-    <rect x="18" y="26" width="16" height="26" rx="2" fill="#172B5E" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="0.9"/>
-    <rect x="64" y="22" width="18" height="30" rx="2" fill="#172B5E" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="0.9"/>
-    <!-- Viewfinder corner brackets -->
-    <path d="M6 12 V6 H12 M86 6 H92 V12 M6 62 V68 H12 M86 68 H92 V62" fill="none" stroke="#38BDF8" stroke-width="1.3"/>
-  </g>
-
-  <!-- Tile 2 (foreground street-view frame) -->
-  <g transform="translate(154 242)">
-    <rect width="128" height="86" rx="9" fill="#10214D" stroke="#38BDF8" stroke-opacity="0.72" stroke-width="1.3"/>
-    <rect x="8" y="8" width="112" height="52" rx="5" fill="#08132E"/>
-    <!-- Stylized street-view scene -->
-    <line x1="12" y1="42" x2="116" y2="42" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="0.9"/>
-    <path d="M54 42 L34 58 M74 42 L94 58" stroke="#F0ABFC" stroke-opacity="0.65" stroke-width="1.3"/>
-    <rect x="20" y="22" width="14" height="20" rx="1.5" fill="#1A3269"/>
-    <rect x="38" y="16" width="16" height="26" rx="1.5" fill="#223D7D"/>
-    <rect x="78" y="20" width="20" height="22" rx="1.5" fill="#1A3269"/>
-    <circle cx="96" cy="20" r="3" fill="#F0ABFC" opacity="0.85"/>
-    <!-- Viewfinder focus reticle -->
-    <path d="M14 18 V12 H20 M108 12 H114 V18 M14 50 V56 H20 M108 56 H114 V50" fill="none" stroke="#38BDF8" stroke-width="1.2"/>
-    <text x="64" y="75" text-anchor="middle" fill="#DCE9F7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="0.8">STREET-VIEW INPUT</text>
-  </g>
-
-  <!-- Connector from map pin + image tile into ResNet backbone -->
+  <!-- Starry Night Swirling Sky Currents -->
   <g fill="none" stroke-linecap="round">
-    <path d="M158 112 C240 112 276 155 322 175" stroke="#F0ABFC" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="3 3"/>
-    <path d="M282 285 C304 285 312 232 326 212" stroke="url(#flowGrad)" stroke-width="1.8"/>
+    <path d="M-20 112 C90 52 175 154 285 96 C370 50 435 128 525 84 C565 65 595 75 620 92" stroke="url(#osvSwirlCyan)" stroke-width="4.5" opacity="0.55"/>
+    <path d="M-10 124 C95 66 180 166 290 108 C375 62 440 140 530 96" stroke="url(#osvSwirlGold)" stroke-width="2.4" opacity="0.82"/>
+    <path d="M12 138 C108 82 186 178 296 122 C382 78 446 150 542 110" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.6"/>
+    <!-- Spiral vortex brushstroke top-left -->
+    <path d="M108 88 C90 70 122 50 142 66 C160 80 145 108 118 106 C86 104 74 68 98 46 C125 22 172 42 172 82" stroke="#F5C451" stroke-opacity="0.48" stroke-width="1.8"/>
+    <path d="M114 82 C104 72 120 60 132 70 C140 78 130 94 116 92" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.4"/>
   </g>
 
-  <!-- ===================================================================== -->
-  <!-- RIGHT: RESNET-STYLE RESIDUAL NETWORK & INFERENCE HEAD                 -->
-  <!-- ===================================================================== -->
-  <g transform="translate(322 86)">
-    <!-- Subtle network frame -->
-    <rect width="252" height="242" rx="12" fill="#091534" fill-opacity="0.62" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1"/>
-    <text x="16" y="24" fill="#D9CCFF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">RESIDUAL FEATURE PIPELINE</text>
-
-    <!-- Feature map tensor blocks (progressively deeper/compact) -->
-    <!-- Stage 1 -->
-    <g transform="translate(20 68)">
-      <rect width="22" height="96" rx="4" fill="#12285C" stroke="#38BDF8" stroke-opacity="0.8" stroke-width="1.3"/>
-      <line x1="5" y1="24" x2="17" y2="24" stroke="#38BDF8" stroke-opacity="0.35"/>
-      <line x1="5" y1="48" x2="17" y2="48" stroke="#38BDF8" stroke-opacity="0.35"/>
-      <line x1="5" y1="72" x2="17" y2="72" stroke="#38BDF8" stroke-opacity="0.35"/>
-    </g>
-
-    <!-- Stage 2 -->
-    <g transform="translate(64 80)">
-      <rect width="20" height="72" rx="4" fill="#182560" stroke="#6384F7" stroke-opacity="0.8" stroke-width="1.3"/>
-      <line x1="4" y1="24" x2="16" y2="24" stroke="#8B5CF6" stroke-opacity="0.4"/>
-      <line x1="4" y1="48" x2="16" y2="48" stroke="#8B5CF6" stroke-opacity="0.4"/>
-    </g>
-
-    <!-- Stage 3 -->
-    <g transform="translate(106 90)">
-      <rect width="18" height="52" rx="4" fill="#211D63" stroke="#8B5CF6" stroke-opacity="0.88" stroke-width="1.3"/>
-      <line x1="4" y1="26" x2="14" y2="26" stroke="#F0ABFC" stroke-opacity="0.4"/>
-    </g>
-
-    <!-- Stage 4 -->
-    <g transform="translate(146 98)">
-      <rect width="16" height="36" rx="4" fill="#2A1B64" stroke="#B67CF9" stroke-opacity="0.9" stroke-width="1.3"/>
-    </g>
-
-    <!-- Forward spine connections -->
-    <g stroke="#8B5CF6" stroke-opacity="0.7" stroke-width="1.4">
-      <line x1="42" y1="116" x2="64" y2="116"/>
-      <line x1="84" y1="116" x2="106" y2="116"/>
-      <line x1="124" y1="116" x2="146" y2="116"/>
-    </g>
-
-    <!-- Residual Skip Connections (characteristic ResNet identity arcs) -->
-    <g fill="none" stroke-linecap="round">
-      <path d="M31 68 C48 40 98 40 115 90" stroke="url(#skipArcGrad)" stroke-width="1.5"/>
-      <path d="M74 152 C92 178 136 178 154 134" stroke="#38BDF8" stroke-opacity="0.72" stroke-width="1.4" stroke-dasharray="3 2.5"/>
-      <circle cx="115" cy="90" r="3.2" fill="#F0ABFC" filter="url(#softPin)"/>
-      <circle cx="154" cy="134" r="3" fill="#38BDF8" filter="url(#softPin)"/>
-    </g>
-    <text x="92" y="47" text-anchor="middle" fill="#B5E8FF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.6">SKIP CONNECTION</text>
-
-    <!-- Linear classification head & output node -->
-    <g stroke="#F0ABFC" stroke-opacity="0.55" stroke-width="1.1">
-      <line x1="162" y1="108" x2="196" y2="92"/>
-      <line x1="162" y1="116" x2="196" y2="116"/>
-      <line x1="162" y1="124" x2="196" y2="140"/>
-    </g>
-    <circle cx="204" cy="92" r="5" fill="#16285A" stroke="#38BDF8" stroke-width="1.4"/>
-    <circle cx="204" cy="116" r="7" fill="#F0ABFC" filter="url(#softPin)"/>
-    <circle cx="204" cy="140" r="5" fill="#16285A" stroke="#8B5CF6" stroke-width="1.4"/>
-
-    <!-- Inference output pill (no fake metric numbers) -->
-    <g transform="translate(16 190)">
-      <rect width="220" height="36" rx="9" fill="#0F1D44" stroke="#F0ABFC" stroke-opacity="0.45" stroke-width="1.1"/>
-      <circle cx="18" cy="18" r="4.5" fill="#F0ABFC"/>
-      <text x="32" y="16" fill="#F8D7FE" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1">FASTAPI INFERENCE</text>
-      <text x="32" y="29" fill="#DCE9F7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500">Top-3 Country Predictions</text>
-    </g>
+  <!-- Astrolabe Geolocation Sun/Beacon (top right) -->
+  <ellipse cx="458" cy="128" rx="110" ry="110" fill="url(#osvSun)"/>
+  <g transform="translate(458 128)">
+    <circle r="66" fill="none" stroke="#F5C451" stroke-opacity="0.32" stroke-width="0.9"/>
+    <circle r="50" fill="none" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="0.9" stroke-dasharray="3 4"/>
+    <ellipse rx="84" ry="26" transform="rotate(-18)" fill="none" stroke="#F5C451" stroke-opacity="0.55" stroke-width="1.1"/>
+    <line x1="-92" y1="0" x2="92" y2="0" stroke="#94A3B8" stroke-opacity="0.25" stroke-width="0.8"/>
+    <line x1="0" y1="-78" x2="0" y2="78" stroke="#94A3B8" stroke-opacity="0.25" stroke-width="0.8"/>
+    <circle r="14" fill="#FFFBEB" filter="url(#osvGlow)"/>
   </g>
+
+  <!-- Painterly Illuminated Earth / Cartography Sphere (bottom-left) -->
+  <circle cx="215" cy="224" r="136" fill="url(#osvGlobe)" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.3"/>
+  <g clip-path="url(#globeClip)">
+    <!-- Graticule latitude/longitude curves -->
+    <g fill="none" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="0.9">
+      <ellipse cx="215" cy="224" rx="136" ry="44" transform="rotate(-14 215 224)"/>
+      <ellipse cx="215" cy="224" rx="136" ry="88" transform="rotate(-14 215 224)"/>
+      <ellipse cx="215" cy="224" rx="52" ry="136" transform="rotate(-14 215 224)"/>
+      <ellipse cx="215" cy="224" rx="98" ry="136" transform="rotate(-14 215 224)"/>
+    </g>
+    <!-- Stylized painterly continents & coastal lights -->
+    <path d="M118 175 Q148 154 176 172 T222 168 Q238 192 212 214 T165 248 Q132 232 118 175 Z" fill="#0F3B5E" fill-opacity="0.72" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+    <path d="M238 148 Q282 142 318 178 Q336 220 296 258 Q266 232 254 196 Z" fill="#0F3B5E" fill-opacity="0.68" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+    <path d="M150 264 Q210 250 282 274 L322 330 H120 Z" fill="#0C2C4A" fill-opacity="0.75"/>
+  </g>
+
+  <!-- Sweeping Telemetry Sightlines from Earth Points to Astrolabe Star -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M168 188 Q305 110 458 128" stroke="#F5C451" stroke-opacity="0.82" stroke-width="1.35"/>
+    <path d="M268 192 Q365 142 458 128" stroke="#38BDF8" stroke-opacity="0.78" stroke-width="1.25"/>
+    <path d="M214 252 Q355 210 458 128" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.15" stroke-dasharray="4 3"/>
+  </g>
+
+  <!-- Glowing Geolocation Pins on Earth -->
+  <g filter="url(#osvGlow)">
+    <circle cx="168" cy="188" r="4.5" fill="#F5C451"/>
+    <circle cx="268" cy="192" r="4" fill="#38BDF8"/>
+    <circle cx="214" cy="252" r="4" fill="#34D399"/>
+    <circle cx="138" cy="222" r="3" fill="#F5C451"/>
+    <circle cx="295" cy="236" r="3" fill="#38BDF8"/>
+  </g>
+
+  <!-- Foreground 3D Wireframe Horizon Ridge & Ocean Water (right-bottom) -->
+  <path d="M1 292 Q150 278 310 298 T599 286 V341 Q599 359 581 359 H19 Q1 359 1 341 Z" fill="#040814" fill-opacity="0.86"/>
+  <g fill="none" stroke="#34D399" stroke-opacity="0.42" stroke-width="0.9">
+    <path d="M330 295 L385 262 L438 282 L496 250 L552 276 L598 260"/>
+    <path d="M352 298 L400 276 L448 292 L500 268 L548 288" stroke="#38BDF8" stroke-opacity="0.38"/>
+    <line x1="385" y1="262" x2="400" y2="276"/>
+    <line x1="496" y1="250" x2="500" y2="268"/>
+  </g>
+  <line x1="20" y1="304" x2="580" y2="304" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+  <line x1="390" y1="316" x2="525" y2="316" stroke="#F5C451" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="420" y1="328" x2="496" y2="328" stroke="#F5C451" stroke-opacity="0.38" stroke-width="1.1" stroke-linecap="round"/>
+
+  <!-- Subtle Starfield -->
+  <g fill="#FFFBEB" opacity="0.72">
+    <circle cx="48" cy="48" r="1.2"/>
+    <circle cx="242" cy="46" r="1.3"/>
+    <circle cx="348" cy="64" r="1.1"/>
+    <circle cx="556" cy="52" r="1.4"/>
+    <circle cx="540" cy="208" r="1.1"/>
+  </g>
+
+  <!-- Minimalist Editorial Caption -->
+  <text x="24" y="340" fill="#CBD5E1" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.8" opacity="0.88">OSV5M · GEOLOCATION VISION</text>
 </svg>

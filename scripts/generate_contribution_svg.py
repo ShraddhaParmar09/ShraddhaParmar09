@@ -41,11 +41,11 @@ query($login: String!) {
 """
 
 LEVEL_STYLE = {
-    "NONE": ("#101D42", "#1B2E61", 0.92),
-    "FIRST_QUARTILE": ("#2C3A7B", "#3B4FA0", 1.0),
-    "SECOND_QUARTILE": ("#5E49D6", "#7460EC", 1.0),
-    "THIRD_QUARTILE": ("#8B5CF6", "#A78BFA", 1.0),
-    "FOURTH_QUARTILE": ("#38BDF8", "#7DD3FC", 1.0),
+    "NONE": ("#0B152B", "#18284D", 0.92),
+    "FIRST_QUARTILE": ("#0F3D3E", "#1B5E5F", 1.0),
+    "SECOND_QUARTILE": ("#0E7490", "#2297B6", 1.0),
+    "THIRD_QUARTILE": ("#38BDF8", "#7DD3FC", 1.0),
+    "FOURTH_QUARTILE": ("#F5C451", "#FDE68A", 1.0),
 }
 
 MONTH_NAMES = [
@@ -186,7 +186,7 @@ def render_contribution_svg(calendar: dict, login: str) -> str:
                 cx = x + cell / 2
                 cy = y + cell / 2
                 cells_svg.append(
-                    f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="1.4" fill="#F0ABFC" opacity="0.95"/>'
+                    f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="1.4" fill="#FFFBEB" opacity="0.95"/>'
                 )
 
     day_labels = [
@@ -219,7 +219,7 @@ def render_contribution_svg(calendar: dict, login: str) -> str:
         )
         if lvl == "FOURTH_QUARTILE":
             legend_swatches.append(
-                f'<circle cx="{sx + 5.5}" cy="{legend_y - 4}" r="1.3" fill="#F0ABFC"/>'
+                f'<circle cx="{sx + 5.5}" cy="{legend_y - 4}" r="1.3" fill="#FFFBEB"/>'
             )
 
     safe_login = escape(login)
@@ -231,18 +231,18 @@ def render_contribution_svg(calendar: dict, login: str) -> str:
   <desc id="ca-desc">Verified GitHub contribution calendar for {safe_login}: {total:,} {contrib_noun} across {safe_range}.</desc>
   <defs>
     <linearGradient id="caBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071226"/>
-      <stop offset="0.52" stop-color="#0B1430"/>
-      <stop offset="1" stop-color="#130B2E"/>
+      <stop offset="0" stop-color="#050811"/>
+      <stop offset="0.52" stop-color="#09132B"/>
+      <stop offset="1" stop-color="#0D1B3E"/>
     </linearGradient>
     <linearGradient id="caBorder" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.45"/>
-      <stop offset="0.5" stop-color="#8B5CF6" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#F0ABFC" stop-opacity="0.45"/>
+      <stop offset="0" stop-color="#F5C451" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0.45"/>
     </linearGradient>
     <radialGradient id="caAura" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#0B1430" stop-opacity="0"/>
+      <stop offset="0" stop-color="#F5C451" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#09132B" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
@@ -250,11 +250,11 @@ def render_contribution_svg(calendar: dict, login: str) -> str:
   <ellipse cx="{width * 0.55:.1f}" cy="{height * 0.52:.1f}" rx="{width * 0.36:.1f}" ry="95" fill="url(#caAura)"/>
 
   <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
-    <text x="30" y="34" fill="#38BDF8" font-size="11" font-weight="700" letter-spacing="2">CONTRIBUTION CALENDAR</text>
-    <text x="30" y="53" fill="#F7FBFF" font-size="14" font-weight="600">{total:,} {contrib_noun}</text>
-    <text x="{width - 30}" y="34" text-anchor="end" fill="#D9CCFF" font-size="11.5" font-weight="600">@{safe_login}</text>
-    <text x="{width - 30}" y="52" text-anchor="end" fill="#94B5D8" font-size="11">{safe_range}</text>
-    <line x1="30" y1="64" x2="{width - 30}" y2="64" stroke="#A8C7E8" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="30" y="34" fill="#F5C451" font-size="11" font-weight="700" letter-spacing="2">CONTRIBUTION CALENDAR</text>
+    <text x="30" y="53" fill="#F8FAFC" font-size="14" font-weight="600">{total:,} {contrib_noun}</text>
+    <text x="{width - 30}" y="34" text-anchor="end" fill="#38BDF8" font-size="11.5" font-weight="600">@{safe_login}</text>
+    <text x="{width - 30}" y="52" text-anchor="end" fill="#94A3B8" font-size="11">{safe_range}</text>
+    <line x1="30" y1="64" x2="{width - 30}" y2="64" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1"/>
 
     {''.join(month_labels)}
     {''.join(day_labels_svg)}
