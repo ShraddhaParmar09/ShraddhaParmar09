@@ -121,12 +121,8 @@
 
 <table width="100%">
   <tr>
-    <td width="24%" valign="top">
-      <p><code>PROJECT 02</code></p>
-      <p><strong>DocuMind AI</strong><br /><sub>Grounded RAG System</sub></p>
-      <p><strong>100%</strong><br /><sub>Safe refusal on unanswerable evals</sub></p>
-    </td>
-    <td width="76%" valign="top">
+    <td width="54%" valign="top">
+      <p><code>PROJECT 02</code> &nbsp;·&nbsp; <sub>DocuMind AI · Grounded RAG System</sub></p>
       <h4>
         <a href="https://github.com/ShraddhaParmar09/DocuMind-AI">DocuMind AI — Grounded RAG System</a>
       </h4>
@@ -142,6 +138,10 @@
         &nbsp;—&nbsp;
         <a href="https://github.com/ShraddhaParmar09/DocuMind-AI"><strong>View Repository →</strong></a>
       </p>
+    </td>
+    <td width="46%" align="center" valign="middle">
+      <img src="assets/illustrations/project-documind.svg" alt="DocuMind AI grounded RAG pipeline showing TXT and PDF ingestion, page-aware chunking, all-MiniLM-L6-v2 embeddings and ChromaDB cosine retrieval, and Ollama qwen2.5:3b verification" width="100%" />
+      <p><sub><strong>100%</strong> safe refusal on unanswerable evals · <code>1.000</code> Precision@3 / Recall@3 / MRR</sub></p>
     </td>
   </tr>
 </table>
@@ -177,15 +177,25 @@
 
 <table width="100%">
   <tr>
-    <td width="28%" valign="top">
-      <p><strong>ISRO — Space Applications Centre</strong><br />AI/ML Research Trainee<br /><em>January – April 2025</em></p>
-    </td>
-    <td width="72%" valign="top">
+    <td width="54%" valign="top">
+      <p><code>RESEARCH INTERNSHIP</code> &nbsp;·&nbsp; <sub>January – April 2025</sub></p>
+      <h4>Gaganyaan Voice Interaction AI Research</h4>
+      <p><strong>ISRO — Space Applications Centre</strong> · AI/ML Research Trainee</p>
       <p>
         Contributed to AI/ML research for Gaganyaan voice interaction systems, building real-time voice command recognition models in <strong>Python</strong> and <strong>TensorFlow</strong> optimized via quantization and pruning for <strong>NVIDIA Jetson</strong> hardware.
       </p>
+      <p>
+        <code>Python</code> · <code>TensorFlow</code> · <code>NVIDIA Jetson</code> · <code>Quantization</code> · <code>Pruning</code>
+      </p>
+    </td>
+    <td width="46%" align="center" valign="middle">
+      <img src="assets/illustrations/project-isro.svg" alt="Gaganyaan Voice AI research pipeline showing noisy speech processing, TensorFlow recognition model optimization, and NVIDIA Jetson edge platform" width="100%" />
+      <p><sub>Edge speech recognition research · Space Applications Centre</sub></p>
     </td>
   </tr>
+</table>
+
+<table width="100%">
   <tr>
     <td width="28%" valign="top">
       <p><strong>InfoLabz</strong><br />Python Django Intern<br /><em>June – July 2024</em></p>
