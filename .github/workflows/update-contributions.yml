@@ -1,0 +1,64 @@
+name: Update GitHub Contribution Artwork
+
+on:
+  schedule:
+    # Daily run at 02:17 UTC (jittered off the top of the hour)
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-contribution-svg
+  cancel-in-progress: false
+
+jobs:
+  update-contributions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check authentication secret
+        id: auth-check
+        env:
+          PROFILE_READ_TOKEN: ${{ secrets.PROFILE_READ_TOKEN }}
+        run: |
+          if [ -z "$PROFILE_READ_TOKEN" ]; then
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::PROFILE_READ_TOKEN secret is not configured. Workflow remains safely inactive until configured."
+          else
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Python
+        if: steps.auth-check.outputs.configured == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate contribution SVG via GitHub GraphQL
+        if: steps.auth-check.outputs.configured == 'true'
+        env:
+          PROFILE_READ_TOKEN: ${{ secrets.PROFILE_READ_TOKEN }}
+          GITHUB_USERNAME: ShraddhaParmar09
+        run: |
+          python scripts/generate_contribution_svg.py --output assets/illustrations/contribution-art.svg
+
+      - name: Commit updated SVG if changed
+        if: steps.auth-check.outputs.configured == 'true'
+        run: |
+          if [ ! -f assets/illustrations/contribution-art.svg ]; then
+            echo "No SVG generated; skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/illustrations/contribution-art.svg
+          if git diff --cached --quiet; then
+            echo "No changes to assets/illustrations/contribution-art.svg."
+            exit 0
+          fi
+          git commit -m "Update contribution artwork SVG"
+          git push

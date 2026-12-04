@@ -4,194 +4,248 @@
   </a>
 
   <p>
-    <a href="#about-me">About Me</a> ·
-    <a href="#tech-stack">Tech Stack</a> ·
-    <a href="#featured-projects">Featured Projects</a> ·
-    <a href="#github-statistics">GitHub Statistics</a> ·
-    <a href="#currently-exploring">Currently Exploring</a> ·
-    <a href="#lets-connect">Let's Connect</a>
+    <a href="#about-me">About</a> &nbsp;·&nbsp;
+    <a href="#skills-network">Skills Network</a> &nbsp;·&nbsp;
+    <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+    <a href="#experience">Experience</a> &nbsp;·&nbsp;
+    <a href="#github-statistics">Contributions</a> &nbsp;·&nbsp;
+    <a href="#currently-exploring">Exploring</a> &nbsp;·&nbsp;
+    <a href="#lets-connect">Connect</a>
   </p>
 
-  <img src="assets/illustrations/hero-terminal.svg" alt="Terminal-style introduction for Shraddha Parmar, AI and ML Engineer" width="100%" />
+  <img src="assets/illustrations/editorial-title.svg" alt="" width="380" />
 </div>
+
+<table width="100%">
+  <tr>
+    <td width="64%" valign="middle">
+      <h3><em>Building intelligent things, one experiment at a time.</em></h3>
+      <p>
+        <strong>Shraddha Parmar</strong> — <strong>AI / ML Engineer</strong><br />
+        <code>Computer Vision</code> &nbsp;·&nbsp; <code>Machine Learning</code> &nbsp;·&nbsp; <code>Generative AI</code>
+      </p>
+      <p>
+        I build practical AI systems from experimentation to deployment — spanning computer vision models, edge-optimized speech and sensor pipelines, and grounded retrieval workflows.
+      </p>
+    </td>
+    <td width="36%" align="center" valign="middle">
+      <img src="assets/illustrations/orbital-decoration.svg" alt="Minimalist orbital artwork in midnight navy, violet, blue, and soft pink" width="220" />
+    </td>
+  </tr>
+</table>
 
 <img src="assets/dividers/section-divider.svg" alt="" width="100%" />
 
+<a id="about-me"></a>
 ## About Me
 
 <table width="100%">
   <tr>
-    <td width="68%" valign="top">
+    <td width="60%" valign="top">
       <p>
-        I am <strong>Shraddha Parmar</strong>, an <strong>AI / ML Engineer</strong> from Ahmedabad, Gujarat working across <strong>Computer Vision</strong>, <strong>Generative AI</strong>, and <strong>Edge AI</strong> deployment — building practical models and taking them from training to real-world systems.
+        Grounded in <strong>Computer Engineering</strong> and driven by curiosity, I focus on turning machine learning ideas into dependable, measurable software systems.
       </p>
       <p>
-        My work spans neural network optimization for embedded hardware, real-time vision and voice pipelines, and grounded retrieval systems backed by deterministic evaluation.
+        My work brings together hands-on experimentation, careful evaluation, and creative problem-solving — from fine-tuning vision models and optimizing neural networks for embedded hardware to designing fail-closed retrieval pipelines.
       </p>
     </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="assets/illustrations/orbital-decoration.svg" alt="Geometric ring illustration" width="210" />
-    </td>
-  </tr>
-</table>
-
-### Currently Working
-
-<div align="center">
-  <img src="assets/illustrations/currently-working.svg" alt="Currently Working dashboard showing active repositories OSV5M Location Image Classifier and DocuMind AI, and AI/ML interests" width="100%" />
-</div>
-
-### Experience
-
-- **AI/ML Research Intern — Convasys Technologies** *(February – May 2026)*
-  - Contributed to the **LOFT AI** smart-home platform across voice assistant, conversational AI, and sensor automation workflows.
-  - Implemented real-time CCTV detection using **YOLO**, language model pipelines with **Llama** and **Qwen**, and multilingual translation using **NLLB**.
-  - Deployed edge AI workloads on **NVIDIA RTX** GPUs and **Hailo** accelerators, backed by **MQTT** messaging and **PostgreSQL** / **SQLite** storage.
-  - Demonstrated the live system at **Smart Home Expo 2026** in Mumbai.
-- **AI/ML Research Trainee — ISRO — Space Applications Centre** *(January – April 2025)*
-  - Contributed to AI/ML research for Gaganyaan voice interaction systems.
-  - Built real-time voice command recognition models using **Python** and **TensorFlow**, deployed on **NVIDIA Jetson** hardware with quantization and pruning optimization.
-- **Python Django Intern — InfoLabz** *(June – July 2024)*
-  - Developed backend web features using **Python**, **Django**, **Django ORM**, **SQLite**, and **REST APIs**.
-
-### Education
-
-- **B.E. in Computer Engineering** — L.D. College of Engineering *(2022–2025)* · CGPA: **8.51**
-- **Diploma in Computer Engineering** — Government Polytechnic for Girls, Surat *(2019–2022)* · CGPA: **9.71**
-
-<img src="assets/dividers/section-divider.svg" alt="" width="100%" />
-
-## Tech Stack
-
-<div align="center">
-  <img src="assets/illustrations/tech-stack-map.svg" alt="Connected technology map grouping ML and Computer Vision, LLMs and RAG, Edge AI and Hardware, and APIs, Data, and MLOps" width="100%" />
-</div>
-
-<details>
-  <summary>View technologies by category</summary>
-  <ul>
-    <li><strong>ML &amp; Computer Vision:</strong> Python, PyTorch, TensorFlow, scikit-learn, YOLO, ResNet18, NumPy, Pandas, Speech / ASR</li>
-    <li><strong>LLMs, RAG &amp; Generative AI:</strong> RAG, Llama, Qwen, Ollama, NLLB, Hugging Face, ChromaDB, Sentence Transformers, AI Agents <em>(Learning)</em></li>
-    <li><strong>Edge AI &amp; Hardware:</strong> NVIDIA Jetson Orin, NVIDIA RTX GPUs, Hailo Accelerators, MQTT / IoT, Quantization, Model Pruning</li>
-    <li><strong>APIs, Data &amp; MLOps:</strong> FastAPI, Streamlit, Django, REST APIs, PostgreSQL, SQLite, Docker, Git &amp; GitHub, Linux</li>
-  </ul>
-</details>
-
-<img src="assets/dividers/section-divider.svg" alt="" width="100%" />
-
-## Featured Projects
-
-<table width="100%">
-  <tr>
-    <td valign="top">
-      <h3>
-        <code>01</code> · <a href="https://github.com/ShraddhaParmar09/location-image-classifier-mlops">Location Image Classifier — OSV5M</a>
-      </h3>
-      <p>
-        End-to-end geographical image classification system built on the OSV5M dataset using a fine-tuned <strong>ResNet18</strong> backbone in <strong>PyTorch</strong> and served through a structured <strong>FastAPI</strong> inference service.
-      </p>
+    <td width="40%" valign="top">
+      <p><strong>Education</strong></p>
       <ul>
-        <li><strong>Model &amp; Task:</strong> Transfer learning pipeline with custom CNN experimentation and fine-tuned <strong>ResNet18</strong> for geolocation image classification.</li>
-        <li><strong>Validation Result:</strong> Achieved <strong>81.73%</strong> pilot validation accuracy.</li>
-        <li><strong>Deployment:</strong> Packaged with <strong>FastAPI</strong> for reproducible inference serving and MLOps workflows.</li>
+        <li>
+          <strong>B.E. Computer Engineering</strong><br />
+          L.D. College of Engineering · <em>2022–2025</em><br />
+          CGPA: <strong>8.51</strong>
+        </li>
+        <li>
+          <strong>Diploma in Computer Engineering</strong><br />
+          Government Polytechnic for Girls, Surat · <em>2019–2022</em><br />
+          Score: <strong>9.71</strong>
+        </li>
       </ul>
-      <p>
-        <code>Python</code> · <code>PyTorch</code> · <code>ResNet18</code> · <code>FastAPI</code> · <code>Computer Vision</code> · <code>MLOps</code>
-      </p>
-      <p>
-        <a href="https://github.com/ShraddhaParmar09/location-image-classifier-mlops"><strong>Explore Repository →</strong></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<table width="100%">
-  <tr>
-    <td valign="top">
-      <h3>
-        <code>02</code> · <a href="https://github.com/ShraddhaParmar09/DocuMind-AI">DocuMind AI — Grounded RAG System</a>
-      </h3>
-      <p>
-        Local document question-answering application for TXT and PDF files designed around <strong>fail-closed evidence verification</strong> so answers stay strictly grounded in retrieved context.
-      </p>
-      <ul>
-        <li><strong>Retrieval Pipeline:</strong> Page-aware chunking, <code>all-MiniLM-L6-v2</code> embeddings, similarity thresholding, and source-diverse retrieval in <strong>ChromaDB</strong>.</li>
-        <li><strong>Verification:</strong> Local <strong>Ollama</strong> (<code>qwen2.5:3b</code>) generation paired with deterministic quote-to-chunk matching and independent claim entailment checks.</li>
-        <li><strong>Testing &amp; Evaluation:</strong> Backed by 69 unit/regression tests and an isolated answer and retrieval evaluation suite.</li>
-      </ul>
-      <p>
-        <code>Python</code> · <code>RAG</code> · <code>ChromaDB</code> · <code>Ollama</code> · <code>Sentence Transformers</code> · <code>Streamlit</code>
-      </p>
-      <p>
-        <a href="https://github.com/ShraddhaParmar09/DocuMind-AI"><strong>Explore Repository →</strong></a>
-      </p>
     </td>
   </tr>
 </table>
 
 <img src="assets/dividers/section-divider.svg" alt="" width="100%" />
 
-## GitHub Statistics
+<a id="skills-network"></a>
+## Connected Technology Skills Network
 
-<p align="center">
-  <a href="https://github.com/ShraddhaParmar09">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ShraddhaParmar09&theme=tokyonight" alt="GitHub Statistics for ShraddhaParmar09" width="340" />
-  </a>
-  <a href="https://github.com/ShraddhaParmar09">
-    <img src="https://streak-stats.demolab.com?user=ShraddhaParmar09&hide_border=false&background=0B1430&border=1E2D5A&ring=8B5CF6&fire=F0ABFC&currStreakNum=F7FBFF&sideNums=F7FBFF&currStreakLabel=38BDF8&sideLabels=8B5CF6&dates=94A3B8" alt="GitHub Contribution Streak for ShraddhaParmar09" width="465" />
-  </a>
+<p>
+  <em>Central focus: <strong>AI / ML</strong> — distinguishing technologies applied in production and published work from active hands-on learning and current exploration.</em>
 </p>
 
-<p align="center">
-  <a href="https://github.com/ShraddhaParmar09">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShraddhaParmar09&theme=tokyonight" alt="Contribution activity graph and GitHub profile details for ShraddhaParmar09" width="820" />
-  </a>
-</p>
+<div align="center">
+  <img src="assets/illustrations/skills-network.svg" alt="Connected Technology Skills Network centered on AI / ML, distinguishing Applied Experience, Hands-on Learning, Currently Exploring, and Git under Development Tools" width="100%" />
+</div>
 
 <p align="center">
   <sub>
-    Live statistics rely on external rendering services. Direct GitHub links remain available below if any card is unavailable:<br />
-    <a href="https://github.com/ShraddhaParmar09">GitHub Profile</a> ·
-    <a href="https://github.com/ShraddhaParmar09?tab=repositories">Public Repositories</a> ·
-    <a href="https://github.com/ShraddhaParmar09/location-image-classifier-mlops">OSV5M Location Classifier</a> ·
-    <a href="https://github.com/ShraddhaParmar09/DocuMind-AI">DocuMind AI</a>
+    <strong>Development Tools:</strong> <code>Git</code> &nbsp;·&nbsp; Version Control &nbsp;|&nbsp;
+    <strong>Key:</strong> Solid = Applied Experience · Dual-tone Ring = Hands-on Learning · Dashed = Currently Exploring
   </sub>
 </p>
 
 <img src="assets/dividers/section-divider.svg" alt="" width="100%" />
 
-## Currently Exploring
-
-<div align="center">
-  <img src="assets/illustrations/constellation-decoration.svg" alt="Connected node illustration" width="260" />
-</div>
+<a id="featured-projects"></a>
+## Featured Projects
 
 <table width="100%">
   <tr>
-    <td width="30%" valign="top"><strong>Retrieval-Augmented Generation (RAG)</strong></td>
-    <td valign="top">Exploring hybrid BM25 + dense retrieval, cross-encoder reranking, chunking trade-offs, and deterministic evidence verification.</td>
+    <td width="54%" valign="top">
+      <p><code>PROJECT 01</code> &nbsp;·&nbsp; <sub>OSV5M · Computer Vision</sub></p>
+      <h4>
+        <a href="https://github.com/ShraddhaParmar09/location-image-classifier-mlops">Location Image Classifier (OSV5M)</a>
+      </h4>
+      <p>
+        Country-level geographical image classification on a balanced 1,000-image, 10-country pilot subset of OSV5M, using sequence-aware splitting (803 train / 197 validation) to prevent location leakage.
+      </p>
+      <ul>
+        <li>Fine-tuned a <strong>ResNet18</strong> backbone in <strong>PyTorch</strong>, reaching <strong>81.73%</strong> pilot validation accuracy (<code>0.7980</code> macro F1).</li>
+        <li>Packaged inference behind a <strong>FastAPI</strong> service (<code>GET /health</code>, <code>POST /predict</code> returning top-3 predictions) with automated API tests.</li>
+      </ul>
+      <p>
+        <code>Python</code> · <code>PyTorch</code> · <code>ResNet18</code> · <code>FastAPI</code>
+        &nbsp;—&nbsp;
+        <a href="https://github.com/ShraddhaParmar09/location-image-classifier-mlops"><strong>View Repository →</strong></a>
+      </p>
+    </td>
+    <td width="46%" align="center" valign="middle">
+      <img src="assets/illustrations/project-osv5m.svg" alt="OSV5M Location Image Classifier visual architecture showing stylized geolocation map, street-view input, ResNet18 residual skip connections, and FastAPI top-3 inference" width="100%" />
+      <p><sub><strong>81.73%</strong> pilot validation accuracy · <code>0.7980</code> macro F1</sub></p>
+    </td>
   </tr>
+</table>
+
+<table width="100%">
   <tr>
-    <td valign="top"><strong>Large Language Models (LLMs)</strong></td>
-    <td valign="top">Experimenting with local inference workflows, structured output validation, and reducing unsupported model claims.</td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>AI Agents</strong></td>
-    <td valign="top">Learning tool-calling agent patterns, multi-step task execution, and grounded verification loops.</td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Applied Vision &amp; Edge AI</strong></td>
-    <td valign="top">Refining practical model optimization, quantization, and FastAPI / accelerator deployment workflows.</td>
+    <td width="24%" valign="top">
+      <p><code>PROJECT 02</code></p>
+      <p><strong>DocuMind AI</strong><br /><sub>Grounded RAG System</sub></p>
+      <p><strong>100%</strong><br /><sub>Safe refusal on unanswerable evals</sub></p>
+    </td>
+    <td width="76%" valign="top">
+      <h4>
+        <a href="https://github.com/ShraddhaParmar09/DocuMind-AI">DocuMind AI — Grounded RAG System</a>
+      </h4>
+      <p>
+        Local document question-answering system for <code>.txt</code> and <code>.pdf</code> files built around <strong>fail-closed evidence verification</strong> so answers stay strictly traceable to retrieved context.
+      </p>
+      <ul>
+        <li>Combines page-aware chunking, <code>all-MiniLM-L6-v2</code> embeddings, similarity-filtered ChromaDB retrieval, and local <strong>Ollama</strong> (<code>qwen2.5:3b</code>) inference.</li>
+        <li>Enforces deterministic quote-to-chunk matching and independent claim entailment verification; isolated evaluations achieved <code>100%</code> (8/8) on answerable queries, <code>100%</code> (8/8) safe refusal on unanswerable queries, and <code>1.000</code> Precision@3 / Recall@3 / MRR.</li>
+      </ul>
+      <p>
+        <code>Python</code> · <code>Retrieval-Augmented Generation</code> · <code>Embeddings</code> · <code>Ollama</code>
+        &nbsp;—&nbsp;
+        <a href="https://github.com/ShraddhaParmar09/DocuMind-AI"><strong>View Repository →</strong></a>
+      </p>
+    </td>
   </tr>
 </table>
 
 <img src="assets/dividers/section-divider.svg" alt="" width="100%" />
 
+<a id="experience"></a>
+## Internship &amp; Research Experience
+
+<table width="100%">
+  <tr>
+    <td width="54%" valign="top">
+      <p><code>FEATURED INTERNSHIP</code> &nbsp;·&nbsp; <sub>February – May 2026</sub></p>
+      <h4>LOFT Smart-Home AI Platform</h4>
+      <p><strong>Convasys Technologies</strong> · AI/ML Research Intern</p>
+      <p>
+        Contributed to applied AI pipelines across voice interaction, conversational assistance, and sensor-driven smart-home automation, demonstrated live at <strong>Smart Home Expo 2026</strong> in Mumbai.
+      </p>
+      <ul>
+        <li>Implemented real-time CCTV detection using <strong>YOLO</strong>, conversational workflows with <strong>Llama</strong> and <strong>Qwen</strong>, and multilingual translation using <strong>NLLB</strong>.</li>
+        <li>Deployed edge AI workloads on <strong>NVIDIA RTX</strong> GPUs and <strong>Hailo</strong> accelerators, backed by <strong>MQTT</strong> messaging and <strong>PostgreSQL</strong> / <strong>SQLite</strong> storage.</li>
+      </ul>
+      <p>
+        <code>YOLO</code> · <code>Llama</code> · <code>Qwen</code> · <code>MQTT</code> · <code>PostgreSQL</code> · <code>SQLite</code>
+      </p>
+    </td>
+    <td width="46%" align="center" valign="middle">
+      <img src="assets/illustrations/project-loft.svg" alt="LOFT Smart-Home AI architecture showing connected Voice Assistant, CCTV Detection, and Sensor Automation modules for Convasys Technologies" width="100%" />
+      <p><sub>Demonstrated live at <strong>Smart Home Expo 2026</strong>, Mumbai</sub></p>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td width="28%" valign="top">
+      <p><strong>ISRO — Space Applications Centre</strong><br />AI/ML Research Trainee<br /><em>January – April 2025</em></p>
+    </td>
+    <td width="72%" valign="top">
+      <p>
+        Contributed to AI/ML research for Gaganyaan voice interaction systems, building real-time voice command recognition models in <strong>Python</strong> and <strong>TensorFlow</strong> optimized via quantization and pruning for <strong>NVIDIA Jetson</strong> hardware.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top">
+      <p><strong>InfoLabz</strong><br />Python Django Intern<br /><em>June – July 2024</em></p>
+    </td>
+    <td width="72%" valign="top">
+      <p>
+        Developed backend web features and <strong>REST APIs</strong> using <strong>Python</strong>, <strong>Django</strong>, <strong>Django ORM</strong>, and <strong>SQLite</strong>.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<img src="assets/dividers/section-divider.svg" alt="" width="100%" />
+
+<a id="github-statistics"></a>
+## GitHub Statistics
+
+<div align="center">
+  <p>
+    <em>Contribution activity is tracked directly on GitHub. Automated custom contribution artwork is planned for the next stage via the GitHub GraphQL API.</em>
+  </p>
+  <p>
+    <a href="https://github.com/ShraddhaParmar09"><strong>GitHub Profile</strong></a> &nbsp;·&nbsp;
+    <a href="https://github.com/ShraddhaParmar09?tab=repositories"><strong>Repositories</strong></a> &nbsp;·&nbsp;
+    <a href="https://github.com/ShraddhaParmar09/location-image-classifier-mlops"><strong>OSV5M Classifier</strong></a> &nbsp;·&nbsp;
+    <a href="https://github.com/ShraddhaParmar09/DocuMind-AI"><strong>DocuMind AI</strong></a>
+  </p>
+</div>
+
+<img src="assets/dividers/section-divider.svg" alt="" width="100%" />
+
+<a id="currently-exploring"></a>
+## Currently Exploring
+
+<table width="100%">
+  <tr>
+    <td width="34%" align="center" valign="middle">
+      <img src="assets/illustrations/constellation-decoration.svg" alt="Connected star-node illustration in violet, sky blue, and soft pink" width="240" />
+    </td>
+    <td width="66%" valign="top">
+      <p><sub><em>Ongoing learning and experimentation — separate from applied internship and production work.</em></sub></p>
+      <ul>
+        <li><strong>Retrieval-Augmented Generation</strong> — Exploring hybrid retrieval, reranking trade-offs, and grounded verification.</li>
+        <li><strong>Large Language Models</strong> — Experimenting with local inference, structured output validation, and reducing unsupported claims.</li>
+        <li><strong>AI Agents</strong> — Learning tool-calling patterns, multi-step execution, and verification loops.</li>
+        <li><strong>Agentic Workflows</strong> — Designing reliable multi-step pipelines with clear guardrails and evaluation checkpoints.</li>
+        <li><strong>Applied Vision &amp; Practical AI Systems</strong> — Refining model optimization, quantization, and clean deployment workflows.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<img src="assets/dividers/section-divider.svg" alt="" width="100%" />
+
+<a id="lets-connect"></a>
 ## Let's Connect
 
 <div align="center">
   <p>
-    Open to AI/ML engineering roles, research collaborations, and practical intelligent-systems projects.
+    Open to AI / ML engineering roles, applied research collaborations, and thoughtful intelligent-systems work.
   </p>
   <p>
     <a href="https://github.com/ShraddhaParmar09">
@@ -208,8 +262,8 @@
   </p>
   <p>
     <sub>
-      <a href="https://github.com/ShraddhaParmar09">GitHub</a> ·
-      <a href="https://www.linkedin.com/in/shraddhaa-parmar/">LinkedIn</a> ·
+      <a href="https://github.com/ShraddhaParmar09">GitHub</a> &nbsp;·&nbsp;
+      <a href="https://www.linkedin.com/in/shraddhaa-parmar/">LinkedIn</a> &nbsp;·&nbsp;
       <a href="mailto:shraddhaparmar2709@gmail.com">shraddhaparmar2709@gmail.com</a>
     </sub>
   </p>

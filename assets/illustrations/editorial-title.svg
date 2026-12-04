@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="28" viewBox="0 0 520 28" role="img" aria-labelledby="et-title et-desc">
+  <title id="et-title">Editorial Section Ornament</title>
+  <desc id="et-desc">Minimalist transparent accent with fine violet, blue, and pink gradient hairlines and small star points.</desc>
+  <defs>
+    <linearGradient id="etLeft" x1="16" y1="0" x2="232" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="etRight" x1="288" y1="0" x2="504" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.88"/>
+      <stop offset="0.45" stop-color="#F0ABFC" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#F0ABFC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle left and right gradient hairlines -->
+  <line x1="16" y1="14" x2="232" y2="14" stroke="url(#etLeft)" stroke-width="1.15" stroke-linecap="round"/>
+  <line x1="288" y1="14" x2="504" y2="14" stroke="url(#etRight)" stroke-width="1.15" stroke-linecap="round"/>
+
+  <!-- Restrained constellation dots -->
+  <circle cx="144" cy="14" r="1.4" fill="#38BDF8" opacity="0.72"/>
+  <circle cx="194" cy="9" r="1.1" fill="#8B5CF6" opacity="0.65"/>
+  <path d="M144 14 L194 9 L232 14" fill="none" stroke="#8B5CF6" stroke-opacity="0.3" stroke-width="0.8"/>
+
+  <circle cx="326" cy="19" r="1.1" fill="#F0ABFC" opacity="0.68"/>
+  <circle cx="376" cy="14" r="1.4" fill="#8B5CF6" opacity="0.72"/>
+  <path d="M288 14 L326 19 L376 14" fill="none" stroke="#F0ABFC" stroke-opacity="0.3" stroke-width="0.8"/>
+
+  <!-- Central geometric orbital diamond accent -->
+  <ellipse cx="260" cy="14" rx="18" ry="6" transform="rotate(-12 260 14)" fill="none" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="0.9"/>
+  <circle cx="243" cy="17.5" r="1.6" fill="#38BDF8" opacity="0.85"/>
+  <circle cx="277" cy="10.5" r="1.6" fill="#F0ABFC" opacity="0.85"/>
+  <path d="M260 5 L262.1 11.9 L269 14 L262.1 16.1 L260 23 L257.9 16.1 L251 14 L257.9 11.9 Z" fill="#F0ABFC" opacity="0.92"/>
+  <circle cx="260" cy="14" r="1.5" fill="#F7FBFF"/>
+</svg>
