@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="290" viewBox="0 0 1160 290" role="img" aria-labelledby="gsh-title gsh-desc">
   <title id="gsh-title">GitHub Statistics &amp; Streak HUD — ShraddhaParmar09</title>
-  <desc id="gsh-desc">Animated cosmic bento HUD displaying live GitHub metrics for ShraddhaParmar09: 4 repositories, 21 contributions over the last year, 5 Days current streak, and 5 Days longest streak.</desc>
+  <desc id="gsh-desc">Animated cosmic bento HUD displaying live GitHub metrics for ShraddhaParmar09: 4 repositories, 22 contributions over the last year, 6 Days current streak, and 6 Days longest streak.</desc>
   <defs>
     <linearGradient id="gshBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1E1B4B"/>
@@ -56,7 +56,7 @@
 
       <rect x="192" y="110" width="156" height="58" rx="12" fill="#17163B" stroke="#818CF8" stroke-opacity="0.4"/>
       <text x="206" y="133" fill="#94A3B8" font-size="10.5" font-weight="600">CONTRIBUTIONS (1Y)</text>
-      <text x="206" y="156" fill="#A5B4FC" font-size="20" font-weight="800">21</text>
+      <text x="206" y="156" fill="#A5B4FC" font-size="20" font-weight="800">22</text>
 
       <text x="24" y="196" fill="#CBD5E1" font-size="11.5" font-weight="600">Repo Languages</text>
       <text x="348" y="196" text-anchor="end" fill="#94A3B8" font-size="11">Python (3) · Java (1)</text>
@@ -86,17 +86,17 @@
         </path>
       </g>
 
-      <text y="6" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="800">5 Days</text>
+      <text y="6" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="800">6 Days</text>
       <text y="24" text-anchor="middle" fill="#FDBA74" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.4">CURRENT STREAK</text>
     </g>
 
     <g font-family="Inter, 'Segoe UI', Arial, sans-serif" text-anchor="middle">
-      <text x="166" y="192" fill="#94A3B8" font-size="11">Dec 1 – Dec 5, 2026</text>
+      <text x="166" y="192" fill="#94A3B8" font-size="11">Dec 1 – Dec 6, 2026</text>
       <line x1="28" y1="204" x2="304" y2="204" stroke="#312E81" stroke-width="1"/>
-      <text x="90" y="226" fill="#F8FAFC" font-size="13.5" font-weight="700">5 Days</text>
+      <text x="90" y="226" fill="#F8FAFC" font-size="13.5" font-weight="700">6 Days</text>
       <text x="90" y="239" fill="#94A3B8" font-size="10">Longest Streak</text>
       <line x1="166" y1="210" x2="166" y2="240" stroke="#312E81" stroke-width="1"/>
-      <text x="242" y="226" fill="#22D3EE" font-size="13.5" font-weight="700">10 Days</text>
+      <text x="242" y="226" fill="#22D3EE" font-size="13.5" font-weight="700">11 Days</text>
       <text x="242" y="239" fill="#94A3B8" font-size="10">Active Days (1Y)</text>
     </g>
   </g>
@@ -117,13 +117,13 @@
       <line x1="14" y1="56" x2="306" y2="56" stroke="#1E1B4B" stroke-width="1"/>
       <line x1="14" y1="82" x2="306" y2="82" stroke="#1E1B4B" stroke-width="1"/>
 
-      <path d="M24.0 82.0 L45.7 82.0 L67.4 82.0 L89.1 65.8 L110.8 82.0 L132.5 82.0 L154.2 76.6 L175.8 82.0 L197.5 65.8 L219.2 60.4 L240.9 82.0 L262.6 82.0 L284.3 82.0 L306.0 28.0" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24.0 82.0 L45.7 82.0 L67.4 65.8 L89.1 82.0 L110.8 82.0 L132.5 76.6 L154.2 82.0 L175.8 65.8 L197.5 60.4 L219.2 82.0 L240.9 82.0 L262.6 82.0 L284.3 28.0 L306.0 76.6" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       <circle r="4" fill="#FB923C" filter="url(#gshGlow)">
-        <animateMotion dur="4.2s" repeatCount="indefinite" path="M24.0,82.0 L45.7,82.0 L67.4,82.0 L89.1,65.8 L110.8,82.0 L132.5,82.0 L154.2,76.6 L175.8,82.0 L197.5,65.8 L219.2,60.4 L240.9,82.0 L262.6,82.0 L284.3,82.0 L306.0,28.0"/>
+        <animateMotion dur="4.2s" repeatCount="indefinite" path="M24.0,82.0 L45.7,82.0 L67.4,65.8 L89.1,82.0 L110.8,82.0 L132.5,76.6 L154.2,82.0 L175.8,65.8 L197.5,60.4 L219.2,82.0 L240.9,82.0 L262.6,82.0 L284.3,28.0 L306.0,76.6"/>
       </circle>
 
-      <circle cx="306.0" cy="28.0" r="4.5" fill="#FB923C" filter="url(#gshGlow)"/>
-      <text x="24.0" y="98" fill="#64748B" font-family="Inter, sans-serif" font-size="9.5">Sep</text><text x="110.8" y="98" fill="#64748B" font-family="Inter, sans-serif" font-size="9.5">Oct</text><text x="219.2" y="98" fill="#64748B" font-family="Inter, sans-serif" font-size="9.5">Nov</text><text x="290.0" y="98" fill="#A5F3FC" font-family="Inter, sans-serif" font-size="9.5" font-weight="700">Dec</text>
+      <circle cx="284.3" cy="28.0" r="4.5" fill="#FB923C" filter="url(#gshGlow)"/><circle cx="306.0" cy="76.6" r="4.2" fill="#34D399" filter="url(#gshGlow)"/>
+      <text x="24.0" y="98" fill="#64748B" font-family="Inter, sans-serif" font-size="9.5">Sep</text><text x="89.1" y="98" fill="#64748B" font-family="Inter, sans-serif" font-size="9.5">Oct</text><text x="197.5" y="98" fill="#64748B" font-family="Inter, sans-serif" font-size="9.5">Nov</text><text x="284.3" y="98" fill="#A5F3FC" font-family="Inter, sans-serif" font-size="9.5" font-weight="700">Dec</text>
     </g>
 
     <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
