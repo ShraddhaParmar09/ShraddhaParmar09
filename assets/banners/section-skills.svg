@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="64" viewBox="0 0 1160 64" role="img" aria-labelledby="section_skills_t">
+  <title id="section_skills_t">Creative Tech Ecosystem &amp; Competency Radar</title>
+  <defs>
+    <linearGradient id="section_skills_bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0E0F29"/>
+      <stop offset="0.55" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#2E2A72"/>
+    </linearGradient>
+    <filter id="section_skills_gl" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <path d="M15 2 H1145 L1159 16 V48 L1145 62 H15 L1 48 V16 Z" fill="url(#section_skills_bg)" stroke="#22D3EE" stroke-opacity="0.58" stroke-width="1.4"/>
+  <path d="M1 40 V16 L15 2 H39" fill="none" stroke="#22D3EE" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M1159 24 V48 L1145 62 H1121" fill="none" stroke="#818CF8" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="28" cy="32" r="5" fill="#22D3EE" filter="url(#section_skills_gl)">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="44" y="19" width="84" height="26" rx="7" fill="#0B0D24" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.1"/>
+  <text x="86" y="36" text-anchor="middle" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">SEC // 01</text>
+  <text x="144" y="38" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="0.2">Creative Tech Ecosystem &amp; Competency Radar</text>
+  <text x="1132" y="36" text-anchor="end" fill="#C7D2FE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">ORBIT · SPIDER MATRIX · STACK</text>
+</svg>

@@ -1,9 +1,15 @@
-name: Update GitHub Contribution Artwork
+name: Update GitHub Stats & Contribution Artwork
 
 on:
   schedule:
     # Daily run at 02:17 UTC (jittered off the top of the hour)
     - cron: '17 2 * * *'
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'assets/illustrations/contribution-art.svg'
+      - 'assets/illustrations/github-stats-hud.svg'
   workflow_dispatch:
 
 permissions:
@@ -46,19 +52,23 @@ jobs:
         run: |
           python scripts/generate_contribution_svg.py --output assets/illustrations/contribution-art.svg
 
-      - name: Commit updated SVG if changed
+      - name: Generate GitHub Stats HUD SVG via GitHub GraphQL
+        if: steps.auth-check.outputs.configured == 'true'
+        env:
+          PROFILE_READ_TOKEN: ${{ secrets.PROFILE_READ_TOKEN }}
+          GITHUB_USERNAME: ShraddhaParmar09
+        run: |
+          python scripts/generate_stats_hud_svg.py --output assets/illustrations/github-stats-hud.svg
+
+      - name: Commit updated SVGs if changed
         if: steps.auth-check.outputs.configured == 'true'
         run: |
-          if [ ! -f assets/illustrations/contribution-art.svg ]; then
-            echo "No SVG generated; skipping commit."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/illustrations/contribution-art.svg
+          git add assets/illustrations/contribution-art.svg assets/illustrations/github-stats-hud.svg
           if git diff --cached --quiet; then
-            echo "No changes to assets/illustrations/contribution-art.svg."
+            echo "No changes to stats or contribution SVGs."
             exit 0
           fi
-          git commit -m "Update contribution artwork SVG"
+          git commit -m "Update GitHub stats and contribution artwork SVGs"
           git push

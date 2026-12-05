@@ -1,111 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="loft-title loft-desc">
-  <title id="loft-title">LOFT Smart-Home AI — Animated Bento HUD</title>
-  <desc id="loft-desc">Animated cosmic bento HUD card illustrating the LOFT Smart-Home AI environment with sweeping CCTV perception cone, pulsing voice assistant ripples, and connected sensor automation modules.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="366" viewBox="0 0 1160 366" role="img" aria-labelledby="loft-title loft-desc">
+  <title id="loft-title">Convasys Technologies — LOFT Smart-Home AI Platform</title>
+  <desc id="loft-desc">Full-width cosmic bento HUD card detailing the LOFT Smart-Home AI Platform internship at Convasys Technologies, demonstrated live at Smart Home Expo 2026 in Mumbai.</desc>
   <defs>
-    <linearGradient id="loftBentoBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0E0F29"/>
-      <stop offset="0.55" stop-color="#1E1B4B"/>
-      <stop offset="1" stop-color="#3730A3"/>
+    <linearGradient id="loftOuter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E0F29"/><stop offset="0.55" stop-color="#1E1B4B"/><stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="loftPanel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0D24"/><stop offset="1" stop-color="#141338"/>
     </linearGradient>
     <radialGradient id="loftCone" cx="0%" cy="0%" r="100%">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.45"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
     </radialGradient>
-    <filter id="loftGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+    <filter id="loftGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
 
-  <path d="M18 2 H580 L598 20 V340 L580 358 H18 L2 342 V18 Z" fill="url(#loftBentoBg)" stroke="#FB923C" stroke-opacity="0.6" stroke-width="1.5"/>
-  <path d="M2 42 V18 L18 2 H54" fill="none" stroke="#FB923C" stroke-width="3"/>
-  <path d="M598 318 V340 L580 358 H544" fill="none" stroke="#22D3EE" stroke-width="2.6"/>
+  <path d="M24 2 H1136 L1158 24 V342 L1136 364 H24 L2 342 V24 Z" fill="url(#loftOuter)" stroke="#FB923C" stroke-opacity="0.6" stroke-width="1.5"/>
+  <path d="M2 58 V24 L24 2 H58" fill="none" stroke="#FB923C" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M1158 308 V342 L1136 364 H1102" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round"/>
 
-  <circle cx="28" cy="26" r="4" fill="#FB923C">
-    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
-  </circle>
-  <text x="40" y="30" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">LOFT // SMART-HOME AI</text>
-  <text x="574" y="30" text-anchor="end" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">CONVASYS TECHNOLOGIES</text>
-  <line x1="22" y1="42" x2="578" y2="42" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1"/>
-
-  <!-- Left Bento Home Sanctuary -->
-  <rect x="22" y="56" width="292" height="278" rx="18" fill="#0B0D24" fill-opacity="0.88" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.2"/>
-
-  <g transform="translate(48 88)">
-    <!-- Loft Home Wireframe -->
-    <path d="M24 186 V94 L120 32 L216 94 V186 Z" fill="#17163B" stroke="#A5B4FC" stroke-width="1.8" stroke-linejoin="round"/>
-    <line x1="24" y1="126" x2="216" y2="126" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1"/>
-    <line x1="120" y1="126" x2="120" y2="186" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1"/>
-
-    <!-- Pulsing Voice Waves -->
-    <g transform="translate(164 100)" fill="none" stroke-linecap="round">
-      <circle r="4.5" fill="#FB923C" filter="url(#loftGlow)"/>
-      <path d="M-14 -8 A16 16 0 0 1 14 -8" stroke="#FB923C" stroke-width="1.6">
-        <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" begin="0s" repeatCount="indefinite"/>
-      </path>
-      <path d="M-22 -14 A25 25 0 0 1 22 -14" stroke="#22D3EE" stroke-width="1.4">
-        <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" begin="0.4s" repeatCount="indefinite"/>
-      </path>
-    </g>
-
-    <!-- Pulsing CCTV Perception Cone -->
-    <path d="M24 88 L96 64 L96 116 Z" fill="url(#loftCone)">
-      <animate attributeName="opacity" values="0.45;0.95;0.45" dur="2.8s" repeatCount="indefinite"/>
-    </path>
-    <rect x="66" y="74" width="24" height="28" rx="4" fill="none" stroke="#22D3EE" stroke-width="1.4" stroke-dasharray="4 2"/>
-    <circle cx="24" cy="88" r="4" fill="#22D3EE" filter="url(#loftGlow)"/>
-
-    <!-- Pulsing Sensor Hub -->
-    <g transform="translate(72 156)" fill="none">
-      <circle r="18" stroke="#34D399" stroke-width="1.3">
-        <animate attributeName="r" values="6;20;6" dur="2.6s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.9;0;0.9" dur="2.6s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="4.5" fill="#34D399" filter="url(#loftGlow)"/>
-    </g>
-  </g>
-  <text x="168" y="318" text-anchor="middle" fill="#A5B4FC" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">Edge RTX + Hailo Smart Environment</text>
-
-  <!-- Central Animated Hub & 3 Bento Panels -->
-  <g transform="translate(346 195)">
-    <circle r="28" fill="none" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="10 6">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+  <!-- LEFT: INTERNSHIP DETAILS -->
+  <g transform="translate(24 22)">
+    <path d="M16 0 H524 L540 16 V306 L524 322 H16 L0 306 V16 Z" fill="url(#loftPanel)" stroke="#FB923C" stroke-opacity="0.48" stroke-width="1.2"/>
+    <circle cx="28" cy="28" r="4.5" fill="#FB923C" filter="url(#loftGlow)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <circle r="21" fill="#0B0D24" stroke="#FB923C" stroke-width="1.6"/>
-    <text y="-1" text-anchor="middle" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">LOFT</text>
-    <text y="10" text-anchor="middle" fill="#22D3EE" font-family="Inter, sans-serif" font-size="8.5" font-weight="700">AI</text>
+    <text x="42" y="32" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5">FEATURED INTERNSHIP // FEB – MAY 2026</text>
+    <text x="28" y="68" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800">LOFT Smart-Home AI Platform</text>
+    <text x="28" y="92" fill="#22D3EE" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700">Convasys Technologies · AI/ML Research Intern</text>
+
+    <rect x="28" y="108" width="484" height="54" rx="10" fill="#17163B" stroke="#FB923C" stroke-opacity="0.38"/>
+    <rect x="28" y="108" width="4" height="54" rx="2" fill="#FB923C"/>
+    <text x="44" y="130" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.8" font-weight="600">Applied AI pipelines across voice, conversation &amp; sensor automation,</text>
+    <text x="44" y="149" fill="#FED7AA" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.8" font-weight="600">demonstrated live at Smart Home Expo 2026 in Mumbai.</text>
+
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.2" fill="#CBD5E1">
+      <circle cx="34" cy="188" r="3" fill="#22D3EE"/>
+      <text x="46" y="192">Real-time CCTV detection (<tspan fill="#F8FAFC" font-weight="700">YOLO</tspan>), conversational AI (<tspan fill="#F8FAFC" font-weight="700">Llama, Qwen</tspan>) &amp; <tspan fill="#F8FAFC" font-weight="700">NLLB</tspan></text>
+
+      <circle cx="34" cy="218" r="3" fill="#FB923C"/>
+      <text x="46" y="222">Deployed edge AI on <tspan fill="#F8FAFC" font-weight="700">NVIDIA RTX</tspan> GPUs &amp; <tspan fill="#F8FAFC" font-weight="700">Hailo</tspan> accelerators with <tspan fill="#F8FAFC" font-weight="700">MQTT</tspan></text>
+
+      <circle cx="34" cy="248" r="3" fill="#34D399"/>
+      <text x="46" y="252">Persistent smart-home state backed by <tspan fill="#F8FAFC" font-weight="700">PostgreSQL</tspan> &amp; <tspan fill="#F8FAFC" font-weight="700">SQLite</tspan> storage</text>
+    </g>
+
+    <g transform="translate(28 294)"><rect width="52" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="26.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">YOLO</text></g>
+<g transform="translate(87 294)"><rect width="52" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="26.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Llama</text></g>
+<g transform="translate(146 294)"><rect width="52" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="26.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Qwen</text></g>
+<g transform="translate(205 294)"><rect width="52" height="26" rx="8" fill="#17163B" stroke="#FB923C" stroke-opacity="0.72" stroke-width="1.2"/><text x="26.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">NLLB</text></g>
+<g transform="translate(264 294)"><rect width="52" height="26" rx="8" fill="#17163B" stroke="#34D399" stroke-opacity="0.72" stroke-width="1.2"/><text x="26.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">MQTT</text></g>
+<g transform="translate(323 294)"><rect width="83" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="41.5" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">PostgreSQL</text></g>
+<g transform="translate(413 294)"><rect width="58" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="29.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">SQLite</text></g>
   </g>
 
-  <g fill="none" stroke-width="1.5" stroke-linecap="round">
-    <path d="M364 184 C382 142 388 100 406 100" stroke="#FB923C"/>
-    <path d="M367 195 L406 195" stroke="#22D3EE"/>
-    <path d="M364 206 C382 248 388 290 406 290" stroke="#34D399"/>
-  </g>
+  <!-- RIGHT: ANIMATED LOFT SMART-HOME ENVIRONMENT -->
+  <g transform="translate(582 22)">
+    <rect width="554" height="322" rx="16" fill="url(#loftPanel)" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="20" y="28" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">LOFT // SMART-HOME EDGE SANCTUARY</text>
+    <line x1="20" y1="40" x2="534" y2="40" stroke="#312E81" stroke-width="1"/>
 
-  <g transform="translate(406 60)" font-family="Inter, sans-serif">
-    <rect width="172" height="78" rx="14" fill="#0B0D24" fill-opacity="0.92" stroke="#FB923C" stroke-opacity="0.65" stroke-width="1.2"/>
-    <circle cx="18" cy="24" r="4" fill="#FB923C"/>
-    <text x="30" y="28" fill="#F8FAFC" font-size="13" font-weight="700">Voice Assistant</text>
-    <text x="16" y="48" fill="#CBD5E1" font-size="11">Llama · Qwen · NLLB</text>
-    <text x="16" y="64" fill="#94A3B8" font-size="10.5">Conversational &amp; Voice</text>
-  </g>
+    <rect x="20" y="54" width="268" height="248" rx="14" fill="#131538" stroke="#818CF8" stroke-opacity="0.4"/>
+    <g transform="translate(36 74)">
+      <path d="M22 174 V88 L116 28 L210 88 V174 Z" fill="#17163B" stroke="#A5B4FC" stroke-width="1.7" stroke-linejoin="round"/>
+      <line x1="22" y1="118" x2="210" y2="118" stroke="#818CF8" stroke-opacity="0.35"/>
+      <line x1="116" y1="118" x2="116" y2="174" stroke="#818CF8" stroke-opacity="0.35"/>
+      <g transform="translate(158 92)" fill="none" stroke-linecap="round">
+        <circle r="4.2" fill="#FB923C" filter="url(#loftGlow)"/>
+        <path d="M-12 -8 A15 15 0 0 1 12 -8" stroke="#FB923C" stroke-width="1.5">
+          <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" begin="0s" repeatCount="indefinite"/>
+        </path>
+        <path d="M-20 -13 A23 23 0 0 1 20 -13" stroke="#22D3EE" stroke-width="1.3">
+          <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" begin="0.4s" repeatCount="indefinite"/>
+        </path>
+      </g>
+      <path d="M22 82 L90 60 L90 108 Z" fill="url(#loftCone)">
+        <animate attributeName="opacity" values="0.45;0.95;0.45" dur="2.8s" repeatCount="indefinite"/>
+      </path>
+      <rect x="62" y="68" width="22" height="26" rx="4" fill="none" stroke="#22D3EE" stroke-width="1.3" stroke-dasharray="4 2"/>
+      <circle cx="22" cy="82" r="3.8" fill="#22D3EE" filter="url(#loftGlow)"/>
+      <g transform="translate(68 146)" fill="none">
+        <circle r="16" stroke="#34D399" stroke-width="1.3">
+          <animate attributeName="r" values="6;18;6" dur="2.6s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.9;0;0.9" dur="2.6s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="4.2" fill="#34D399" filter="url(#loftGlow)"/>
+      </g>
+    </g>
+    <text x="154" y="286" text-anchor="middle" fill="#A5B4FC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600">Edge RTX + Hailo Demo (Mumbai)</text>
 
-  <g transform="translate(406 156)" font-family="Inter, sans-serif">
-    <rect width="172" height="78" rx="14" fill="#0B0D24" fill-opacity="0.92" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1.2"/>
-    <circle cx="18" cy="24" r="4" fill="#22D3EE"/>
-    <text x="30" y="28" fill="#F8FAFC" font-size="13" font-weight="700">CCTV Detection</text>
-    <text x="16" y="48" fill="#CBD5E1" font-size="11">Real-Time YOLO</text>
-    <text x="16" y="64" fill="#94A3B8" font-size="10.5">Edge Vision Inference</text>
-  </g>
-
-  <g transform="translate(406 252)" font-family="Inter, sans-serif">
-    <rect width="172" height="78" rx="14" fill="#0B0D24" fill-opacity="0.92" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.2"/>
-    <circle cx="18" cy="24" r="4" fill="#34D399"/>
-    <text x="30" y="28" fill="#F8FAFC" font-size="13" font-weight="700">Sensor Automation</text>
-    <text x="16" y="48" fill="#CBD5E1" font-size="11">MQTT · PostgreSQL</text>
-    <text x="16" y="64" fill="#94A3B8" font-size="10.5">Smart-Home Control</text>
+    <g transform="translate(318 178)">
+      <circle r="24" fill="none" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="10 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="18" fill="#0B0D24" stroke="#FB923C" stroke-width="1.5"/>
+      <text y="3" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700">LOFT</text>
+    </g>
+    <g fill="none" stroke-width="1.4" stroke-linecap="round">
+      <path d="M334 166 C350 128 356 92 372 92" stroke="#FB923C"/>
+      <path d="M336 178 L372 178" stroke="#22D3EE"/>
+      <path d="M334 190 C350 228 356 264 372 264" stroke="#34D399"/>
+    </g>
+    <g transform="translate(372 56)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <rect width="164" height="72" rx="12" fill="#131538" stroke="#FB923C" stroke-opacity="0.65"/>
+      <circle cx="16" cy="22" r="3.8" fill="#FB923C"/><text x="28" y="26" fill="#F8FAFC" font-size="12.5" font-weight="700">Voice Assistant</text>
+      <text x="16" y="45" fill="#CBD5E1" font-size="10.5">Llama · Qwen · NLLB</text><text x="16" y="60" fill="#94A3B8" font-size="10">Multilingual Voice</text>
+    </g>
+    <g transform="translate(372 142)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <rect width="164" height="72" rx="12" fill="#131538" stroke="#22D3EE" stroke-opacity="0.65"/>
+      <circle cx="16" cy="22" r="3.8" fill="#22D3EE"/><text x="28" y="26" fill="#F8FAFC" font-size="12.5" font-weight="700">CCTV Detection</text>
+      <text x="16" y="45" fill="#CBD5E1" font-size="10.5">Real-Time YOLO</text><text x="16" y="60" fill="#94A3B8" font-size="10">Edge Vision Stream</text>
+    </g>
+    <g transform="translate(372 228)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <rect width="164" height="72" rx="12" fill="#131538" stroke="#34D399" stroke-opacity="0.65"/>
+      <circle cx="16" cy="22" r="3.8" fill="#34D399"/><text x="28" y="26" fill="#F8FAFC" font-size="12.5" font-weight="700">Sensor Control</text>
+      <text x="16" y="45" fill="#CBD5E1" font-size="10.5">MQTT · PostgreSQL</text><text x="16" y="60" fill="#94A3B8" font-size="10">Smart-Home Hub</text>
+    </g>
   </g>
 </svg>
