@@ -1,11 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="130" height="32" viewBox="0 0 130 32" role="img" aria-labelledby="pill_repos_t">
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="30" viewBox="0 0 122 30" role="img" aria-labelledby="pill_repos_t">
   <title id="pill_repos_t">Repositories</title>
-  <defs>
-    <linearGradient id="pill_repos_bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B0D24"/><stop offset="1" stop-color="#191746"/>
-    </linearGradient>
-  </defs>
-  <path d="M7 1 H123 L129 7 V25 L123 31 H7 L1 25 V7 Z" fill="url(#pill_repos_bg)" stroke="#818CF8" stroke-opacity="0.68" stroke-width="1.2"/>
-  <circle cx="13" cy="16" r="2.6" fill="#818CF8"/>
-  <text x="69.0" y="20.2" text-anchor="middle" fill="#E0E7FF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700">Repositories</text>
+  <rect x="1" y="1" width="120" height="28" rx="8" fill="#0C0F24" stroke="#2E2A72" stroke-width="1.1"/>
+  <circle cx="13" cy="15" r="2.4" fill="#818CF8"/>
+  <text x="65.0" y="19" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600">Repositories</text>
 </svg>

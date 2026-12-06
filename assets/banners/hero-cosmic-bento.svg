@@ -1,203 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="hb-title hb-desc">
-  <title id="hb-title">Shraddha Parmar — AI / ML Engineer (Cosmic Bento HUD)</title>
-  <desc id="hb-desc">Animated cosmic periwinkle and indigo sci-fi landscape banner with a ringed planet, gliding spacecraft, rotating HUD reticles, twinkling stars, and chamfered telemetry frames.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="hb-title hb-desc">
+  <title id="hb-title">Shraddha Parmar — AI / ML Engineer</title>
+  <desc id="hb-desc">Minimal dark-indigo cosmic bento hero banner for Shraddha Parmar, AI / ML Engineer and Researcher.</desc>
   <defs>
-    <linearGradient id="hbSky" x1="0" y1="0" x2="0.4" y2="1">
-      <stop offset="0" stop-color="#141238"/>
-      <stop offset="0.48" stop-color="#282468"/>
-      <stop offset="1" stop-color="#4A4598"/>
-    </linearGradient>
-    <linearGradient id="hbBorder" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.75"/>
-      <stop offset="0.5" stop-color="#A5A1E8" stop-opacity="0.7"/>
-      <stop offset="1" stop-color="#FB923C" stop-opacity="0.65"/>
+    <linearGradient id="hbSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070918"/>
+      <stop offset="0.55" stop-color="#111334"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
     </linearGradient>
     <radialGradient id="hbPlanetGrad" cx="35%" cy="30%" r="70%">
       <stop offset="0" stop-color="#818CF8"/>
-      <stop offset="0.45" stop-color="#312E81"/>
-      <stop offset="1" stop-color="#0F0E2E"/>
+      <stop offset="0.5" stop-color="#282468"/>
+      <stop offset="1" stop-color="#090B1E"/>
     </radialGradient>
     <radialGradient id="hbGlowOrb" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.3"/>
-      <stop offset="0.6" stop-color="#6366F1" stop-opacity="0.14"/>
-      <stop offset="1" stop-color="#282468" stop-opacity="0"/>
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="0.6" stop-color="#6366F1" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#111334" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="hbMtnBack" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#818CF8" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#3730A3" stop-opacity="0.95"/>
-    </linearGradient>
-    <linearGradient id="hbMtnFront" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2E2A6E"/>
-      <stop offset="1" stop-color="#13113A"/>
-    </linearGradient>
-    <linearGradient id="hbRingGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.15"/>
-      <stop offset="0.5" stop-color="#A5F3FC" stop-opacity="0.92"/>
-      <stop offset="1" stop-color="#818CF8" stop-opacity="0.25"/>
-    </linearGradient>
-    <filter id="hbGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <clipPath id="hbClip">
-      <rect x="2" y="2" width="1436" height="516" rx="26"/>
-    </clipPath>
   </defs>
 
-  <!-- Outer Rounded Cosmic Card -->
-  <rect x="2" y="2" width="1436" height="516" rx="26" fill="url(#hbSky)" stroke="url(#hbBorder)" stroke-width="2"/>
+  <rect x="1" y="1" width="898" height="308" rx="18" fill="url(#hbSky)" stroke="#2E2A72" stroke-width="1.2"/>
 
-  <g clip-path="url(#hbClip)">
-    <!-- Subtle Starfield + Animated Twinkles -->
-    <g fill="#E0E7FF">
-      <circle cx="96" cy="72" r="1.4" opacity="0.7"/>
-      <circle cx="240" cy="48" r="1.1" opacity="0.55"/>
-      <circle cx="460" cy="64" r="1.5" opacity="0.75"/>
-      <circle cx="620" cy="96" r="1.2" opacity="0.6"/>
-      <circle cx="810" cy="54" r="1.4" opacity="0.7"/>
-      <circle cx="1320" cy="76" r="1.5" opacity="0.7"/>
-      <circle cx="1380" cy="148" r="1.2" opacity="0.6"/>
-    </g>
+  <!-- Subtle stars -->
+  <g fill="#E0E7FF" opacity="0.55">
+    <circle cx="585" cy="48" r="1.2"/><circle cx="642" cy="86" r="1"/><circle cx="712" cy="36" r="1.4"/>
+    <circle cx="834" cy="64" r="1.1"/><circle cx="604" cy="242" r="1.1"/><circle cx="848" cy="224" r="1.3"/>
+  </g>
 
-    <!-- Twinkling 4-point sparkles -->
-    <path d="M510 86 L512.5 94.5 L521 97 L512.5 99.5 L510 108 L507.5 99.5 L499 97 L507.5 94.5 Z" fill="#A5F3FC">
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/>
-    </path>
-    <path d="M920 68 L922 75 L929 77 L922 79 L920 86 L918 79 L911 77 L918 75 Z" fill="#FDE68A">
-      <animate attributeName="opacity" values="0.9;0.25;0.9" dur="2.8s" repeatCount="indefinite"/>
-    </path>
-    <path d="M1345 215 L1347 222 L1354 224 L1347 226 L1345 233 L1343 226 L1336 224 L1343 222 Z" fill="#A5F3FC">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.6s" repeatCount="indefinite"/>
-    </path>
+  <!-- Minimal Cosmic Ringed Planet on right -->
+  <ellipse cx="732" cy="148" rx="140" ry="110" fill="url(#hbGlowOrb)"/>
+  <g transform="translate(732 146)">
+    <ellipse cx="0" cy="0" rx="112" ry="28" transform="rotate(-16)" fill="none" stroke="#818CF8" stroke-opacity="0.45" stroke-width="2"/>
+    <circle r="54" fill="url(#hbPlanetGrad)" stroke="#6366F1" stroke-opacity="0.4" stroke-width="1"/>
+    <path d="M-112 0 A112 28 0 0 0 112 0" transform="rotate(-16)" fill="none" stroke="#A5B4FC" stroke-opacity="0.72" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="82" fill="none" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="10 8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+    </circle>
+  </g>
 
-    <!-- Giant Cosmic Ringed Planet on Right (cx=1110, cy=255) -->
-    <ellipse cx="1110" cy="255" rx="220" ry="185" fill="url(#hbGlowOrb)"/>
-    <!-- Back Planetary Ring -->
-    <g transform="translate(1110 255) rotate(-14)" fill="none">
-      <path d="M-215 0 A215 48 0 0 1 215 0" stroke="#818CF8" stroke-opacity="0.48" stroke-width="3"/>
-      <path d="M-245 0 A245 58 0 0 1 245 0" stroke="#22D3EE" stroke-opacity="0.28" stroke-width="1.4" stroke-dasharray="6 6"/>
-    </g>
-    <!-- Planet Body -->
-    <circle cx="1110" cy="255" r="134" fill="url(#hbPlanetGrad)" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.5"/>
-    <path d="M1010 212 Q1100 185 1218 228" fill="none" stroke="#818CF8" stroke-opacity="0.25" stroke-width="10" stroke-linecap="round"/>
-    <path d="M994 268 Q1112 246 1236 286" fill="none" stroke="#22D3EE" stroke-opacity="0.16" stroke-width="6" stroke-linecap="round"/>
-    <!-- Front Planetary Ring -->
-    <g transform="translate(1110 255) rotate(-14)" fill="none">
-      <path d="M-215 0 A215 48 0 0 0 215 0" stroke="url(#hbRingGrad)" stroke-width="3.6"/>
-      <path d="M-245 0 A245 58 0 0 0 245 0" stroke="#22D3EE" stroke-opacity="0.42" stroke-width="1.5"/>
-    </g>
+  <!-- Left Minimal Identity Block -->
+  <g transform="translate(36 32)">
+    <!-- Prompt Pill -->
+    <rect x="0" y="0" width="212" height="28" rx="8" fill="#0D1026" stroke="#2E2A72" stroke-width="1"/>
+    <circle cx="16" cy="14" r="3.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="28" y="18.5" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">shraddha@ai-lab:~</text>
 
-    <!-- Counter-Rotating Sci-Fi HUD Rings Around Planet -->
-    <g transform="translate(1110 255)" fill="none">
-      <circle r="168" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="28 14 8 14">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="184" stroke="#A5F3FC" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="12 22">
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="36s" repeatCount="indefinite"/>
-      </circle>
-    </g>
+    <!-- Name & Role -->
+    <text x="0" y="88" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.8">Shraddha Parmar</text>
+    <text x="2" y="120" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14.5" font-weight="700" letter-spacing="2">AI / ML ENGINEER  ·  RESEARCHER</text>
 
-    <!-- Distant Alien Mountains & Sci-Fi Horizon Towers (inspired by Ref 4 BeanMachine) -->
-    <path d="M520 518 L680 358 L770 418 L890 310 L1020 398 L1140 342 L1265 408 L1385 322 L1445 385 V518 Z" fill="url(#hbMtnBack)"/>
-    <!-- Crisp glowing ridge highlight -->
-    <path d="M680 358 L770 418 L890 310 L1020 398 L1140 342 L1265 408 L1385 322" fill="none" stroke="#C7D2FE" stroke-opacity="0.55" stroke-width="1.4"/>
+    <!-- Concise 2-line hook -->
+    <text x="2" y="156" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="500">Building measurable vision, fail-closed RAG,</text>
+    <text x="2" y="180" fill="#94A3B8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="500">and edge AI systems from lab to deployment.</text>
 
-    <!-- Stylized futuristic outpost towers on ridge -->
-    <g transform="translate(1310 296)" fill="#E0E7FF" opacity="0.9">
-      <rect x="6" y="34" width="4" height="58"/>
-      <circle cx="8" cy="24" r="10" fill="#1E1B4B" stroke="#22D3EE" stroke-width="1.5"/>
-      <circle cx="8" cy="24" r="4" fill="#22D3EE"/>
-      <rect x="34" y="48" width="3" height="44"/>
-      <circle cx="35.5" cy="40" r="7" fill="#1E1B4B" stroke="#A5B4FC" stroke-width="1.3"/>
-    </g>
-
-    <!-- Foreground Dark Indigo Hills -->
-    <path d="M0 442 Q210 386 430 432 T860 416 T1280 434 L1440 408 V520 H0 Z" fill="url(#hbMtnFront)"/>
-    <path d="M0 442 Q210 386 430 432 T860 416 T1280 434 L1440 408" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.3"/>
-
-    <!-- Animated Gliding Spacecraft (Ref 4 BeanMachine) -->
-    <g filter="url(#hbGlow)">
-      <g>
-        <animateMotion dur="14s" repeatCount="indefinite" path="M680,152 C820,98 1040,142 1285,84"/>
-        <!-- Exhaust trail -->
-        <path d="M-38 4 L-14 2 L-14 6 Z" fill="#22D3EE" opacity="0.85"/>
-        <!-- Sleek sci-fi shuttle -->
-        <polygon points="18,0 -14,-9 -8,0 -14,9" fill="#E0E7FF" stroke="#22D3EE" stroke-width="1.2"/>
-        <polygon points="6,0 -6,-4 -3,0 -6,4" fill="#6366F1"/>
-      </g>
-    </g>
-
-    <!-- =================================================================== -->
-    <!-- LEFT CHAMFERED HUD HERO FRAME (Inspired by Ref 0, 2, 3)             -->
-    <!-- =================================================================== -->
-    <g transform="translate(56 64)">
-      <!-- Chamfered HUD Outer Plate -->
-      <path d="M22 0 H680 L706 26 V322 L680 348 H22 L0 326 V22 Z" fill="#0B0D24" fill-opacity="0.82" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1.6"/>
-      <!-- Glowing HUD Corner Brackets -->
-      <path d="M0 44 V22 L22 0 H64" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
-      <path d="M640 0 H680 L706 26 V64" fill="none" stroke="#FB923C" stroke-width="2.6" stroke-linecap="round"/>
-      <path d="M706 284 V322 L680 348 H636" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
-      <path d="M62 348 H22 L0 326 V288" fill="none" stroke="#818CF8" stroke-width="2.6" stroke-linecap="round"/>
-
-      <!-- Top HUD Status Bar & Animated Equalizer Bars (DATA 01) -->
-      <rect x="28" y="24" width="10" height="10" rx="5" fill="#22D3EE">
-        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
-      </rect>
-      <text x="48" y="33" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">SYS // AI_ML_ENGINEER · ONLINE</text>
-
-      <!-- Animated DATA 01 slanted segments (Ref 2 srmodernhud) -->
-      <g transform="translate(510 21)">
-        <polygon points="0,12 8,0 16,0 8,12" fill="#22D3EE" opacity="0.3">
-          <animate attributeName="opacity" values="0.25;1;0.25" dur="1.6s" begin="0s" repeatCount="indefinite"/>
-        </polygon>
-        <polygon points="14,12 22,0 30,0 22,12" fill="#22D3EE" opacity="0.5">
-          <animate attributeName="opacity" values="0.25;1;0.25" dur="1.6s" begin="0.2s" repeatCount="indefinite"/>
-        </polygon>
-        <polygon points="28,12 36,0 44,0 36,12" fill="#22D3EE" opacity="0.7">
-          <animate attributeName="opacity" values="0.25;1;0.25" dur="1.6s" begin="0.4s" repeatCount="indefinite"/>
-        </polygon>
-        <polygon points="42,12 50,0 58,0 50,12" fill="#818CF8" opacity="0.85">
-          <animate attributeName="opacity" values="0.25;1;0.25" dur="1.6s" begin="0.6s" repeatCount="indefinite"/>
-        </polygon>
-        <polygon points="56,12 64,0 72,0 64,12" fill="#FB923C" opacity="0.95">
-          <animate attributeName="opacity" values="0.25;1;0.25" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
-        </polygon>
-        <text x="82" y="10" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">DATA 01</text>
-      </g>
-
-      <line x1="28" y1="50" x2="676" y2="50" stroke="#6366F1" stroke-opacity="0.35" stroke-width="1"/>
-
-      <!-- Hero Typography -->
-      <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
-        <text x="30" y="128" fill="#F8FAFC" font-size="60" font-weight="800" letter-spacing="-1">Shraddha Parmar</text>
-        <text x="32" y="172" fill="#A5B4FC" font-size="22" font-weight="700" letter-spacing="3.2">AI / ML ENGINEER  ·  RESEARCHER</text>
-        <text x="32" y="212" fill="#E2E8F0" font-size="19.5" font-weight="600">Building intelligent AI systems from experimentation</text>
-        <text x="32" y="238" fill="#CBD5E1" font-size="19.5" font-weight="600">to edge optimization &amp; grounded deployment.</text>
-      </g>
-
-      <!-- Bento Focus Pills inside HUD -->
-      <g transform="translate(30 258)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700">
-        <rect x="0" y="0" width="150" height="38" rx="10" fill="#1E1B4B" stroke="#22D3EE" stroke-opacity="0.75" stroke-width="1.3"/>
-        <text x="75" y="24" text-anchor="middle" fill="#A5F3FC">Computer Vision</text>
-
-        <rect x="162" y="0" width="146" height="38" rx="10" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.75" stroke-width="1.3"/>
-        <text x="235" y="24" text-anchor="middle" fill="#E0E7FF">Generative AI</text>
-
-        <rect x="320" y="0" width="124" height="38" rx="10" fill="#1E1B4B" stroke="#FB923C" stroke-opacity="0.8" stroke-width="1.3"/>
-        <text x="382" y="24" text-anchor="middle" fill="#FED7AA">Edge AI</text>
-
-        <rect x="456" y="0" width="148" height="38" rx="10" fill="#1E1B4B" stroke="#34D399" stroke-opacity="0.75" stroke-width="1.3"/>
-        <text x="530" y="24" text-anchor="middle" fill="#A7F3D0">Grounded RAG</text>
-      </g>
-
-      <!-- Subtle Scanning Laser Line across bottom of HUD -->
-      <rect x="28" y="314" width="648" height="3" rx="1.5" fill="#1E1B4B"/>
-      <rect x="28" y="314" width="130" height="3" rx="1.5" fill="#22D3EE" filter="url(#hbGlow)">
-        <animate attributeName="x" values="28;546;28" dur="5s" repeatCount="indefinite"/>
-      </rect>
+    <!-- Minimal Focus Chips -->
+    <g transform="translate(0 206)" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
+      <rect width="128" height="30" rx="8" fill="#0D1026" stroke="#22D3EE" stroke-opacity="0.45"/><text x="64" y="19" text-anchor="middle" fill="#A5F3FC">VISION</text>
+      <rect x="138" width="128" height="30" rx="8" fill="#0D1026" stroke="#818CF8" stroke-opacity="0.45"/><text x="202" y="19" text-anchor="middle" fill="#E0E7FF">GROUNDED RAG</text>
+      <rect x="276" width="104" height="30" rx="8" fill="#0D1026" stroke="#FB923C" stroke-opacity="0.45"/><text x="328" y="19" text-anchor="middle" fill="#FED7AA">EDGE AI</text>
+      <rect x="390" width="104" height="30" rx="8" fill="#0D1026" stroke="#34D399" stroke-opacity="0.45"/><text x="442" y="19" text-anchor="middle" fill="#A7F3D0">SPEECH</text>
     </g>
   </g>
 </svg>
