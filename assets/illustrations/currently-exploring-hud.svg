@@ -22,7 +22,7 @@
   <g transform="translate(22 20)">
     <path d="M16 0 H840 L856 16 V246 L840 262 H16 L0 246 V16 Z" fill="url(#cePanel)" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.2"/>
     <text x="24" y="28" fill="#6EE7B7" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">ONGOING LEARNING &amp; EXPERIMENTATION</text>
-    <text x="832" y="28" text-anchor="end" fill="#94A3B8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-style="italic">Separate from production &amp; internship work</text>
+    <text x="832" y="28" text-anchor="end" fill="#CBD5E1" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-style="italic">Separate from production &amp; internship work</text>
     <line x1="24" y1="42" x2="832" y2="42" stroke="#312E81" stroke-width="1"/>
 
     <g transform="translate(24 58)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
@@ -67,7 +67,7 @@
       <circle cx="576" cy="46" r="4" fill="#FB923C"/><circle cx="696" cy="26" r="3.5" fill="#34D399"/>
       <circle cx="800" cy="44" r="3.5" fill="#A5B4FC"/>
     </g>
-    <text x="24" y="24" fill="#6EE7B7" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700">R&amp;D CONSTELLATION</text>
-    <text x="832" y="24" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11">ACTIVE EXPLORATION TRACKS</text>
+    <text x="24" y="25" fill="#A7F3D0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700">R&amp;D CONSTELLATION</text>
+    <text x="832" y="25" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="600">ACTIVE EXPLORATION TRACKS</text>
   </g>
 </svg>
