@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="240" viewBox="0 0 1160 240" role="img" aria-labelledby="hab-title hab-desc">
-  <title id="hab-title">About Me — Profile, Education, and Experience Highlights</title>
-  <desc id="hab-desc">Cosmic periwinkle and deep indigo 3-card bento strip displaying About Me, Education credentials, and Experience highlights with animated HUD beacons.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="356" viewBox="0 0 900 356" role="img" aria-labelledby="hab-title hab-desc">
+  <title id="hab-title">About Me — Profile, Education, and Key Proof Highlights</title>
+  <desc id="hab-desc">Cosmic periwinkle and deep indigo 2-row bento strip displaying About Me, Education credentials, and Key AI/ML Results with animated HUD beacons.</desc>
   <defs>
     <linearGradient id="habBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1E1B4B"/>
@@ -16,68 +16,63 @@
     </filter>
   </defs>
 
-  <rect x="1" y="1" width="1158" height="238" rx="24" fill="url(#habBg)" stroke="#A5A1E8" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="354" rx="22" fill="url(#habBg)" stroke="#A5A1E8" stroke-opacity="0.5" stroke-width="1.5"/>
 
-  <!-- Card 1: About & Engineering Philosophy -->
-  <g transform="translate(22 22)" filter="url(#habShadow)">
-    <path d="M16 0 H402 L420 18 V178 L402 196 H16 L0 180 V16 Z" fill="url(#habCard)" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.3"/>
+  <!-- Row 1: Full-Width About & Engineering Philosophy -->
+  <g transform="translate(22 20)" filter="url(#habShadow)">
+    <path d="M16 0 H838 L856 18 V122 L838 140 H16 L0 124 V16 Z" fill="url(#habCard)" stroke="#22D3EE" stroke-opacity="0.58" stroke-width="1.3"/>
     <path d="M0 34 V16 L16 0 H48" fill="none" stroke="#22D3EE" stroke-width="2.6" stroke-linecap="round"/>
-    <circle cx="24" cy="28" r="4" fill="#22D3EE">
+    <circle cx="24" cy="26" r="4.5" fill="#22D3EE">
       <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
     </circle>
-    <text x="38" y="32" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">01 // ABOUT ME</text>
+    <text x="38" y="30" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6">PROFILE // ABOUT ME</text>
     <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
-      <text x="22" y="64" fill="#F8FAFC" font-size="17" font-weight="700">Building dependable AI from lab to edge.</text>
-      <text x="22" y="92" fill="#CBD5E1" font-size="13">Grounded in Computer Engineering, I connect</text>
-      <text x="22" y="112" fill="#CBD5E1" font-size="13">hands-on experimentation, embedded neural</text>
-      <text x="22" y="132" fill="#CBD5E1" font-size="13">optimization, and fail-closed RAG evaluation</text>
-      <text x="22" y="152" fill="#CBD5E1" font-size="13">into measurable, real-world software systems.</text>
-      <rect x="22" y="172" width="376" height="3" rx="1.5" fill="#1E1B4B"/>
-      <rect x="22" y="172" width="110" height="3" rx="1.5" fill="#22D3EE">
-        <animate attributeName="x" values="22;288;22" dur="4.6s" repeatCount="indefinite"/>
+      <text x="24" y="62" fill="#F8FAFC" font-size="20" font-weight="800">Building dependable AI from lab experiments to edge deployment.</text>
+      <text x="24" y="88" fill="#CBD5E1" font-size="15">Grounded in Computer Engineering, I connect hands-on model evaluation, embedded neural</text>
+      <text x="24" y="110" fill="#CBD5E1" font-size="15">optimization (Jetson &amp; Hailo), and fail-closed RAG verification into measurable software systems.</text>
+      <rect x="24" y="126" width="808" height="3" rx="1.5" fill="#1E1B4B"/>
+      <rect x="24" y="126" width="160" height="3" rx="1.5" fill="#22D3EE">
+        <animate attributeName="x" values="24;672;24" dur="4.8s" repeatCount="indefinite"/>
       </rect>
     </g>
   </g>
 
-  <!-- Card 2: Education -->
-  <g transform="translate(460 22)" filter="url(#habShadow)">
-    <path d="M16 0 H314 L332 18 V178 L314 196 H16 L0 180 V16 Z" fill="url(#habCard)" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.3"/>
+  <!-- Row 2 Left: Education -->
+  <g transform="translate(22 178)" filter="url(#habShadow)">
+    <path d="M16 0 H400 L418 18 V142 L400 160 H16 L0 144 V16 Z" fill="url(#habCard)" stroke="#818CF8" stroke-opacity="0.58" stroke-width="1.3"/>
     <path d="M0 34 V16 L16 0 H48" fill="none" stroke="#818CF8" stroke-width="2.6" stroke-linecap="round"/>
-    <circle cx="24" cy="28" r="4" fill="#818CF8">
+    <circle cx="24" cy="26" r="4.5" fill="#818CF8">
       <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="38" y="32" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">02 // EDUCATION</text>
+    <text x="38" y="30" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6">CREDENTIALS // EDUCATION</text>
     <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
-      <text x="22" y="66" fill="#F8FAFC" font-size="14" font-weight="700">B.E. Computer Engineering</text>
-      <text x="22" y="85" fill="#94A3B8" font-size="12.5">L.D. College of Engineering · 2022–2025</text>
-      <text x="22" y="104" fill="#22D3EE" font-size="12.5" font-weight="700">CGPA: 8.51</text>
+      <text x="24" y="60" fill="#F8FAFC" font-size="15.5" font-weight="700">B.E. Computer Engineering</text>
+      <text x="24" y="80" fill="#CBD5E1" font-size="13.5">L.D. College of Engineering · 2022–2025 · <tspan fill="#22D3EE" font-weight="700">CGPA 8.51</tspan></text>
 
-      <line x1="22" y1="118" x2="310" y2="118" stroke="#312E81" stroke-width="1"/>
+      <line x1="24" y1="96" x2="394" y2="96" stroke="#312E81" stroke-width="1.1"/>
 
-      <text x="22" y="140" fill="#F8FAFC" font-size="14" font-weight="700">Diploma in Computer Engineering</text>
-      <text x="22" y="159" fill="#94A3B8" font-size="12">Govt. Polytechnic for Girls, Surat · 2019–2022</text>
-      <text x="22" y="178" fill="#A5B4FC" font-size="12.5" font-weight="700">Score: 9.71</text>
+      <text x="24" y="120" fill="#F8FAFC" font-size="15.5" font-weight="700">Diploma in Computer Engineering</text>
+      <text x="24" y="140" fill="#CBD5E1" font-size="13.5">Govt. Polytechnic for Girls, Surat · 2019–2022 · <tspan fill="#A5B4FC" font-weight="700">9.71</tspan></text>
     </g>
   </g>
 
-  <!-- Card 3: Experience Highlights -->
-  <g transform="translate(810 22)" filter="url(#habShadow)">
-    <path d="M16 0 H310 L328 18 V178 L310 196 H16 L0 180 V16 Z" fill="url(#habCard)" stroke="#FB923C" stroke-opacity="0.55" stroke-width="1.3"/>
+  <!-- Row 2 Right: Key Proof Highlights (replaces duplicate Experience card) -->
+  <g transform="translate(460 178)" filter="url(#habShadow)">
+    <path d="M16 0 H400 L418 18 V142 L400 160 H16 L0 144 V16 Z" fill="url(#habCard)" stroke="#FB923C" stroke-opacity="0.58" stroke-width="1.3"/>
     <path d="M0 34 V16 L16 0 H48" fill="none" stroke="#FB923C" stroke-width="2.6" stroke-linecap="round"/>
-    <circle cx="24" cy="28" r="4" fill="#FB923C">
+    <circle cx="24" cy="26" r="4.5" fill="#FB923C">
       <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="38" y="32" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">03 // EXPERIENCE</text>
-    <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
-      <text x="22" y="66" fill="#F8FAFC" font-size="14" font-weight="700">Convasys Technologies</text>
-      <text x="22" y="85" fill="#94A3B8" font-size="12.5">AI/ML Research Intern · Feb–May 2026</text>
-      <text x="22" y="104" fill="#FED7AA" font-size="12" font-weight="600">LOFT AI · Smart Home Expo 2026</text>
+    <text x="38" y="30" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6">PROOF // KEY RESULTS</text>
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14">
+      <circle cx="28" cy="58" r="3.5" fill="#22D3EE"/>
+      <text x="42" y="63" fill="#CBD5E1"><tspan fill="#22D3EE" font-weight="700">81.73% val acc</tspan> · 0.7980 macro F1 (OSV5M Vision)</text>
 
-      <line x1="22" y1="118" x2="306" y2="118" stroke="#312E81" stroke-width="1"/>
+      <circle cx="28" cy="92" r="3.5" fill="#34D399"/>
+      <text x="42" y="97" fill="#CBD5E1"><tspan fill="#34D399" font-weight="700">100% safe refusal</tspan> · 1.000 P@3/R@3/MRR (DocuMind)</text>
 
-      <text x="22" y="140" fill="#F8FAFC" font-size="14" font-weight="700">ISRO — Space Applications Centre</text>
-      <text x="22" y="159" fill="#94A3B8" font-size="12">AI/ML Research Trainee · Jan–Apr 2025</text>
-      <text x="22" y="178" fill="#A5F3FC" font-size="12" font-weight="600">Gaganyaan Voice AI · InfoLabz (2024)</text>
+      <circle cx="28" cy="126" r="3.5" fill="#FB923C"/>
+      <text x="42" y="131" fill="#CBD5E1"><tspan fill="#FDBA74" font-weight="700">ISRO SAC &amp; Convasys</tspan> · Edge AI on Jetson &amp; Hailo</text>
     </g>
   </g>
 </svg>

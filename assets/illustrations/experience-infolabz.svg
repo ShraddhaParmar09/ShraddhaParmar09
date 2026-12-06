@@ -1,24 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="122" viewBox="0 0 1160 122" role="img" aria-labelledby="il-title">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148" role="img" aria-labelledby="il-title">
   <title id="il-title">InfoLabz — Python Django Intern (June–July 2024)</title>
   <defs>
     <linearGradient id="ilBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0E0F29"/><stop offset="1" stop-color="#221F58"/>
     </linearGradient>
   </defs>
-  <path d="M18 2 H1142 L1158 18 V104 L1142 120 H18 L2 104 V18 Z" fill="url(#ilBg)" stroke="#818CF8" stroke-opacity="0.52" stroke-width="1.4"/>
-  <path d="M2 42 V18 L18 2 H42" fill="none" stroke="#818CF8" stroke-width="2.6" stroke-linecap="round"/>
-<path d="M1158 80 V104 L1142 120 H1118" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round"/>
-  <g transform="translate(26 22)">
-    <text x="0" y="14" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">BACKEND INTERNSHIP // JUNE – JULY 2024</text>
-    <text x="0" y="44" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800">InfoLabz</text>
-    <text x="0" y="68" fill="#22D3EE" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">Python Django Intern</text>
+  <path d="M18 2 H882 L898 18 V130 L882 146 H18 L2 130 V18 Z" fill="url(#ilBg)" stroke="#818CF8" stroke-opacity="0.52" stroke-width="1.4"/>
+  <path d="M2 44 V18 L18 2 H44" fill="none" stroke="#818CF8" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M898 104 V130 L882 146 H856" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round"/>
+
+  <g transform="translate(26 24)">
+    <text x="0" y="14" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">BACKEND INTERNSHIP // JUNE – JULY 2024</text>
+    <text x="0" y="48" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="800">InfoLabz</text>
+    <text x="0" y="74" fill="#22D3EE" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700">Python Django Intern</text>
   </g>
-  <line x1="336" y1="22" x2="336" y2="100" stroke="#312E81" stroke-width="1.5"/>
-  <text x="364" y="54" fill="#CBD5E1" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14">Developed backend web features and <tspan fill="#F8FAFC" font-weight="700">REST APIs</tspan> using</text>
-  <text x="364" y="78" fill="#E0E7FF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600">Python, Django, Django ORM, and SQLite.</text>
-  <g transform="translate(848 36)"><rect width="58" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="29.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Python</text></g>
-<g transform="translate(914 36)"><rect width="58" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="29.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Django</text></g>
-<g transform="translate(980 36)"><rect width="77" height="26" rx="8" fill="#17163B" stroke="#34D399" stroke-opacity="0.72" stroke-width="1.2"/><text x="38.5" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">REST APIs</text></g>
-  <g transform="translate(848 72)"><rect width="83" height="26" rx="8" fill="#17163B" stroke="#A5B4FC" stroke-opacity="0.72" stroke-width="1.2"/><text x="41.5" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Django ORM</text></g>
-<g transform="translate(939 72)"><rect width="58" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="29.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">SQLite</text></g>
+
+  <line x1="300" y1="24" x2="300" y2="124" stroke="#312E81" stroke-width="1.5"/>
+
+  <text x="326" y="48" fill="#CBD5E1" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.5">Developed backend web features and <tspan fill="#F8FAFC" font-weight="700">REST APIs</tspan></text>
+  <text x="326" y="72" fill="#E0E7FF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="600">using Python, Django, Django ORM, and SQLite.</text>
+
+  <g transform="translate(326 94)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600">
+    <rect width="64" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="32" y="17.2" text-anchor="middle" fill="#E2E8F0">Python</text>
+    <rect x="72" width="64" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="104" y="17.2" text-anchor="middle" fill="#E2E8F0">Django</text>
+    <rect x="144" width="84" height="26" rx="8" fill="#17163B" stroke="#34D399" stroke-opacity="0.72" stroke-width="1.2"/><text x="186" y="17.2" text-anchor="middle" fill="#E2E8F0">REST APIs</text>
+    <rect x="236" width="92" height="26" rx="8" fill="#17163B" stroke="#A5B4FC" stroke-opacity="0.72" stroke-width="1.2"/><text x="282" y="17.2" text-anchor="middle" fill="#E2E8F0">Django ORM</text>
+    <rect x="336" width="64" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="368" y="17.2" text-anchor="middle" fill="#E2E8F0">SQLite</text>
+  </g>
 </svg>

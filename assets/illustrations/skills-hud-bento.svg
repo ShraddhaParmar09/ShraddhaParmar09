@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="600" viewBox="0 0 1160 600" role="img" aria-labelledby="shb-title shb-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="710" viewBox="0 0 900 710" role="img" aria-labelledby="shb-title shb-desc">
   <title id="shb-title">Creative AI / ML Skill Ecosystem — Orbit, Radar &amp; Bento Modules</title>
-  <desc id="shb-desc">Asymmetric cosmic bento skills matrix combining a rotating orbital tech solar system, a 5-axis competency radar spider chart, and 3 categorized neon pill modules covering Vision and Edge AI, Generative AI and Agents, and Systems, Data, and Git.</desc>
+  <desc id="shb-desc">Cosmic bento skills matrix combining a rotating orbital tech solar system, a 5-axis competency radar spider chart, and 3 categorized neon pill modules covering Vision and Edge AI, Generative AI and Agents, and Systems, Data, and Git.</desc>
   <defs>
     <linearGradient id="shbBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0E0F29"/>
@@ -31,173 +31,154 @@
     <filter id="shbGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
 
-  <rect x="1" y="1" width="1158" height="598" rx="24" fill="url(#shbBg)" stroke="#818CF8" stroke-opacity="0.52" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="708" rx="22" fill="url(#shbBg)" stroke="#818CF8" stroke-opacity="0.52" stroke-width="1.5"/>
 
   <!-- Top Telemetry Bar -->
   <g font-family="ui-monospace, Menlo, Consolas, monospace">
-    <circle cx="36" cy="32" r="5" fill="#22D3EE" filter="url(#shbGlow)">
+    <circle cx="32" cy="30" r="5" fill="#22D3EE" filter="url(#shbGlow)">
       <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
     </circle>
-    <text x="52" y="36" fill="#22D3EE" font-size="12" font-weight="700" letter-spacing="1.8">TECH_CONSTELLATION // ORBIT · RADAR · BENTO MATRIX</text>
-    <g transform="translate(950 24)">
+    <text x="48" y="34" fill="#22D3EE" font-size="12" font-weight="700" letter-spacing="1.6">TECH_CONSTELLATION // ORBIT · RADAR · STACK</text>
+    <g transform="translate(722 22)">
       <polygon points="0,14 8,0 16,0 8,14" fill="#22D3EE"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" begin="0s" repeatCount="indefinite"/></polygon>
       <polygon points="14,14 22,0 30,0 22,14" fill="#22D3EE"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" begin="0.2s" repeatCount="indefinite"/></polygon>
       <polygon points="28,14 36,0 44,0 36,14" fill="#818CF8"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" begin="0.4s" repeatCount="indefinite"/></polygon>
       <polygon points="42,14 50,0 58,0 50,14" fill="#818CF8"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" begin="0.6s" repeatCount="indefinite"/></polygon>
       <polygon points="56,14 64,0 72,0 64,14" fill="#FB923C"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" begin="0.8s" repeatCount="indefinite"/></polygon>
-      <text x="82" y="11" fill="#A5B4FC" font-size="11" font-weight="700">DATA 02</text>
+      <text x="82" y="11" fill="#A5B4FC" font-size="11.5" font-weight="700">ECOSYSTEM</text>
     </g>
-    <line x1="26" y1="52" x2="1134" y2="52" stroke="#818CF8" stroke-opacity="0.32" stroke-width="1"/>
+    <line x1="22" y1="48" x2="878" y2="48" stroke="#818CF8" stroke-opacity="0.32" stroke-width="1"/>
   </g>
 
-  <!-- ========================================================= -->
-  <!-- ROW 1 LEFT: ROTATING TECH ORBIT SOLAR SYSTEM (492 x 280)  -->
-  <!-- ========================================================= -->
-  <g transform="translate(26 68)">
-    <path d="M18 0 H474 L492 18 V262 L474 280 H18 L0 262 V18 Z" fill="url(#shbCardBg)" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.3"/>
-    <path d="M0 44 V18 L18 0 H44" fill="none" stroke="#22D3EE" stroke-width="2.6" stroke-linecap="round"/>
-<path d="M492 236 V262 L474 280 H448" fill="none" stroke="#818CF8" stroke-width="2.4" stroke-linecap="round"/>
-    <text x="20" y="28" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">01 // AI CORE ORBIT ECOSYSTEM</text>
+  <!-- ROW 1 LEFT: ROTATING TECH ORBIT SOLAR SYSTEM (418 x 272) -->
+  <g transform="translate(22 62)">
+    <path d="M16 0 H402 L418 16 V256 L402 272 H16 L0 256 V16 Z" fill="url(#shbCardBg)" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.3"/>
+    <path d="M0 40 V16 L16 0 H40" fill="none" stroke="#22D3EE" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="20" y="28" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">ORBIT // AI CORE ECOSYSTEM</text>
 
-    <!-- Faint background stars -->
-    <g fill="#E0E7FF" opacity="0.5">
-      <circle cx="48" cy="72" r="1.2"/><circle cx="442" cy="58" r="1.3"/>
-      <circle cx="72" cy="236" r="1.1"/><circle cx="428" cy="232" r="1.2"/>
-    </g>
-
-    <!-- Orbit Rings & Rotating Satellites -->
-    <g transform="translate(246.0 148.0)">
-      <circle r="96" fill="none" stroke="#818CF8" stroke-opacity="0.34" stroke-width="1.2" stroke-dasharray="10 6"/>
-      <circle r="56" fill="none" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1.1" stroke-dasharray="6 4"/>
+    <g transform="translate(209 144)">
+      <circle r="90" fill="none" stroke="#818CF8" stroke-opacity="0.36" stroke-width="1.2" stroke-dasharray="10 6"/>
+      <circle r="52" fill="none" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="1.1" stroke-dasharray="6 4"/>
       <g>
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
-        <circle cx="0.0" cy="-96.0" r="4.5" fill="#22D3EE" filter="url(#shbGlow)"/><circle cx="91.3" cy="-29.7" r="4.5" fill="#FB923C" filter="url(#shbGlow)"/><circle cx="56.4" cy="77.7" r="4.5" fill="#22D3EE" filter="url(#shbGlow)"/><circle cx="-56.4" cy="77.7" r="4.5" fill="#A5B4FC" filter="url(#shbGlow)"/><circle cx="-91.3" cy="-29.7" r="4.5" fill="#FB923C" filter="url(#shbGlow)"/>
+        <circle cx="0" cy="-90" r="4.5" fill="#22D3EE" filter="url(#shbGlow)"/>
+        <circle cx="85.6" cy="-27.8" r="4.5" fill="#FB923C" filter="url(#shbGlow)"/>
+        <circle cx="52.9" cy="72.8" r="4.5" fill="#22D3EE" filter="url(#shbGlow)"/>
+        <circle cx="-52.9" cy="72.8" r="4.5" fill="#A5B4FC" filter="url(#shbGlow)"/>
+        <circle cx="-85.6" cy="-27.8" r="4.5" fill="#FB923C" filter="url(#shbGlow)"/>
       </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/>
-        <circle cx="39.6" cy="39.6" r="3.8" fill="#22D3EE"/><circle cx="-39.6" cy="39.6" r="3.8" fill="#818CF8"/><circle cx="-39.6" cy="-39.6" r="3.8" fill="#A5F3FC"/><circle cx="39.6" cy="-39.6" r="3.8" fill="#34D399"/>
-      </g>
-      <!-- Center Core Planet -->
       <circle r="27" fill="url(#shbCoreOrb)" stroke="#A5F3FC" stroke-width="1.5" filter="url(#shbGlow)"/>
-      <text y="-2" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="800">AI / ML</text>
-      <text y="11" text-anchor="middle" fill="#A5F3FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="8.5" font-weight="700">CORE</text>
+      <text y="-2" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="800">AI / ML</text>
+      <text y="12" text-anchor="middle" fill="#A5F3FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" font-weight="700">CORE</text>
     </g>
 
     <!-- Upright Orbit Node Pills -->
-    <g transform="translate(246.0 52.0)"><rect x="-33.0" y="-12" width="66.0" height="24" rx="12" fill="#131538" stroke="#22D3EE" stroke-opacity="0.85" stroke-width="1.3"/><text y="4" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700">PyTorch</text></g><g transform="translate(382.0 136.0)"><rect x="-43.0" y="-12" width="86.0" height="24" rx="12" fill="#131538" stroke="#FB923C" stroke-opacity="0.85" stroke-width="1.3"/><text y="4" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700">TensorFlow</text></g><g transform="translate(342.0 226.0)"><rect x="-30.0" y="-12" width="60.0" height="24" rx="12" fill="#131538" stroke="#22D3EE" stroke-opacity="0.85" stroke-width="1.3"/><text y="4" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700">YOLO</text></g><g transform="translate(150.0 226.0)"><rect x="-30.0" y="-12" width="60.0" height="24" rx="12" fill="#131538" stroke="#A5B4FC" stroke-opacity="0.85" stroke-width="1.3"/><text y="4" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700">Ollama</text></g><g transform="translate(110.0 136.0)"><rect x="-31.0" y="-12" width="62.0" height="24" rx="12" fill="#131538" stroke="#FB923C" stroke-opacity="0.85" stroke-width="1.3"/><text y="4" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700">Jetson</text></g>
-    <g transform="translate(290.0 192.0)"><rect x="-28.0" y="-10.5" width="56.0" height="21" rx="10.5" fill="#0B0D24" stroke="#22D3EE" stroke-opacity="0.8" stroke-width="1.15"/><text y="3.5" text-anchor="middle" fill="#E0E7FF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.8" font-weight="700">Python</text></g><g transform="translate(202.0 192.0)"><rect x="-31.0" y="-10.5" width="62.0" height="21" rx="10.5" fill="#0B0D24" stroke="#818CF8" stroke-opacity="0.8" stroke-width="1.15"/><text y="3.5" text-anchor="middle" fill="#E0E7FF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.8" font-weight="700">FastAPI</text></g><g transform="translate(200.0 104.0)"><rect x="-34.2" y="-10.5" width="68.4" height="21" rx="10.5" fill="#0B0D24" stroke="#A5F3FC" stroke-opacity="0.8" stroke-width="1.15"/><text y="3.5" text-anchor="middle" fill="#E0E7FF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.8" font-weight="700">ChromaDB</text></g><g transform="translate(290.0 104.0)"><rect x="-25.0" y="-10.5" width="50.0" height="21" rx="10.5" fill="#0B0D24" stroke="#34D399" stroke-opacity="0.8" stroke-width="1.15"/><text y="3.5" text-anchor="middle" fill="#E0E7FF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.8" font-weight="700">Git</text></g>
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">
+      <g transform="translate(209 54)"><rect x="-36" y="-12" width="72" height="24" rx="12" fill="#131538" stroke="#22D3EE" stroke-width="1.3"/><text y="4" fill="#F8FAFC">PyTorch</text></g>
+      <g transform="translate(334 134)"><rect x="-46" y="-12" width="92" height="24" rx="12" fill="#131538" stroke="#FB923C" stroke-width="1.3"/><text y="4" fill="#F8FAFC">TensorFlow</text></g>
+      <g transform="translate(298 220)"><rect x="-32" y="-12" width="64" height="24" rx="12" fill="#131538" stroke="#22D3EE" stroke-width="1.3"/><text y="4" fill="#F8FAFC">YOLO</text></g>
+      <g transform="translate(120 220)"><rect x="-34" y="-12" width="68" height="24" rx="12" fill="#131538" stroke="#A5B4FC" stroke-width="1.3"/><text y="4" fill="#F8FAFC">Ollama</text></g>
+      <g transform="translate(84 134)"><rect x="-34" y="-12" width="68" height="24" rx="12" fill="#131538" stroke="#FB923C" stroke-width="1.3"/><text y="4" fill="#F8FAFC">Jetson</text></g>
 
-    <!-- Orbit Legend -->
-    <text x="246" y="264" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10">SOLID = APPLIED / HANDS-ON  ·  DASHED = CURRENTLY EXPLORING</text>
-  </g>
-
-  <!-- ========================================================= -->
-  <!-- ROW 1 RIGHT: 5-AXIS COMPETENCY RADAR MATRIX (596 x 280)   -->
-  <!-- ========================================================= -->
-  <g transform="translate(538 68)">
-    <path d="M18 0 H578 L596 18 V262 L578 280 H18 L0 262 V18 Z" fill="url(#shbCardBg)" stroke="#818CF8" stroke-opacity="0.58" stroke-width="1.3"/>
-    <path d="M0 44 V18 L18 0 H44" fill="none" stroke="#818CF8" stroke-width="2.6" stroke-linecap="round"/>
-<path d="M596 236 V262 L578 280 H552" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round"/>
-    <text x="20" y="28" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">02 // COMPETENCY RADAR &amp; DOMAIN TELEMETRY</text>
-
-    <!-- 5-Axis Radar Web -->
-    <polygon points="152.0,128.9 174.0,144.9 165.6,170.7 138.4,170.7 130.0,144.9" fill="none" stroke="#818CF8" stroke-opacity="0.23" stroke-width="1"/>
-    <polygon points="152.0,106.4 195.3,137.9 178.8,188.9 125.2,188.9 108.7,137.9" fill="none" stroke="#818CF8" stroke-opacity="0.29" stroke-width="1"/>
-    <polygon points="152.0,84.0 216.7,131.0 192.0,207.0 112.0,207.0 87.3,131.0" fill="none" stroke="#818CF8" stroke-opacity="0.34" stroke-width="1"/>
-    <line x1="152.0" y1="152.0" x2="152.0" y2="84.0" stroke="#22D3EE" stroke-opacity="0.24" stroke-width="1"/><line x1="152.0" y1="152.0" x2="216.7" y2="131.0" stroke="#22D3EE" stroke-opacity="0.24" stroke-width="1"/><line x1="152.0" y1="152.0" x2="192.0" y2="207.0" stroke="#22D3EE" stroke-opacity="0.24" stroke-width="1"/><line x1="152.0" y1="152.0" x2="112.0" y2="207.0" stroke="#22D3EE" stroke-opacity="0.24" stroke-width="1"/><line x1="152.0" y1="152.0" x2="87.3" y2="131.0" stroke="#22D3EE" stroke-opacity="0.24" stroke-width="1"/>
-    <polygon points="152.0,89.4 210.2,133.1 187.2,200.4 116.4,201.0 101.6,135.6" fill="url(#shbRadarFill)" stroke="#22D3EE" stroke-width="2">
-      <animate attributeName="fill-opacity" values="0.7;1;0.7" dur="3.4s" repeatCount="indefinite"/>
-    </polygon>
-    <circle cx="152.0" cy="89.4" r="4.2" fill="#22D3EE" filter="url(#shbGlow)"/><circle cx="210.2" cy="133.1" r="4.2" fill="#818CF8" filter="url(#shbGlow)"/><circle cx="187.2" cy="200.4" r="4.2" fill="#FB923C" filter="url(#shbGlow)"/><circle cx="116.4" cy="201.0" r="4.2" fill="#34D399" filter="url(#shbGlow)"/><circle cx="101.6" cy="135.6" r="4.2" fill="#A5B4FC" filter="url(#shbGlow)"/>
-    <text x="152.0" y="68.0" text-anchor="middle" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">VISION (CV)</text><text x="228.0" y="131.0" text-anchor="start" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.2" font-weight="700">GENAI &amp; RAG</text><text x="206.0" y="232.0" text-anchor="middle" fill="#FB923C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.2" font-weight="700">EDGE &amp; SPEECH</text><text x="98.0" y="232.0" text-anchor="middle" fill="#34D399" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.2" font-weight="700">APIS &amp; DATA</text><text x="78.0" y="131.0" text-anchor="end" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.2" font-weight="700">AGENTS &amp; R&amp;D</text>
-
-    <!-- Right-side Telemetry Readout Panel inside Radar Tile -->
-    <g transform="translate(322 46)">
-      <rect width="256" height="212" rx="14" fill="#131538" fill-opacity="0.88" stroke="#312E81" stroke-width="1.2"/>
-      <text x="16" y="24" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="700">DOMAIN FOCUS READOUT</text>
-      <line x1="16" y1="34" x2="240" y2="34" stroke="#312E81" stroke-width="1"/>
-      <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5">
-        <circle cx="22" cy="54" r="3.5" fill="#22D3EE"/>
-        <text x="34" y="58" fill="#F8FAFC" font-weight="700">Computer Vision</text>
-        <text x="240" y="58" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10">81.73% OSV5M</text>
-
-        <circle cx="22" cy="86" r="3.5" fill="#818CF8"/>
-        <text x="34" y="90" fill="#F8FAFC" font-weight="700">Grounded RAG</text>
-        <text x="240" y="90" text-anchor="end" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10">100% VERIFIED</text>
-
-        <circle cx="22" cy="118" r="3.5" fill="#FB923C"/>
-        <text x="34" y="122" fill="#F8FAFC" font-weight="700">Edge &amp; Speech</text>
-        <text x="240" y="122" text-anchor="end" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10">JETSON · HAILO</text>
-
-        <circle cx="22" cy="150" r="3.5" fill="#34D399"/>
-        <text x="34" y="154" fill="#F8FAFC" font-weight="700">APIs &amp; Data</text>
-        <text x="240" y="154" text-anchor="end" fill="#6EE7B7" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10">FASTAPI · SQL</text>
-
-        <circle cx="22" cy="182" r="3.5" fill="#A5B4FC"/>
-        <text x="34" y="186" fill="#F8FAFC" font-weight="700">Agents &amp; Tooling</text>
-        <text x="240" y="186" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10">EXPLORING + GIT</text>
-      </g>
+      <g transform="translate(254 184)" font-size="10.5"><rect x="-30" y="-10" width="60" height="20" rx="10" fill="#0B0D24" stroke="#22D3EE" stroke-width="1.1"/><text y="3.5" fill="#E0E7FF">Python</text></g>
+      <g transform="translate(164 184)" font-size="10.5"><rect x="-32" y="-10" width="64" height="20" rx="10" fill="#0B0D24" stroke="#818CF8" stroke-width="1.1"/><text y="3.5" fill="#E0E7FF">FastAPI</text></g>
+      <g transform="translate(160 102)" font-size="10.5"><rect x="-38" y="-10" width="76" height="20" rx="10" fill="#0B0D24" stroke="#A5F3FC" stroke-width="1.1"/><text y="3.5" fill="#E0E7FF">ChromaDB</text></g>
+      <g transform="translate(258 102)" font-size="10.5"><rect x="-24" y="-10" width="48" height="20" rx="10" fill="#0B0D24" stroke="#34D399" stroke-width="1.1"/><text y="3.5" fill="#E0E7FF">Git</text></g>
     </g>
+
+    <text x="209" y="258" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5">SOLID = APPLIED  ·  DASHED = EXPLORING</text>
   </g>
 
-  <!-- ========================================================= -->
-  <!-- ROW 2: 3 PINTEREST-STYLE NEON PILL BENTO CARDS (y=364)    -->
-  <!-- ========================================================= -->
-  <g transform="translate(26 364)">
-    <path d="M16 0 H340 L356 16 V198 L340 214 H16 L0 198 V16 Z" fill="url(#shbCardBg)" stroke="#22D3EE" stroke-opacity="0.52" stroke-width="1.3"/>
-    <text x="20" y="28" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">03 // APPLIED VISION &amp; EDGE AI</text>
-    <text x="20" y="50" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">Vision, Speech &amp; Edge Stack</text>
-    <g transform="translate(20 68)"><rect width="64" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="32.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">PyTorch</text></g>
-<g transform="translate(90 68)"><rect width="83" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="41.5" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">TensorFlow</text></g>
-<g transform="translate(179 68)"><rect width="52" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="26.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">YOLO</text></g>
-<g transform="translate(237 68)"><rect width="71" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="35.5" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">ResNet18</text></g>
-<g transform="translate(20 101)"><rect width="96" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="48.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">scikit-learn</text></g>
-<g transform="translate(122 101)"><rect width="102" height="26" rx="8" fill="#17163B" stroke="#FB923C" stroke-opacity="0.72" stroke-width="1.2"/><text x="51.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">NVIDIA Jetson</text></g>
-<g transform="translate(230 101)"><rect width="52" height="26" rx="8" fill="#17163B" stroke="#FB923C" stroke-opacity="0.72" stroke-width="1.2"/><text x="26.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Hailo</text></g>
-<g transform="translate(20 134)"><rect width="96" height="26" rx="8" fill="#17163B" stroke="#FB923C" stroke-opacity="0.72" stroke-width="1.2"/><text x="48.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Quantization</text></g>
-<g transform="translate(122 134)"><rect width="64" height="26" rx="8" fill="#17163B" stroke="#FB923C" stroke-opacity="0.72" stroke-width="1.2"/><text x="32.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Pruning</text></g>
-    <rect x="20" y="188" width="316" height="5" rx="2.5" fill="#1E1B4B"/>
-    <rect x="20" y="188" width="288" height="5" rx="2.5" fill="url(#barCyan)">
-      <animate attributeName="opacity" values="0.72;1;0.72" dur="3s" repeatCount="indefinite"/>
-    </rect>
+  <!-- ROW 1 RIGHT: 5-AXIS COMPETENCY RADAR MATRIX (418 x 272) -->
+  <g transform="translate(460 62)">
+    <path d="M16 0 H402 L418 16 V256 L402 272 H16 L0 256 V16 Z" fill="url(#shbCardBg)" stroke="#818CF8" stroke-opacity="0.58" stroke-width="1.3"/>
+    <path d="M0 40 V16 L16 0 H40" fill="none" stroke="#818CF8" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="20" y="28" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">RADAR // COMPETENCY MATRIX</text>
+
+    <g transform="translate(56 6)">
+      <polygon points="152.0,124.9 174.0,140.9 165.6,166.7 138.4,166.7 130.0,140.9" fill="none" stroke="#818CF8" stroke-opacity="0.25" stroke-width="1"/>
+      <polygon points="152.0,102.4 195.3,133.9 178.8,184.9 125.2,184.9 108.7,133.9" fill="none" stroke="#818CF8" stroke-opacity="0.3" stroke-width="1"/>
+      <polygon points="152.0,80.0 216.7,127.0 192.0,203.0 112.0,203.0 87.3,127.0" fill="none" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1"/>
+      <line x1="152" y1="148" x2="152" y2="80" stroke="#22D3EE" stroke-opacity="0.24"/><line x1="152" y1="148" x2="216.7" y2="127" stroke="#22D3EE" stroke-opacity="0.24"/><line x1="152" y1="148" x2="192" y2="203" stroke="#22D3EE" stroke-opacity="0.24"/><line x1="152" y1="148" x2="112" y2="203" stroke="#22D3EE" stroke-opacity="0.24"/><line x1="152" y1="148" x2="87.3" y2="127" stroke="#22D3EE" stroke-opacity="0.24"/>
+      <polygon points="152.0,85.4 210.2,129.1 187.2,196.4 116.4,197.0 101.6,131.6" fill="url(#shbRadarFill)" stroke="#22D3EE" stroke-width="2">
+        <animate attributeName="fill-opacity" values="0.7;1;0.7" dur="3.4s" repeatCount="indefinite"/>
+      </polygon>
+      <circle cx="152" cy="85.4" r="4.2" fill="#22D3EE" filter="url(#shbGlow)"/>
+      <circle cx="210.2" cy="129.1" r="4.2" fill="#818CF8" filter="url(#shbGlow)"/>
+      <circle cx="187.2" cy="196.4" r="4.2" fill="#FB923C" filter="url(#shbGlow)"/>
+      <circle cx="116.4" cy="197" r="4.2" fill="#34D399" filter="url(#shbGlow)"/>
+      <circle cx="101.6" cy="131.6" r="4.2" fill="#A5B4FC" filter="url(#shbGlow)"/>
+      <text x="152" y="64" text-anchor="middle" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700">VISION (CV)</text>
+      <text x="228" y="128" text-anchor="start" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700">GENAI &amp; RAG</text>
+      <text x="208" y="226" text-anchor="middle" fill="#FB923C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700">EDGE &amp; SPEECH</text>
+      <text x="96" y="226" text-anchor="middle" fill="#34D399" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700">APIS &amp; DATA</text>
+      <text x="76" y="128" text-anchor="end" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700">AGENTS &amp; R&amp;D</text>
+    </g>
+
+    <text x="209" y="258" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5">81.73% OSV5M · 100% RAG · JETSON / HAILO</text>
   </g>
 
-  <g transform="translate(402 364)">
-    <path d="M16 0 H340 L356 16 V198 L340 214 H16 L0 198 V16 Z" fill="url(#shbCardBg)" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.3"/>
-    <text x="20" y="28" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">04 // GENAI, LLMS &amp; AGENTS</text>
-    <text x="20" y="50" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">RAG, Local LLMs &amp; R&amp;D</text>
-    <g transform="translate(20 68)"><rect width="52" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="26.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">RAG</text></g>
-<g transform="translate(78 68)"><rect width="71" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="35.5" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">ChromaDB</text></g>
-<g transform="translate(155 68)"><rect width="83" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="41.5" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Embeddings</text></g>
-<g transform="translate(244 68)"><rect width="58" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="29.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Ollama</text></g>
-<g transform="translate(20 101)"><rect width="52" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="26.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Llama</text></g>
-<g transform="translate(78 101)"><rect width="52" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="26.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Qwen</text></g>
-<g transform="translate(136 101)"><rect width="52" height="26" rx="8" fill="#17163B" stroke="#FB923C" stroke-opacity="0.72" stroke-width="1.2"/><text x="26.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">NLLB</text></g>
-<g transform="translate(194 101)"><rect width="77" height="26" rx="8" fill="#17163B" stroke="#34D399" stroke-opacity="0.72" stroke-width="1.2" stroke-dasharray="4 3"/><text x="38.5" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">AI Agents</text></g>
-<g transform="translate(20 134)"><rect width="128" height="26" rx="8" fill="#17163B" stroke="#34D399" stroke-opacity="0.72" stroke-width="1.2" stroke-dasharray="4 3"/><text x="64.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Agentic Workflows</text></g>
-    <rect x="20" y="188" width="316" height="5" rx="2.5" fill="#1E1B4B"/>
-    <rect x="20" y="188" width="268" height="5" rx="2.5" fill="url(#barCyan)">
-      <animate attributeName="opacity" values="0.72;1;0.72" dur="3.4s" repeatCount="indefinite"/>
-    </rect>
+  <!-- ROW 2: APPLIED VISION & EDGE AI (FULL WIDTH 856px) -->
+  <g transform="translate(22 350)">
+    <path d="M14 0 H842 L856 14 V92 L842 106 H14 L0 92 V14 Z" fill="url(#shbCardBg)" stroke="#22D3EE" stroke-opacity="0.52" stroke-width="1.3"/>
+    <text x="22" y="27" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">STACK // APPLIED VISION &amp; EDGE AI</text>
+    <text x="834" y="27" text-anchor="end" fill="#94A3B8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600">Vision, Speech &amp; Edge Optimization</text>
+
+    <g transform="translate(22 44)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600">
+      <rect width="74" height="30" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.75"/><text x="37" y="19.5" text-anchor="middle" fill="#E2E8F0">PyTorch</text>
+      <rect x="82" width="96" height="30" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.75"/><text x="130" y="19.5" text-anchor="middle" fill="#E2E8F0">TensorFlow</text>
+      <rect x="186" width="62" height="30" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.75"/><text x="217" y="19.5" text-anchor="middle" fill="#E2E8F0">YOLO</text>
+      <rect x="256" width="82" height="30" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.75"/><text x="297" y="19.5" text-anchor="middle" fill="#E2E8F0">ResNet18</text>
+      <rect x="346" width="96" height="30" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.75"/><text x="394" y="19.5" text-anchor="middle" fill="#E2E8F0">scikit-learn</text>
+      <rect x="450" width="114" height="30" rx="8" fill="#17163B" stroke="#FB923C" stroke-opacity="0.75"/><text x="507" y="19.5" text-anchor="middle" fill="#E2E8F0">NVIDIA Jetson</text>
+      <rect x="572" width="58" height="30" rx="8" fill="#17163B" stroke="#FB923C" stroke-opacity="0.75"/><text x="601" y="19.5" text-anchor="middle" fill="#E2E8F0">Hailo</text>
+      <rect x="638" width="104" height="30" rx="8" fill="#17163B" stroke="#FB923C" stroke-opacity="0.75"/><text x="690" y="19.5" text-anchor="middle" fill="#E2E8F0">Quantization</text>
+      <rect x="750" width="70" height="30" rx="8" fill="#17163B" stroke="#FB923C" stroke-opacity="0.75"/><text x="785" y="19.5" text-anchor="middle" fill="#E2E8F0">Pruning</text>
+    </g>
+    <rect x="22" y="90" width="812" height="4" rx="2" fill="#1E1B4B"/>
+    <rect x="22" y="90" width="760" height="4" rx="2" fill="url(#barCyan)"/>
   </g>
 
-  <g transform="translate(778 364)">
-    <path d="M16 0 H340 L356 16 V198 L340 214 H16 L0 198 V16 Z" fill="url(#shbCardBg)" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.3"/>
-    <text x="20" y="28" fill="#6EE7B7" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">05 // DATA, SYSTEMS &amp; TOOLS</text>
-    <text x="20" y="50" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">APIs, Storage &amp; Dev Tools</text>
-    <g transform="translate(20 68)"><rect width="58" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="29.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Python</text></g>
-<g transform="translate(84 68)"><rect width="52" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="26.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">SQL</text></g>
-<g transform="translate(142 68)"><rect width="83" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="41.5" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">PostgreSQL</text></g>
-<g transform="translate(231 68)"><rect width="58" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="29.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">SQLite</text></g>
-<g transform="translate(20 101)"><rect width="64" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="32.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">FastAPI</text></g>
-<g transform="translate(90 101)"><rect width="58" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="29.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Django</text></g>
-<g transform="translate(154 101)"><rect width="52" height="26" rx="8" fill="#17163B" stroke="#FB923C" stroke-opacity="0.72" stroke-width="1.2"/><text x="26.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">MQTT</text></g>
-<g transform="translate(212 101)"><rect width="58" height="26" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2"/><text x="29.0" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Docker</text></g>
-<g transform="translate(20 134)"><rect width="77" height="26" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.2"/><text x="38.5" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Streamlit</text></g>
-<g transform="translate(103 134)"><rect width="109" height="26" rx="8" fill="#17163B" stroke="#34D399" stroke-opacity="0.72" stroke-width="1.2"/><text x="54.5" y="17.2" text-anchor="middle" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">Git (Dev Tool)</text></g>
-    <rect x="20" y="188" width="316" height="5" rx="2.5" fill="#1E1B4B"/>
-    <rect x="20" y="188" width="294" height="5" rx="2.5" fill="url(#barEmerald)">
-      <animate attributeName="opacity" values="0.72;1;0.72" dur="2.8s" repeatCount="indefinite"/>
-    </rect>
+  <!-- ROW 3: GENAI, LLMS & AGENTS (FULL WIDTH 856px) -->
+  <g transform="translate(22 468)">
+    <path d="M14 0 H842 L856 14 V92 L842 106 H14 L0 92 V14 Z" fill="url(#shbCardBg)" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.3"/>
+    <text x="22" y="27" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">STACK // GENAI, LLMS &amp; AGENTS</text>
+    <text x="834" y="27" text-anchor="end" fill="#94A3B8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600">Grounded RAG, Local LLMs &amp; R&amp;D</text>
+
+    <g transform="translate(22 44)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600">
+      <rect width="58" height="30" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.75"/><text x="29" y="19.5" text-anchor="middle" fill="#E2E8F0">RAG</text>
+      <rect x="66" width="88" height="30" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.75"/><text x="110" y="19.5" text-anchor="middle" fill="#E2E8F0">ChromaDB</text>
+      <rect x="162" width="96" height="30" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.75"/><text x="210" y="19.5" text-anchor="middle" fill="#E2E8F0">Embeddings</text>
+      <rect x="266" width="68" height="30" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.75"/><text x="300" y="19.5" text-anchor="middle" fill="#E2E8F0">Ollama</text>
+      <rect x="342" width="62" height="30" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.75"/><text x="373" y="19.5" text-anchor="middle" fill="#E2E8F0">Llama</text>
+      <rect x="412" width="62" height="30" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.75"/><text x="443" y="19.5" text-anchor="middle" fill="#E2E8F0">Qwen</text>
+      <rect x="482" width="60" height="30" rx="8" fill="#17163B" stroke="#FB923C" stroke-opacity="0.75"/><text x="512" y="19.5" text-anchor="middle" fill="#E2E8F0">NLLB</text>
+      <rect x="550" width="90" height="30" rx="8" fill="#17163B" stroke="#34D399" stroke-opacity="0.75" stroke-dasharray="4 3"/><text x="595" y="19.5" text-anchor="middle" fill="#E2E8F0">AI Agents</text>
+      <rect x="648" width="142" height="30" rx="8" fill="#17163B" stroke="#34D399" stroke-opacity="0.75" stroke-dasharray="4 3"/><text x="719" y="19.5" text-anchor="middle" fill="#E2E8F0">Agentic Workflows</text>
+    </g>
+    <rect x="22" y="90" width="812" height="4" rx="2" fill="#1E1B4B"/>
+    <rect x="22" y="90" width="700" height="4" rx="2" fill="url(#barCyan)"/>
+  </g>
+
+  <!-- ROW 4: DATA, SYSTEMS & TOOLS (FULL WIDTH 856px) -->
+  <g transform="translate(22 586)">
+    <path d="M14 0 H842 L856 14 V92 L842 106 H14 L0 92 V14 Z" fill="url(#shbCardBg)" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.3"/>
+    <text x="22" y="27" fill="#6EE7B7" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">STACK // DATA, SYSTEMS &amp; TOOLS</text>
+    <text x="834" y="27" text-anchor="end" fill="#94A3B8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600">APIs, Storage &amp; Dev Tools</text>
+
+    <g transform="translate(22 44)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600">
+      <rect width="68" height="30" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.75"/><text x="34" y="19.5" text-anchor="middle" fill="#E2E8F0">Python</text>
+      <rect x="76" width="54" height="30" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.75"/><text x="103" y="19.5" text-anchor="middle" fill="#E2E8F0">SQL</text>
+      <rect x="138" width="96" height="30" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.75"/><text x="186" y="19.5" text-anchor="middle" fill="#E2E8F0">PostgreSQL</text>
+      <rect x="242" width="68" height="30" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.75"/><text x="276" y="19.5" text-anchor="middle" fill="#E2E8F0">SQLite</text>
+      <rect x="318" width="72" height="30" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.75"/><text x="354" y="19.5" text-anchor="middle" fill="#E2E8F0">FastAPI</text>
+      <rect x="398" width="68" height="30" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.75"/><text x="432" y="19.5" text-anchor="middle" fill="#E2E8F0">Django</text>
+      <rect x="474" width="62" height="30" rx="8" fill="#17163B" stroke="#FB923C" stroke-opacity="0.75"/><text x="505" y="19.5" text-anchor="middle" fill="#E2E8F0">MQTT</text>
+      <rect x="544" width="68" height="30" rx="8" fill="#17163B" stroke="#818CF8" stroke-opacity="0.75"/><text x="578" y="19.5" text-anchor="middle" fill="#E2E8F0">Docker</text>
+      <rect x="620" width="84" height="30" rx="8" fill="#17163B" stroke="#22D3EE" stroke-opacity="0.75"/><text x="662" y="19.5" text-anchor="middle" fill="#E2E8F0">Streamlit</text>
+      <rect x="712" width="102" height="30" rx="8" fill="#17163B" stroke="#34D399" stroke-opacity="0.75"/><text x="763" y="19.5" text-anchor="middle" fill="#E2E8F0">Git (Dev Tool)</text>
+    </g>
+    <rect x="22" y="90" width="812" height="4" rx="2" fill="#1E1B4B"/>
+    <rect x="22" y="90" width="780" height="4" rx="2" fill="url(#barEmerald)"/>
   </g>
 </svg>

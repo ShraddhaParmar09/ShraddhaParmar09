@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="32" viewBox="0 0 132 32" role="img" aria-labelledby="pill_documind_t">
+  <title id="pill_documind_t">DocuMind AI</title>
+  <defs>
+    <linearGradient id="pill_documind_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0D24"/><stop offset="1" stop-color="#191746"/>
+    </linearGradient>
+  </defs>
+  <path d="M7 1 H125 L131 7 V25 L125 31 H7 L1 25 V7 Z" fill="url(#pill_documind_bg)" stroke="#818CF8" stroke-opacity="0.68" stroke-width="1.2"/>
+  <circle cx="13" cy="16" r="2.6" fill="#818CF8"/>
+  <text x="70.0" y="20.2" text-anchor="middle" fill="#E0E7FF" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700">DocuMind AI</text>
+</svg>
