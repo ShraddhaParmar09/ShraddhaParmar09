@@ -237,7 +237,7 @@ def _render_language_bar(lang_counts: Counter[str]) -> tuple[str, str]:
     if not lang_counts:
         return (
             "No primary languages yet",
-            '<rect x="18" y="48" width="386" height="6" rx="3" fill="#1E1B4B"/>',
+            '<rect x="18" y="148" width="352" height="7" rx="3.5" fill="#1E1B4B"/>',
         )
 
     top_items = lang_counts.most_common(3)
@@ -249,11 +249,11 @@ def _render_language_bar(lang_counts: Counter[str]) -> tuple[str, str]:
     summary_text = " · ".join(summary_parts)
 
     total_repos = sum(cnt for _, cnt in top_items)
-    total_w = 386.0
+    total_w = 352.0
     gap = 4.0 if len(top_items) > 1 else 0.0
     usable_w = total_w - gap * (len(top_items) - 1)
 
-    bars = ['<rect x="18" y="48" width="386" height="6" rx="3" fill="#1E1B4B"/>']
+    bars = ['<rect x="18" y="148" width="352" height="7" rx="3.5" fill="#1E1B4B"/>']
     cursor_x = 18.0
     for idx, (_, cnt) in enumerate(top_items):
         if idx == len(top_items) - 1:
@@ -262,7 +262,7 @@ def _render_language_bar(lang_counts: Counter[str]) -> tuple[str, str]:
             seg_w = max(8.0, usable_w * (cnt / total_repos))
         color = LANG_COLORS[idx % len(LANG_COLORS)]
         bars.append(
-            f'<rect x="{cursor_x:.1f}" y="48" width="{seg_w:.1f}" height="6" rx="3" fill="{color}"/>'
+            f'<rect x="{cursor_x:.1f}" y="148" width="{seg_w:.1f}" height="7" rx="3.5" fill="{color}"/>'
         )
         cursor_x += seg_w + gap
 
@@ -271,13 +271,13 @@ def _render_language_bar(lang_counts: Counter[str]) -> tuple[str, str]:
 
 def _render_sparkline(weekly_series: list[dict]) -> tuple[str, str, str, str]:
     if not weekly_series:
-        path = "M24 76 L476 76"
+        path = "M18 52 L442 52"
         return path, path.replace(" ", ","), "", ""
 
-    x_start = 24.0
-    x_end = 476.0
-    y_base = 76.0
-    y_top = 22.0
+    x_start = 18.0
+    x_end = 442.0
+    y_base = 52.0
+    y_top = 14.0
     max_val = max(1, max(pt["count"] for pt in weekly_series))
 
     n = len(weekly_series)
@@ -297,9 +297,9 @@ def _render_sparkline(weekly_series: list[dict]) -> tuple[str, str, str, str]:
     peak_idx = max(range(len(coords)), key=lambda i: coords[i][2]["count"])
     px, py, _ = coords[peak_idx]
     lx, ly, _ = coords[-1]
-    nodes_svg = f'<circle cx="{px:.1f}" cy="{py:.1f}" r="4.8" fill="#FB923C" filter="url(#gshGlow)"/>'
+    nodes_svg = f'<circle cx="{px:.1f}" cy="{py:.1f}" r="4.2" fill="#FB923C" filter="url(#gshGlow)"/>'
     if peak_idx != len(coords) - 1:
-        nodes_svg += f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="4.4" fill="#34D399" filter="url(#gshGlow)"/>'
+        nodes_svg += f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="3.8" fill="#34D399" filter="url(#gshGlow)"/>'
 
     month_labels: list[str] = []
     seen_ym: set[tuple[int, int]] = set()
@@ -307,15 +307,15 @@ def _render_sparkline(weekly_series: list[dict]) -> tuple[str, str, str, str]:
     for idx, (x, _, pt) in enumerate(coords):
         dt = datetime.strptime(pt["date"], "%Y-%m-%d")
         ym = (dt.year, dt.month)
-        if ym not in seen_ym and (x - last_mx) >= 56:
+        if ym not in seen_ym and (x - last_mx) >= 52:
             seen_ym.add(ym)
             is_last = idx >= len(coords) - 3
             fill = "#A5F3FC" if is_last else "#94A3B8"
             weight = ' font-weight="700"' if is_last else ""
-            clamped_x = min(456.0, max(24.0, x))
+            clamped_x = min(426.0, max(18.0, x))
             month_labels.append(
-                f'<text x="{clamped_x:.1f}" y="95" fill="{fill}" font-family="Inter, sans-serif" '
-                f'font-size="11"{weight}>{dt.strftime("%b")}</text>'
+                f'<text x="{clamped_x:.1f}" y="69" fill="{fill}" font-family="Inter, sans-serif" '
+                f'font-size="10.5"{weight}>{dt.strftime("%b")}</text>'
             )
             last_mx = clamped_x
 
@@ -323,61 +323,128 @@ def _render_sparkline(weekly_series: list[dict]) -> tuple[str, str, str, str]:
 
 
 def render_stats_hud_svg(user: dict, login: str) -> str:
-    """Render the minimal dark-indigo bento GitHub Telemetry SVG."""
+    """Render the dark-indigo bento GitHub Telemetry & Animated Streak HUD SVG."""
     m = _compute_metrics(user)
     safe_login = escape(login)
-    repo_label = "REPOS" if m["has_private_repos"] else "PUBLIC REPOS"
+    repo_label = "PUBLIC REPOS" if not m["has_private_repos"] else "REPOSITORIES"
+    profile_scope = "Public Profile" if not m["has_private_repos"] else "GitHub Profile"
     lang_summary, lang_bars = _render_language_bar(m["lang_counts"])
+    spark_d, spark_motion, spark_nodes, month_labels = _render_sparkline(m["weekly_series"])
 
-    current_streak_txt = f"{m['current_streak']}d"
-    longest_streak_txt = f"{m['longest_streak']}d"
-    active_days_txt = f"{m['active_days']}d"
+    current_streak_txt = _day_label(m["current_streak"])
+    longest_streak_txt = _day_label(m["longest_streak"])
+    active_days_txt = _day_label(m["active_days"])
 
     desc = (
-        f"Minimal bento GitHub telemetry for {safe_login}: "
+        f"Animated dark-indigo bento HUD displaying live GitHub metrics for {safe_login}: "
         f"{m['repo_count']} repositories, {m['total_contributions']:,} contributions over the last year, "
-        f"{_day_label(m['current_streak'])} current streak, and {_day_label(m['longest_streak'])} longest streak."
+        f"{current_streak_txt} current streak, and {longest_streak_txt} longest streak."
     )
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="218" viewBox="0 0 900 218" role="img" aria-labelledby="gsh-title gsh-desc">
-  <title id="gsh-title">GitHub Telemetry — {safe_login}</title>
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="820" height="326" viewBox="0 0 820 326" role="img" aria-labelledby="gsh-title gsh-desc">
+  <title id="gsh-title">GitHub Telemetry &amp; Animated Streak — {safe_login}</title>
   <desc id="gsh-desc">{desc}</desc>
+  <defs>
+    <linearGradient id="streakFlame" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="0.5" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+    <filter id="gshGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
 
-  <rect x="1" y="1" width="898" height="216" rx="16" fill="#070918" stroke="#2E2A72" stroke-width="1.2"/>
+  <rect x="1" y="1" width="818" height="324" rx="16" fill="#070918" stroke="#2E2A72" stroke-width="1.2"/>
 
-  <!-- Top Header Bar -->
-  <text x="22" y="27" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">@{safe_login}</text>
-  <text x="878" y="27" text-anchor="end" fill="#64748B" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11">{escape(m['joined_str'])} · {escape(m['streak_range'])}</text>
+  <!-- TOP LEFT: PROFILE & REPO TELEMETRY (388 x 176) -->
+  <g transform="translate(20 20)">
+    <rect width="388" height="176" rx="12" fill="#0C0F24" stroke="#232052"/>
+    <text x="18" y="24" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">@{safe_login}</text>
+    <text x="370" y="24" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11">{escape(m['joined_str'])} · {profile_scope}</text>
 
-  <!-- Row 1: 4 Minimal Stat Tiles -->
-  <g transform="translate(20 42)">
-    <rect width="204" height="74" rx="10" fill="#0C0F24" stroke="#232052"/>
-    <text x="16" y="24" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">{repo_label}</text>
-    <text x="16" y="56" fill="#22D3EE" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="25" font-weight="800">{m['repo_count']}</text>
+    <rect x="18" y="42" width="168" height="62" rx="9" fill="#070918" stroke="#2E2A72"/>
+    <text x="32" y="64" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">{repo_label}</text>
+    <text x="32" y="92" fill="#22D3EE" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800">{m['repo_count']}</text>
 
-    <rect x="218" width="204" height="74" rx="10" fill="#0C0F24" stroke="#232052"/>
-    <text x="234" y="24" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">TOTAL (1Y)</text>
-    <text x="234" y="56" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="25" font-weight="800">{m['total_contributions']:,}</text>
+    <rect x="202" y="42" width="168" height="62" rx="9" fill="#070918" stroke="#2E2A72"/>
+    <text x="216" y="64" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">CONTRIBUTIONS (1Y)</text>
+    <text x="216" y="92" fill="#A5B4FC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800">{m['total_contributions']:,}</text>
 
-    <rect x="436" width="204" height="74" rx="10" fill="#0C0F24" stroke="#232052"/>
-    <text x="452" y="24" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">STREAK NOW</text>
-    <text x="452" y="56" fill="#FB923C" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="25" font-weight="800">{current_streak_txt}</text>
-
-    <rect x="654" width="206" height="74" rx="10" fill="#0C0F24" stroke="#232052"/>
-    <text x="670" y="24" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">LONGEST</text>
-    <text x="670" y="56" fill="#A5B4FC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="25" font-weight="800">{longest_streak_txt}</text>
+    <text x="18" y="136" fill="#CBD5E1" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600">Language Mix</text>
+    <text x="370" y="136" text-anchor="end" fill="#94A3B8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12">{lang_summary}</text>
+    {lang_bars}
   </g>
 
-  <!-- Row 2: Active Days + Peak Day (Left) & Language Mix (Right) -->
-  <g transform="translate(20 128)">
-    <rect width="422" height="70" rx="10" fill="#0C0F24" stroke="#232052"/>
-    <text x="18" y="24" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">CADENCE &amp; PEAK</text>
-    <text x="18" y="50" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600"><tspan fill="#34D399" font-weight="700">{active_days_txt} active</tspan> · Peak: {m['peak_text']}</text>
+  <!-- TOP RIGHT: ANIMATED STREAK COUNTER & FLAME (378 x 176) -->
+  <g transform="translate(422 20)">
+    <rect width="378" height="176" rx="12" fill="#0C0F24" stroke="#232052"/>
+    <text x="18" y="24" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">STREAK COUNTER</text>
 
-    <rect x="436" width="424" height="70" rx="10" fill="#0C0F24" stroke="#232052"/>
-    <text x="454" y="24" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">LANGUAGE MIX</text>
-    <text x="840" y="24" text-anchor="end" fill="#CBD5E1" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600">{lang_summary}</text>
-    <g transform="translate(436 0)">{lang_bars}</g>
+    <!-- Animated Gauge -->
+    <g transform="translate(96 102)">
+      <circle r="52" fill="none" stroke="#1E1B4B" stroke-width="7"/>
+      <circle r="52" fill="none" stroke="#FB923C" stroke-width="4.5" stroke-dasharray="210 120" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="41" fill="none" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.4" stroke-dasharray="9 6">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="8s" repeatCount="indefinite"/>
+      </circle>
+
+      <g transform="translate(0 -29)" filter="url(#gshGlow)">
+        <path d="M0 -12 C5 -4 8.5 0 6.5 5.5 C5.5 9.5 3.2 12 0 12 C-3.2 12 -5.5 9.5 -6.5 5.5 C-8.5 0 -4.2 -4.2 -2 -7.5 C-1 -4.2 1 -3.2 0 -12 Z" fill="url(#streakFlame)">
+          <animateTransform attributeName="transform" type="scale" values="1;1.16;0.95;1" dur="1.6s" repeatCount="indefinite"/>
+        </path>
+      </g>
+
+      <text y="6" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800">
+        {current_streak_txt}
+        <animate attributeName="opacity" values="1;0.75;1" dur="2.2s" repeatCount="indefinite"/>
+      </text>
+      <text y="23" text-anchor="middle" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">CURRENT</text>
+    </g>
+
+    <g transform="translate(174 42)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <rect width="186" height="36" rx="8" fill="#070918" stroke="#2E2A72"/>
+      <text x="12" y="15" fill="#94A3B8" font-size="10" font-weight="700">WINDOW</text>
+      <text x="12" y="30" fill="#F8FAFC" font-size="12.5" font-weight="700">{escape(m['streak_range'])}</text>
+
+      <rect y="42" width="186" height="36" rx="8" fill="#070918" stroke="#2E2A72"/>
+      <text x="12" y="57" fill="#94A3B8" font-size="10" font-weight="700">LONGEST STREAK</text>
+      <text x="12" y="72" fill="#FDBA74" font-size="13" font-weight="700">{longest_streak_txt}</text>
+
+      <rect y="84" width="186" height="36" rx="8" fill="#070918" stroke="#2E2A72"/>
+      <text x="12" y="99" fill="#94A3B8" font-size="10" font-weight="700">ACTIVE DAYS (1Y)</text>
+      <text x="12" y="114" fill="#22D3EE" font-size="13" font-weight="700">{active_days_txt}</text>
+    </g>
+  </g>
+
+  <!-- BOTTOM ROW: ANIMATED ACTIVITY CADENCE & PEAK (780 x 96) -->
+  <g transform="translate(20 210)">
+    <rect width="780" height="96" rx="12" fill="#0C0F24" stroke="#232052"/>
+    <text x="18" y="21" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">14-WEEK ACTIVITY PULSE</text>
+
+    <g transform="translate(18 16)">
+      <rect width="460" height="72" rx="8" fill="#070918" stroke="#2E2A72" stroke-width="0.9"/>
+      <line x1="14" y1="18" x2="446" y2="18" stroke="#1E1B4B" stroke-width="1"/>
+      <line x1="14" y1="35" x2="446" y2="35" stroke="#1E1B4B" stroke-width="1"/>
+      <line x1="14" y1="52" x2="446" y2="52" stroke="#1E1B4B" stroke-width="1"/>
+
+      <path d="{spark_d}" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle r="4" fill="#FB923C" filter="url(#gshGlow)">
+        <animateMotion dur="4s" repeatCount="indefinite" path="{spark_motion}"/>
+      </circle>
+
+      {spark_nodes}
+      {month_labels}
+    </g>
+
+    <g transform="translate(496 16)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <rect width="266" height="72" rx="8" fill="#070918" stroke="#2E2A72"/>
+      <text x="16" y="26" fill="#34D399" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700">PEAK ACTIVITY DAY</text>
+      <text x="16" y="50" fill="#F8FAFC" font-size="13.5" font-weight="700">{m['peak_text']}</text>
+    </g>
   </g>
 </svg>
 """

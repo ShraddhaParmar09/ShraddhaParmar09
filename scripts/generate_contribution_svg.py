@@ -135,14 +135,14 @@ def render_contribution_svg(calendar: dict, login: str) -> str:
     date_range = _format_date_range(weeks)
 
     num_weeks = len(weeks)
-    cell = 11.5
-    gap = 3.5
+    cell = 10.6
+    gap = 3.2
     step = cell + gap
-    grid_x = 58.0
-    grid_y = 92.0
+    grid_x = 56.0
+    grid_y = 86.0
     grid_w = num_weeks * step - gap
-    width = max(860, int(round(grid_x + grid_w + 34)))
-    height = 258
+    width = max(820, int(round(grid_x + grid_w + 34)))
+    height = 246
 
     cells_svg: list[str] = []
     month_labels: list[str] = []
@@ -246,8 +246,7 @@ def render_contribution_svg(calendar: dict, login: str) -> str:
     </radialGradient>
   </defs>
 
-  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="20" fill="url(#caBg)" stroke="url(#caBorder)" stroke-width="1.5"/>
-  <ellipse cx="{width * 0.55:.1f}" cy="{height * 0.52:.1f}" rx="{width * 0.36:.1f}" ry="95" fill="url(#caAura)"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="16" fill="#070918" stroke="#2E2A72" stroke-width="1.2"/>
 
   <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
     <circle cx="34" cy="30" r="4.2" fill="#22D3EE">

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="284" viewBox="0 0 900 284" role="img" aria-labelledby="shb-title shb-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="496" viewBox="0 0 820 496" role="img" aria-labelledby="shb-title shb-desc">
   <title id="shb-title">Skills &amp; Focus Areas</title>
-  <desc id="shb-desc">Minimal dark-indigo bento skills matrix pairing a 5-axis focus areas radar with categorized tech stack pills.</desc>
+  <desc id="shb-desc">High-readability dark-indigo bento skills matrix pairing a 5-axis focus areas radar with categorized tech stack pills.</desc>
   <defs>
     <linearGradient id="shbRadarFill" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#22D3EE" stop-opacity="0.32"/>
@@ -8,66 +8,96 @@
     </linearGradient>
   </defs>
 
-  <rect x="1" y="1" width="898" height="282" rx="16" fill="#070918" stroke="#2E2A72" stroke-width="1.2"/>
+  <rect x="1" y="1" width="818" height="494" rx="16" fill="#070918" stroke="#2E2A72" stroke-width="1.2"/>
 
-  <!-- Left Card: Focus Areas Radar (332 x 244) -->
+  <!-- Top Row: Focus Areas Radar + Proof Readout (780 x 210) -->
   <g transform="translate(20 20)">
-    <rect width="332" height="244" rx="12" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
-    <text x="16" y="24" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">FOCUS AREAS</text>
+    <rect width="780" height="210" rx="12" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
+    <text x="18" y="26" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">FOCUS AREAS // RADAR &amp; PROOF</text>
 
-    <g transform="translate(14 14)">
-      <polygon points="152.0,104.9 174.0,120.9 165.6,146.7 138.4,146.7 130.0,120.9" fill="none" stroke="#4F46E5" stroke-opacity="0.3" stroke-width="1"/>
-      <polygon points="152.0,82.4 195.3,113.9 178.8,164.9 125.2,164.9 108.7,113.9" fill="none" stroke="#4F46E5" stroke-opacity="0.35" stroke-width="1"/>
-      <polygon points="152.0,60.0 216.7,107.0 192.0,183.0 112.0,183.0 87.3,107.0" fill="none" stroke="#4F46E5" stroke-opacity="0.45" stroke-width="1"/>
-      <line x1="152" y1="128" x2="152" y2="60" stroke="#6366F1" stroke-opacity="0.28"/><line x1="152" y1="128" x2="216.7" y2="107" stroke="#6366F1" stroke-opacity="0.28"/><line x1="152" y1="128" x2="192" y2="183" stroke="#6366F1" stroke-opacity="0.28"/><line x1="152" y1="128" x2="112" y2="183" stroke="#6366F1" stroke-opacity="0.28"/><line x1="152" y1="128" x2="87.3" y2="107" stroke="#6366F1" stroke-opacity="0.28"/>
-      <polygon points="152.0,65.4 210.2,109.1 187.2,176.4 116.4,177.0 101.6,111.6" fill="url(#shbRadarFill)" stroke="#22D3EE" stroke-width="1.8"/>
-      <circle cx="152" cy="65.4" r="3.5" fill="#22D3EE"/><circle cx="210.2" cy="109.1" r="3.5" fill="#818CF8"/><circle cx="187.2" cy="176.4" r="3.5" fill="#FB923C"/><circle cx="116.4" cy="177" r="3.5" fill="#34D399"/><circle cx="101.6" cy="111.6" r="3.5" fill="#A5B4FC"/>
+    <!-- Radar on left -->
+    <g transform="translate(36 8)">
+      <polygon points="152.0,94.9 174.0,110.9 165.6,136.7 138.4,136.7 130.0,110.9" fill="none" stroke="#4F46E5" stroke-opacity="0.32" stroke-width="1"/>
+      <polygon points="152.0,72.4 195.3,103.9 178.8,154.9 125.2,154.9 108.7,103.9" fill="none" stroke="#4F46E5" stroke-opacity="0.38" stroke-width="1"/>
+      <polygon points="152.0,50.0 216.7,97.0 192.0,173.0 112.0,173.0 87.3,97.0" fill="none" stroke="#4F46E5" stroke-opacity="0.48" stroke-width="1"/>
+      <line x1="152" y1="118" x2="152" y2="50" stroke="#6366F1" stroke-opacity="0.3"/><line x1="152" y1="118" x2="216.7" y2="97" stroke="#6366F1" stroke-opacity="0.3"/><line x1="152" y1="118" x2="192" y2="173" stroke="#6366F1" stroke-opacity="0.3"/><line x1="152" y1="118" x2="112" y2="173" stroke="#6366F1" stroke-opacity="0.3"/><line x1="152" y1="118" x2="87.3" y2="97" stroke="#6366F1" stroke-opacity="0.3"/>
+      <polygon points="152.0,55.4 210.2,99.1 187.2,166.4 116.4,167.0 101.6,101.6" fill="url(#shbRadarFill)" stroke="#22D3EE" stroke-width="2"/>
+      <circle cx="152" cy="55.4" r="3.8" fill="#22D3EE"/><circle cx="210.2" cy="99.1" r="3.8" fill="#818CF8"/><circle cx="187.2" cy="166.4" r="3.8" fill="#FB923C"/><circle cx="116.4" cy="167" r="3.8" fill="#34D399"/><circle cx="101.6" cy="101.6" r="3.8" fill="#A5B4FC"/>
 
-      <text x="152" y="34" text-anchor="middle" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">VISION · 81.7%</text>
-      <text x="222" y="102" text-anchor="start" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">RAG · 100%</text>
-      <text x="206" y="202" text-anchor="middle" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">EDGE · JETSON</text>
-      <text x="96" y="202" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">APIS · SQL</text>
-      <text x="82" y="102" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">AGENTS</text>
+      <text x="152" y="38" text-anchor="middle" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">VISION</text>
+      <text x="226" y="100" text-anchor="start" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">RAG</text>
+      <text x="206" y="191" text-anchor="middle" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">EDGE</text>
+      <text x="98" y="191" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">APIS</text>
+      <text x="78" y="100" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">AGENTS</text>
+    </g>
+
+    <!-- Spacious Proof Readout on right -->
+    <g transform="translate(362 34)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14">
+      <circle cx="6" cy="14" r="4" fill="#22D3EE"/>
+      <text x="20" y="19" fill="#F8FAFC" font-weight="700">Computer Vision</text>
+      <text x="394" y="19" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">81.73% OSV5M</text>
+
+      <circle cx="6" cy="48" r="4" fill="#818CF8"/>
+      <text x="20" y="53" fill="#F8FAFC" font-weight="700">Grounded RAG</text>
+      <text x="394" y="53" text-anchor="end" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">100% SAFE REFUSAL</text>
+
+      <circle cx="6" cy="82" r="4" fill="#FB923C"/>
+      <text x="20" y="87" fill="#F8FAFC" font-weight="700">Edge &amp; Speech AI</text>
+      <text x="394" y="87" text-anchor="end" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">JETSON · HAILO · RTX</text>
+
+      <circle cx="6" cy="116" r="4" fill="#34D399"/>
+      <text x="20" y="121" fill="#F8FAFC" font-weight="700">APIs &amp; Data</text>
+      <text x="394" y="121" text-anchor="end" fill="#6EE7B7" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">FASTAPI · DJANGO · SQL</text>
+
+      <circle cx="6" cy="150" r="4" fill="#A5B4FC"/>
+      <text x="20" y="155" fill="#F8FAFC" font-weight="700">Agents &amp; Tooling</text>
+      <text x="394" y="155" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">EXPLORING · DOCKER · GIT</text>
     </g>
   </g>
 
-  <!-- Right Card: Clean Categorized Stack (512 x 244) -->
-  <g transform="translate(368 20)">
-    <rect width="512" height="244" rx="12" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
-    <text x="18" y="24" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">CORE STACK</text>
+  <!-- Bottom Row: Full-Width Core Stack (780 x 232) -->
+  <g transform="translate(20 244)">
+    <rect width="780" height="232" rx="12" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
+    <text x="18" y="26" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">CORE STACK</text>
 
     <!-- Row 1: Vision & Edge -->
-    <text x="18" y="50" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">VISION, SPEECH &amp; EDGE</text>
-    <g transform="translate(18 58)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600">
-      <rect width="68" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="34" y="17" text-anchor="middle" fill="#E2E8F0">PyTorch</text>
-      <rect x="75" width="84" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="117" y="17" text-anchor="middle" fill="#E2E8F0">TensorFlow</text>
-      <rect x="166" width="54" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="193" y="17" text-anchor="middle" fill="#E2E8F0">YOLO</text>
-      <rect x="227" width="76" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="265" y="17" text-anchor="middle" fill="#E2E8F0">ResNet18</text>
-      <rect x="310" width="104" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="362" y="17" text-anchor="middle" fill="#E2E8F0">NVIDIA Jetson</text>
-      <rect x="421" width="54" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="448" y="17" text-anchor="middle" fill="#E2E8F0">Hailo</text>
+    <text x="18" y="54" fill="#CBD5E1" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">VISION, SPEECH &amp; EDGE</text>
+    <g transform="translate(18 62)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">
+      <rect width="74" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="37" y="18.5" text-anchor="middle" fill="#F8FAFC">PyTorch</text>
+      <rect x="82" width="94" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="129" y="18.5" text-anchor="middle" fill="#F8FAFC">TensorFlow</text>
+      <rect x="184" width="60" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="214" y="18.5" text-anchor="middle" fill="#F8FAFC">YOLO</text>
+      <rect x="252" width="84" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="294" y="18.5" text-anchor="middle" fill="#F8FAFC">ResNet18</text>
+      <rect x="344" width="114" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="401" y="18.5" text-anchor="middle" fill="#F8FAFC">NVIDIA Jetson</text>
+      <rect x="466" width="58" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="495" y="18.5" text-anchor="middle" fill="#F8FAFC">Hailo</text>
+      <rect x="532" width="104" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="584" y="18.5" text-anchor="middle" fill="#F8FAFC">Quantization</text>
+      <rect x="644" width="74" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="681" y="18.5" text-anchor="middle" fill="#F8FAFC">Pruning</text>
     </g>
 
     <!-- Row 2: GenAI & RAG -->
-    <text x="18" y="114" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">GENAI, RAG &amp; OPTIMIZATION</text>
-    <g transform="translate(18 122)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600">
-      <rect width="50" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="25" y="17" text-anchor="middle" fill="#E2E8F0">RAG</text>
-      <rect x="57" width="82" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="98" y="17" text-anchor="middle" fill="#E2E8F0">ChromaDB</text>
-      <rect x="146" width="60" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="176" y="17" text-anchor="middle" fill="#E2E8F0">Ollama</text>
-      <rect x="213" width="106" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="266" y="17" text-anchor="middle" fill="#E2E8F0">Llama · Qwen</text>
-      <rect x="326" width="54" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="353" y="17" text-anchor="middle" fill="#E2E8F0">NLLB</text>
-      <rect x="387" width="88" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="431" y="17" text-anchor="middle" fill="#E2E8F0">Quantization</text>
+    <text x="18" y="116" fill="#CBD5E1" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">GENAI, RAG &amp; MODELS</text>
+    <g transform="translate(18 124)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">
+      <rect width="54" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="27" y="18.5" text-anchor="middle" fill="#F8FAFC">RAG</text>
+      <rect x="62" width="90" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="107" y="18.5" text-anchor="middle" fill="#F8FAFC">ChromaDB</text>
+      <rect x="160" width="98" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="209" y="18.5" text-anchor="middle" fill="#F8FAFC">Embeddings</text>
+      <rect x="266" width="68" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="300" y="18.5" text-anchor="middle" fill="#F8FAFC">Ollama</text>
+      <rect x="342" width="64" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="374" y="18.5" text-anchor="middle" fill="#F8FAFC">Llama</text>
+      <rect x="414" width="62" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="445" y="18.5" text-anchor="middle" fill="#F8FAFC">Qwen</text>
+      <rect x="484" width="58" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="513" y="18.5" text-anchor="middle" fill="#F8FAFC">NLLB</text>
+      <rect x="550" width="88" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="594" y="18.5" text-anchor="middle" fill="#F8FAFC">AI Agents</text>
     </g>
 
-    <!-- Row 3: Systems & Data -->
-    <text x="18" y="178" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">APIS, DATA &amp; INFRA</text>
-    <g transform="translate(18 186)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600">
-      <rect width="64" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="32" y="17" text-anchor="middle" fill="#E2E8F0">Python</text>
-      <rect x="71" width="66" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="104" y="17" text-anchor="middle" fill="#E2E8F0">FastAPI</text>
-      <rect x="144" width="64" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="176" y="17" text-anchor="middle" fill="#E2E8F0">Django</text>
-      <rect x="215" width="88" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="259" y="17" text-anchor="middle" fill="#E2E8F0">PostgreSQL</text>
-      <rect x="310" width="56" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="338" y="17" text-anchor="middle" fill="#E2E8F0">MQTT</text>
-      <rect x="373" width="60" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="403" y="17" text-anchor="middle" fill="#E2E8F0">Docker</text>
-      <rect x="440" width="38" height="26" rx="6" fill="#070918" stroke="#2E2A72"/><text x="459" y="17" text-anchor="middle" fill="#E2E8F0">Git</text>
+    <!-- Row 3: APIs & Data -->
+    <text x="18" y="176" fill="#CBD5E1" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">APIS, DATA &amp; INFRA</text>
+    <g transform="translate(18 184)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">
+      <rect width="70" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="35" y="18.5" text-anchor="middle" fill="#F8FAFC">Python</text>
+      <rect x="78" width="72" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="114" y="18.5" text-anchor="middle" fill="#F8FAFC">FastAPI</text>
+      <rect x="158" width="68" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="192" y="18.5" text-anchor="middle" fill="#F8FAFC">Django</text>
+      <rect x="234" width="96" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="282" y="18.5" text-anchor="middle" fill="#F8FAFC">PostgreSQL</text>
+      <rect x="338" width="64" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="370" y="18.5" text-anchor="middle" fill="#F8FAFC">SQLite</text>
+      <rect x="410" width="62" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="441" y="18.5" text-anchor="middle" fill="#F8FAFC">MQTT</text>
+      <rect x="480" width="84" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="522" y="18.5" text-anchor="middle" fill="#F8FAFC">Streamlit</text>
+      <rect x="572" width="68" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="606" y="18.5" text-anchor="middle" fill="#F8FAFC">Docker</text>
+      <rect x="648" width="44" height="28" rx="7" fill="#070918" stroke="#2E2A72"/><text x="670" y="18.5" text-anchor="middle" fill="#F8FAFC">Git</text>
     </g>
   </g>
 </svg>

@@ -1,48 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="296" viewBox="0 0 900 296" role="img" aria-labelledby="hab-title hab-desc">
-  <title id="hab-title">Right Now, Education &amp; Key Proof</title>
-  <desc id="hab-desc">Minimal dark-indigo bento card displaying Shraddha Parmar's current focus, exploration tracks, education credentials, and key engineering proof.</desc>
-  <rect x="1" y="1" width="898" height="294" rx="16" fill="#070918" stroke="#2E2A72" stroke-width="1.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="404" viewBox="0 0 820 404" role="img" aria-labelledby="hab-title hab-desc">
+  <title id="hab-title">About Me — Right Now, Education &amp; Verified Proof</title>
+  <desc id="hab-desc">High-readability dark-indigo bento card displaying Shraddha Parmar's current focus, education credentials, and verified engineering proof.</desc>
+  <rect x="1" y="1" width="818" height="402" rx="16" fill="#070918" stroke="#2E2A72" stroke-width="1.2"/>
 
   <!-- Header -->
-  <circle cx="24" cy="24" r="3.5" fill="#22D3EE"/>
-  <text x="38" y="28.5" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6">RIGHT NOW</text>
-  <text x="876" y="28.5" text-anchor="end" fill="#64748B" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11">measurable · grounded · edge-ready</text>
+  <circle cx="26" cy="26" r="4" fill="#22D3EE"/>
+  <text x="40" y="31" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.6">ABOUT ME · RIGHT NOW</text>
+  <text x="796" y="31" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">measurable · grounded · edge-ready</text>
 
-  <!-- 4 Clean Status Rows (inspired by minimal bento UI) -->
-  <g transform="translate(20 42)" font-size="13.5">
-    <rect width="860" height="32" rx="8" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
-    <circle cx="16" cy="16" r="3" fill="#22D3EE"/>
-    <text x="30" y="20.5" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">BUILDING</text>
-    <text x="148" y="20.5" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="500">Computer vision &amp; fail-closed RAG pipelines (PyTorch · ChromaDB · FastAPI)</text>
+  <!-- 4 Spacious Status Rows -->
+  <g transform="translate(20 48)" font-size="14.5">
+    <rect width="780" height="38" rx="9" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
+    <circle cx="18" cy="19" r="3.5" fill="#22D3EE"/>
+    <text x="34" y="24" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1">BUILDING</text>
+    <text x="150" y="24" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="500">Computer vision &amp; fail-closed RAG systems (PyTorch · ChromaDB · FastAPI)</text>
 
-    <rect y="38" width="860" height="32" rx="8" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
-    <circle cx="16" cy="54" r="3" fill="#FB923C"/>
-    <text x="30" y="58.5" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">EDGE AI</text>
-    <text x="148" y="58.5" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="500">Quantizing &amp; deploying models for NVIDIA Jetson, RTX &amp; Hailo accelerators</text>
+    <rect y="46" width="780" height="38" rx="9" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
+    <circle cx="18" cy="65" r="3.5" fill="#FB923C"/>
+    <text x="34" y="70" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1">EDGE AI</text>
+    <text x="150" y="70" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="500">Quantizing &amp; deploying models for NVIDIA Jetson, RTX &amp; Hailo accelerators</text>
 
-    <rect y="76" width="860" height="32" rx="8" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
-    <circle cx="16" cy="92" r="3" fill="#34D399"/>
-    <text x="30" y="96.5" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">EXPLORING</text>
-    <text x="148" y="96.5" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="500">Hybrid retrieval, local LLM inference &amp; verified agentic workflows</text>
+    <rect y="92" width="780" height="38" rx="9" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
+    <circle cx="18" cy="111" r="3.5" fill="#34D399"/>
+    <text x="34" y="116" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1">EXPLORING</text>
+    <text x="150" y="116" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="500">Hybrid retrieval, local LLM inference &amp; verified agentic workflows</text>
 
-    <rect y="114" width="860" height="32" rx="8" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
-    <circle cx="16" cy="130" r="3" fill="#A5B4FC"/>
-    <text x="30" y="134.5" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">OPEN TO</text>
-    <text x="148" y="134.5" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="500">AI / ML engineering roles · applied research collaborations</text>
+    <rect y="138" width="780" height="38" rx="9" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
+    <circle cx="18" cy="157" r="3.5" fill="#A5B4FC"/>
+    <text x="34" y="162" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1">OPEN TO</text>
+    <text x="150" y="162" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="500">AI / ML engineering roles · applied research collaborations</text>
   </g>
 
-  <!-- Bottom 2 Minimal Tiles: Education + Key Proof -->
-  <g transform="translate(20 202)">
-    <rect width="422" height="76" rx="10" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
-    <text x="16" y="22" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">EDUCATION</text>
-    <text x="16" y="44" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600">B.E. Computer Engg · LDCE (2022–25) · <tspan fill="#22D3EE">CGPA 8.51</tspan></text>
-    <text x="16" y="63" fill="#CBD5E1" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.8" font-weight="500">Diploma Computer Engg · GPGS Surat (2019–22) · <tspan fill="#A5B4FC" font-weight="600">9.71</tspan></text>
+  <!-- Full-Width Education Card -->
+  <g transform="translate(20 238)">
+    <rect width="780" height="72" rx="10" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
+    <text x="18" y="23" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">EDUCATION</text>
+    <text x="18" y="45" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="600">B.E. Computer Engineering · L.D. College of Engineering (2022–2025) · <tspan fill="#22D3EE" font-weight="700">CGPA 8.51</tspan></text>
+    <text x="18" y="64" fill="#CBD5E1" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="500">Diploma in Computer Engineering · Govt. Polytechnic for Girls, Surat (2019–2022) · <tspan fill="#A5B4FC" font-weight="700">Score 9.71</tspan></text>
   </g>
 
-  <g transform="translate(458 202)">
-    <rect width="422" height="76" rx="10" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
-    <text x="16" y="22" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">VERIFIED PROOF</text>
-    <text x="16" y="44" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600"><tspan fill="#22D3EE">81.73%</tspan> OSV5M Val Acc · <tspan fill="#34D399">100%</tspan> Safe RAG Refusal</text>
-    <text x="16" y="63" fill="#CBD5E1" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.8" font-weight="500">ISRO SAC (Gaganyaan) &amp; Convasys (Smart Home Expo ’26)</text>
+  <!-- Full-Width Verified Proof Card -->
+  <g transform="translate(20 320)">
+    <rect width="780" height="66" rx="10" fill="#0C0F24" stroke="#232052" stroke-width="1"/>
+    <text x="18" y="23" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">VERIFIED PROOF</text>
+    <text x="18" y="48" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="600"><tspan fill="#22D3EE" font-weight="700">81.73%</tspan> OSV5M Val Acc · <tspan fill="#34D399" font-weight="700">100%</tspan> Safe RAG Refusal · <tspan fill="#FDBA74" font-weight="700">ISRO SAC</tspan> &amp; <tspan fill="#A5B4FC" font-weight="700">Convasys LOFT</tspan> Edge AI</text>
   </g>
 </svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="34" viewBox="0 0 900 34" role="img" aria-labelledby="section_connect_t">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="34" viewBox="0 0 820 34" role="img" aria-labelledby="section_connect_t">
   <title id="section_connect_t">05 · LET’S CONNECT</title>
-  <circle cx="10" cy="17" r="3.5" fill="#34D399"/>
-  <text x="24" y="21.5" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.8">05 · LET’S CONNECT</text>
-  <line x1="168" y1="17" x2="896" y2="17" stroke="#2E2A72" stroke-width="1"/>
+  <circle cx="10" cy="17" r="3.8" fill="#34D399"/>
+  <text x="24" y="22" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.6">05 · LET’S CONNECT</text>
+  <line x1="173" y1="17" x2="816" y2="17" stroke="#2E2A72" stroke-width="1"/>
 </svg>
