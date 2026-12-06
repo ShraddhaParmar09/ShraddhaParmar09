@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="304" viewBox="0 0 820 304" role="img" aria-labelledby="hb-title hb-desc">
-  <title id="hb-title">Shraddha Parmar — Applied AI Engineer &amp; Researcher</title>
-  <desc id="hb-desc">Minimal dark-indigo cosmic bento hero banner for Shraddha Parmar, Applied AI Engineer and Researcher.</desc>
+  <title id="hb-title">Shraddha Parmar — AI / ML Engineer &amp; Researcher</title>
+  <desc id="hb-desc">Minimal dark-indigo cosmic bento hero banner for Shraddha Parmar, AI / ML Engineer and Researcher.</desc>
   <defs>
     <linearGradient id="hbSky" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#070918"/>
@@ -49,7 +49,7 @@
 
     <!-- Name & Role -->
     <text x="0" y="80" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Shraddha Parmar</text>
-    <text x="2" y="109" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.8">APPLIED AI ENGINEER  ·  RESEARCHER</text>
+    <text x="2" y="109" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2">AI / ML ENGINEER  ·  RESEARCHER</text>
 
     <!-- Tagline -->
     <text x="2" y="140" fill="#E2E8F0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="500">Building intelligent systems from experimentation</text>
