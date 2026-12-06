@@ -271,13 +271,13 @@ def _render_language_bar(lang_counts: Counter[str]) -> tuple[str, str]:
 
 def _render_sparkline(weekly_series: list[dict]) -> tuple[str, str, str, str]:
     if not weekly_series:
-        path = "M18 52 L442 52"
+        path = "M18 46 L442 46"
         return path, path.replace(" ", ","), "", ""
 
     x_start = 18.0
     x_end = 442.0
-    y_base = 52.0
-    y_top = 14.0
+    y_base = 46.0
+    y_top = 12.0
     max_val = max(1, max(pt["count"] for pt in weekly_series))
 
     n = len(weekly_series)
@@ -314,7 +314,7 @@ def _render_sparkline(weekly_series: list[dict]) -> tuple[str, str, str, str]:
             weight = ' font-weight="700"' if is_last else ""
             clamped_x = min(426.0, max(18.0, x))
             month_labels.append(
-                f'<text x="{clamped_x:.1f}" y="69" fill="{fill}" font-family="Inter, sans-serif" '
+                f'<text x="{clamped_x:.1f}" y="60" fill="{fill}" font-family="Inter, sans-serif" '
                 f'font-size="10.5"{weight}>{dt.strftime("%b")}</text>'
             )
             last_mx = clamped_x
@@ -341,7 +341,7 @@ def render_stats_hud_svg(user: dict, login: str) -> str:
         f"{current_streak_txt} current streak, and {longest_streak_txt} longest streak."
     )
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="820" height="326" viewBox="0 0 820 326" role="img" aria-labelledby="gsh-title gsh-desc">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="820" height="344" viewBox="0 0 820 344" role="img" aria-labelledby="gsh-title gsh-desc">
   <title id="gsh-title">GitHub Telemetry &amp; Animated Streak — {safe_login}</title>
   <desc id="gsh-desc">{desc}</desc>
   <defs>
@@ -356,7 +356,7 @@ def render_stats_hud_svg(user: dict, login: str) -> str:
     </filter>
   </defs>
 
-  <rect x="1" y="1" width="818" height="324" rx="16" fill="#070918" stroke="#2E2A72" stroke-width="1.2"/>
+  <rect x="1" y="1" width="818" height="342" rx="16" fill="#070918" stroke="#2E2A72" stroke-width="1.2"/>
 
   <!-- TOP LEFT: PROFILE & REPO TELEMETRY (388 x 176) -->
   <g transform="translate(20 20)">
@@ -420,16 +420,16 @@ def render_stats_hud_svg(user: dict, login: str) -> str:
     </g>
   </g>
 
-  <!-- BOTTOM ROW: ANIMATED ACTIVITY CADENCE & PEAK (780 x 96) -->
+  <!-- BOTTOM ROW: ANIMATED ACTIVITY CADENCE & PEAK (780 x 114) -->
   <g transform="translate(20 210)">
-    <rect width="780" height="96" rx="12" fill="#0C0F24" stroke="#232052"/>
-    <text x="18" y="21" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">14-WEEK ACTIVITY PULSE</text>
+    <rect width="780" height="114" rx="12" fill="#0C0F24" stroke="#232052"/>
+    <text x="18" y="23" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">14-WEEK ACTIVITY PULSE</text>
 
-    <g transform="translate(18 16)">
-      <rect width="460" height="72" rx="8" fill="#070918" stroke="#2E2A72" stroke-width="0.9"/>
-      <line x1="14" y1="18" x2="446" y2="18" stroke="#1E1B4B" stroke-width="1"/>
-      <line x1="14" y1="35" x2="446" y2="35" stroke="#1E1B4B" stroke-width="1"/>
-      <line x1="14" y1="52" x2="446" y2="52" stroke="#1E1B4B" stroke-width="1"/>
+    <g transform="translate(18 34)">
+      <rect width="460" height="66" rx="8" fill="#070918" stroke="#2E2A72" stroke-width="0.9"/>
+      <line x1="14" y1="12" x2="446" y2="12" stroke="#1E1B4B" stroke-width="1"/>
+      <line x1="14" y1="29" x2="446" y2="29" stroke="#1E1B4B" stroke-width="1"/>
+      <line x1="14" y1="46" x2="446" y2="46" stroke="#1E1B4B" stroke-width="1"/>
 
       <path d="{spark_d}" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       <circle r="4" fill="#FB923C" filter="url(#gshGlow)">
@@ -440,10 +440,10 @@ def render_stats_hud_svg(user: dict, login: str) -> str:
       {month_labels}
     </g>
 
-    <g transform="translate(496 16)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
-      <rect width="266" height="72" rx="8" fill="#070918" stroke="#2E2A72"/>
-      <text x="16" y="26" fill="#34D399" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700">PEAK ACTIVITY DAY</text>
-      <text x="16" y="50" fill="#F8FAFC" font-size="13.5" font-weight="700">{m['peak_text']}</text>
+    <g transform="translate(496 34)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <rect width="266" height="66" rx="8" fill="#070918" stroke="#2E2A72"/>
+      <text x="16" y="25" fill="#34D399" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700">PEAK ACTIVITY DAY</text>
+      <text x="16" y="48" fill="#F8FAFC" font-size="13.5" font-weight="700">{m['peak_text']}</text>
     </g>
   </g>
 </svg>

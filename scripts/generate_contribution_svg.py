@@ -139,10 +139,10 @@ def render_contribution_svg(calendar: dict, login: str) -> str:
     gap = 3.2
     step = cell + gap
     grid_x = 56.0
-    grid_y = 86.0
+    grid_y = 90.0
     grid_w = num_weeks * step - gap
     width = max(820, int(round(grid_x + grid_w + 34)))
-    height = 246
+    height = 250
 
     cells_svg: list[str] = []
     month_labels: list[str] = []

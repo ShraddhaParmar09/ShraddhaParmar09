@@ -44,8 +44,6 @@
   <p>
     <img src="assets/illustrations/project-loft.svg" alt="Convasys Technologies LOFT Smart-Home AI Platform — YOLO, Llama/Qwen, RTX + Hailo, MQTT, PostgreSQL" width="426" />
     <img src="assets/illustrations/project-isro.svg" alt="ISRO SAC Gaganyaan Voice Interaction AI — Quantized and pruned TensorFlow models for NVIDIA Jetson" width="426" />
-  </p>
-  <p>
     <img src="assets/illustrations/experience-infolabz.svg" alt="InfoLabz Python Django Intern (June–July 2024) — Backend web features, REST APIs, Django ORM, and SQLite" width="426" />
   </p>
 </div>
@@ -55,9 +53,9 @@
 <a id="github-statistics"></a>
 <div align="center">
   <img src="assets/banners/section-stats.svg" alt="04 · Contribution Telemetry and Streak" width="100%" />
-  <a href="https://github.com/ShraddhaParmar09"><img src="assets/illustrations/github-stats-hud.svg" alt="GitHub Telemetry and Animated Streak Counter for ShraddhaParmar09: 4 public repos, 25 contributions, 6-day streak" width="100%" /></a>
+  <a href="https://github.com/ShraddhaParmar09"><img src="assets/illustrations/github-stats-hud.svg" alt="GitHub Telemetry and Animated Streak Counter for ShraddhaParmar09: 4 public repos, 28 contributions, 6-day streak" width="100%" /></a>
   <br />
-  <a href="https://github.com/ShraddhaParmar09"><img src="assets/illustrations/contribution-art.svg" alt="Animated GitHub Contribution Telemetry Calendar for ShraddhaParmar09: 25 contributions" width="100%" /></a>
+  <a href="https://github.com/ShraddhaParmar09"><img src="assets/illustrations/contribution-art.svg" alt="Animated GitHub Contribution Telemetry Calendar for ShraddhaParmar09: 28 contributions" width="100%" /></a>
   <p>
     <a href="https://github.com/ShraddhaParmar09"><img src="assets/illustrations/pill-profile.svg" alt="GitHub Profile" height="28" /></a>
     <a href="https://github.com/ShraddhaParmar09?tab=repositories"><img src="assets/illustrations/pill-repos.svg" alt="Repositories" height="28" /></a>
