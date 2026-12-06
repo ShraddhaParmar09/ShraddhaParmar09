@@ -30,9 +30,10 @@
 <a id="featured-projects"></a>
 <div align="center">
   <img src="assets/banners/section-projects.svg" alt="02 · Featured Projects" width="100%" />
-  <a href="https://github.com/ShraddhaParmar09/location-image-classifier-mlops"><img src="assets/illustrations/project-osv5m.svg" alt="OSV5M Location Image Classifier — Country-level geolocation from street-view images with fine-tuned ResNet18, 81.73% val accuracy, 0.7980 macro F1, and FastAPI" width="100%" /></a>
-  <br />
-  <a href="https://github.com/ShraddhaParmar09/DocuMind-AI"><img src="assets/illustrations/project-documind.svg" alt="DocuMind AI — Fail-closed local document Q&amp;A using ChromaDB, Ollama qwen2.5:3b, 100% safe refusal, and 1.000 P@3/R@3/MRR" width="100%" /></a>
+  <p>
+    <a href="https://github.com/ShraddhaParmar09/location-image-classifier-mlops"><img src="assets/illustrations/project-osv5m.svg" alt="Location Image Classifier (OSV5M) — 81.73% val accuracy, 0.7980 macro F1, ResNet18 + FastAPI" width="405" /></a>
+    <a href="https://github.com/ShraddhaParmar09/DocuMind-AI"><img src="assets/illustrations/project-documind.svg" alt="DocuMind AI — Fail-closed local RAG with 100% safe refusal and 1.000 P@3 / R@3 / MRR" width="405" /></a>
+  </p>
 </div>
 
 <br />
@@ -40,11 +41,13 @@
 <a id="experience"></a>
 <div align="center">
   <img src="assets/banners/section-experience.svg" alt="03 · Experience" width="100%" />
-  <img src="assets/illustrations/project-loft.svg" alt="Convasys Technologies LOFT Smart-Home AI Platform — YOLO, Llama/Qwen, NLLB, NVIDIA RTX + Hailo, MQTT, PostgreSQL" width="100%" />
-  <br />
-  <img src="assets/illustrations/project-isro.svg" alt="ISRO Space Applications Centre Gaganyaan Voice Interaction AI — Quantized and pruned TensorFlow models for NVIDIA Jetson" width="100%" />
-  <br />
-  <img src="assets/illustrations/experience-infolabz.svg" alt="InfoLabz Python Django Intern (June–July 2024) — Backend web features, REST APIs, Django ORM, and SQLite" width="100%" />
+  <p>
+    <img src="assets/illustrations/project-loft.svg" alt="Convasys Technologies LOFT Smart-Home AI Platform — YOLO, Llama/Qwen, RTX + Hailo, MQTT, PostgreSQL" width="405" />
+    <img src="assets/illustrations/project-isro.svg" alt="ISRO SAC Gaganyaan Voice Interaction AI — Quantized and pruned TensorFlow models for NVIDIA Jetson" width="405" />
+  </p>
+  <p>
+    <img src="assets/illustrations/experience-infolabz.svg" alt="InfoLabz Python Django Intern (June–July 2024) — Backend web features, REST APIs, Django ORM, and SQLite" width="405" />
+  </p>
 </div>
 
 <br />

@@ -1,28 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="202" viewBox="0 0 820 202" role="img" aria-labelledby="loft-title loft-desc">
-  <title id="loft-title">01 · Convasys Technologies — LOFT Smart-Home AI Platform</title>
-  <desc id="loft-desc">AI/ML Research Intern building edge vision, conversational AI, and sensor automation for LOFT demonstrated at Smart Home Expo 2026 in Mumbai.</desc>
-  <rect x="1" y="1" width="818" height="200" rx="16" fill="#070918" stroke="#2E2A72" stroke-width="1.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="236" viewBox="0 0 442 236" role="img" aria-labelledby="loft-title loft-desc">
+  <title id="loft-title">01 · Convasys Technologies — LOFT Smart-Home AI</title>
+  <desc id="loft-desc">AI/ML Research Intern building edge vision, voice, and sensor automation for LOFT demonstrated at Smart Home Expo 2026 in Mumbai.</desc>
+  <rect x="1" y="1" width="440" height="234" rx="14" fill="#070918" stroke="#2E2A72" stroke-width="1.2"/>
 
-  <g transform="translate(24 22)">
-    <text x="0" y="14" fill="#FB923C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">01 · CONVASYS TECHNOLOGIES  <tspan fill="#94A3B8" font-weight="600">// FEB – MAY 2026</tspan></text>
-    <text x="772" y="14" text-anchor="end" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">SMART HOME EXPO 2026</text>
+  <text x="20" y="28" fill="#FB923C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">01  <tspan fill="#94A3B8" font-weight="600">CONVASYS · FEB – MAY 2026</tspan></text>
 
-    <text x="0" y="46" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20.5" font-weight="800">LOFT Smart-Home AI Platform <tspan fill="#22D3EE" font-size="14.5" font-weight="700">· AI/ML Research Intern</tspan></text>
+  <text x="20" y="58" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800">LOFT Smart-Home AI</text>
+  <text x="20" y="79" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">AI/ML Research Intern · Smart Home Expo 2026</text>
 
-    <g transform="translate(0 70)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.2" fill="#CBD5E1">
-      <circle cx="5" cy="6" r="3" fill="#22D3EE"/>
-      <text x="18" y="11">Built real-time <tspan fill="#F8FAFC" font-weight="600">YOLO</tspan> CCTV detection, <tspan fill="#F8FAFC" font-weight="600">Llama / Qwen</tspan> assistants &amp; <tspan fill="#F8FAFC" font-weight="600">NLLB</tspan> translation workflows.</text>
-      <circle cx="5" cy="34" r="3" fill="#FB923C"/>
-      <text x="18" y="39">Deployed edge AI on <tspan fill="#F8FAFC" font-weight="600">NVIDIA RTX</tspan> GPUs &amp; <tspan fill="#F8FAFC" font-weight="600">Hailo</tspan> accelerators with <tspan fill="#F8FAFC" font-weight="600">MQTT</tspan> + <tspan fill="#F8FAFC" font-weight="600">PostgreSQL / SQLite</tspan>.</text>
-    </g>
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#CBD5E1">
+    <text x="20" y="110">Built real-time YOLO CCTV detection, Llama/Qwen</text>
+    <text x="20" y="130">voice assistants &amp; NLLB translation on NVIDIA RTX</text>
+    <text x="20" y="150">and Hailo edge targets with MQTT + PostgreSQL.</text>
+  </g>
 
-    <g transform="translate(0 132)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600">
-      <rect width="60" height="28" rx="7" fill="#0C0F24" stroke="#2E2A72"/><text x="30" y="18.5" text-anchor="middle" fill="#F8FAFC">YOLO</text>
-      <rect x="68" width="98" height="28" rx="7" fill="#0C0F24" stroke="#2E2A72"/><text x="117" y="18.5" text-anchor="middle" fill="#F8FAFC">Llama / Qwen</text>
-      <rect x="174" width="58" height="28" rx="7" fill="#0C0F24" stroke="#2E2A72"/><text x="203" y="18.5" text-anchor="middle" fill="#F8FAFC">NLLB</text>
-      <rect x="240" width="96" height="28" rx="7" fill="#0C0F24" stroke="#2E2A72"/><text x="288" y="18.5" text-anchor="middle" fill="#F8FAFC">RTX + Hailo</text>
-      <rect x="344" width="62" height="28" rx="7" fill="#0C0F24" stroke="#2E2A72"/><text x="375" y="18.5" text-anchor="middle" fill="#F8FAFC">MQTT</text>
-      <rect x="414" width="94" height="28" rx="7" fill="#0C0F24" stroke="#2E2A72"/><text x="461" y="18.5" text-anchor="middle" fill="#F8FAFC">PostgreSQL</text>
-    </g>
+  <g transform="translate(20 182)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600">
+    <rect width="54" height="26" rx="6" fill="#0C0F24" stroke="#2E2A72"/><text x="27" y="17" text-anchor="middle" fill="#E2E8F0">YOLO</text>
+    <rect x="61" width="90" height="26" rx="6" fill="#0C0F24" stroke="#2E2A72"/><text x="106" y="17" text-anchor="middle" fill="#E2E8F0">Llama/Qwen</text>
+    <rect x="158" width="84" height="26" rx="6" fill="#0C0F24" stroke="#2E2A72"/><text x="200" y="17" text-anchor="middle" fill="#E2E8F0">RTX + Hailo</text>
+    <rect x="249" width="56" height="26" rx="6" fill="#0C0F24" stroke="#2E2A72"/><text x="277" y="17" text-anchor="middle" fill="#E2E8F0">MQTT</text>
+    <rect x="312" width="84" height="26" rx="6" fill="#0C0F24" stroke="#2E2A72"/><text x="354" y="17" text-anchor="middle" fill="#E2E8F0">PostgreSQL</text>
   </g>
 </svg>
