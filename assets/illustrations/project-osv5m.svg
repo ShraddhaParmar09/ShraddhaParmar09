@@ -6,13 +6,13 @@
   <text x="20" y="28" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">01  <tspan fill="#94A3B8" font-weight="600">COMPUTER VISION · 81.73% ACC</tspan></text>
   <text x="422" y="28" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700">↗</text>
 
-  <text x="20" y="58" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800">Location Image Classifier</text>
-  <text x="20" y="79" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">street-view geolocation · 0.7980 macro F1</text>
+  <text x="20" y="58" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800">OSV5M Location Classifier</text>
+  <text x="20" y="79" fill="#22D3EE" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">country geolocation from street-view images</text>
 
   <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#CBD5E1">
-    <text x="20" y="110">Sequence-aware 1,000-image OSV5M split (10 countries)</text>
-    <text x="20" y="130">with zero location leakage, fine-tuned ResNet18, and</text>
-    <text x="20" y="150">real-time FastAPI top-3 inference + automated tests.</text>
+    <text x="20" y="110">Predicts top-3 countries from street-view photos</text>
+    <text x="20" y="130">across 10 classes (1,000-image pilot, 0 leak split).</text>
+    <text x="20" y="150"><tspan fill="#F8FAFC" font-weight="700">81.73%</tspan> val acc · <tspan fill="#22D3EE" font-weight="700">0.7980 F1</tspan> · FastAPI + 4 tests.</text>
   </g>
 
   <g transform="translate(20 182)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600">

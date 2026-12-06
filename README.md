@@ -31,8 +31,8 @@
 <div align="center">
   <img src="assets/banners/section-projects.svg" alt="02 · Featured Projects" width="100%" />
   <p>
-    <a href="https://github.com/ShraddhaParmar09/location-image-classifier-mlops"><img src="assets/illustrations/project-osv5m.svg" alt="Location Image Classifier (OSV5M) — 81.73% val accuracy, 0.7980 macro F1, ResNet18 + FastAPI" width="405" /></a>
-    <a href="https://github.com/ShraddhaParmar09/DocuMind-AI"><img src="assets/illustrations/project-documind.svg" alt="DocuMind AI — Fail-closed local RAG with 100% safe refusal and 1.000 P@3 / R@3 / MRR" width="405" /></a>
+    <a href="https://github.com/ShraddhaParmar09/location-image-classifier-mlops"><img src="assets/illustrations/project-osv5m.svg" alt="Location Image Classifier (OSV5M) — 81.73% val accuracy, 0.7980 macro F1, ResNet18 + FastAPI" width="426" /></a>
+    <a href="https://github.com/ShraddhaParmar09/DocuMind-AI"><img src="assets/illustrations/project-documind.svg" alt="DocuMind AI — Fail-closed local RAG with 100% safe refusal and 1.000 P@3 / R@3 / MRR" width="426" /></a>
   </p>
 </div>
 
@@ -42,11 +42,11 @@
 <div align="center">
   <img src="assets/banners/section-experience.svg" alt="03 · Experience" width="100%" />
   <p>
-    <img src="assets/illustrations/project-loft.svg" alt="Convasys Technologies LOFT Smart-Home AI Platform — YOLO, Llama/Qwen, RTX + Hailo, MQTT, PostgreSQL" width="405" />
-    <img src="assets/illustrations/project-isro.svg" alt="ISRO SAC Gaganyaan Voice Interaction AI — Quantized and pruned TensorFlow models for NVIDIA Jetson" width="405" />
+    <img src="assets/illustrations/project-loft.svg" alt="Convasys Technologies LOFT Smart-Home AI Platform — YOLO, Llama/Qwen, RTX + Hailo, MQTT, PostgreSQL" width="426" />
+    <img src="assets/illustrations/project-isro.svg" alt="ISRO SAC Gaganyaan Voice Interaction AI — Quantized and pruned TensorFlow models for NVIDIA Jetson" width="426" />
   </p>
   <p>
-    <img src="assets/illustrations/experience-infolabz.svg" alt="InfoLabz Python Django Intern (June–July 2024) — Backend web features, REST APIs, Django ORM, and SQLite" width="405" />
+    <img src="assets/illustrations/experience-infolabz.svg" alt="InfoLabz Python Django Intern (June–July 2024) — Backend web features, REST APIs, Django ORM, and SQLite" width="426" />
   </p>
 </div>
 

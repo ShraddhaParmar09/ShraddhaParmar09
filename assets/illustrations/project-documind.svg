@@ -7,12 +7,12 @@
   <text x="422" y="28" text-anchor="end" fill="#818CF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700">↗</text>
 
   <text x="20" y="58" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800">DocuMind AI</text>
-  <text x="20" y="79" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">fail-closed local Q&amp;A · 1.000 P@3 / R@3 / MRR</text>
+  <text x="20" y="79" fill="#A5B4FC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">ask your documents · evidence-backed answers</text>
 
   <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#CBD5E1">
-    <text x="20" y="110">Local .txt &amp; .pdf engine answering only when every</text>
-    <text x="20" y="130">claim passes quote matching &amp; entailment checks.</text>
-    <text x="20" y="150">100% (8/8) answerable · 100% (8/8) safe refusal.</text>
+    <text x="20" y="110">Local .txt &amp; .pdf Q&amp;A that verifies every LLM claim</text>
+    <text x="20" y="130">against exact source quotes and cites PDF pages.</text>
+    <text x="20" y="150"><tspan fill="#34D399" font-weight="700">100%</tspan> safe refusal · <tspan fill="#A5B4FC" font-weight="700">1.000</tspan> P@3 / R@3 / MRR.</text>
   </g>
 
   <g transform="translate(20 182)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600">
