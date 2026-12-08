@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="344" viewBox="0 0 820 344" role="img" aria-labelledby="gsh-title gsh-desc">
   <title id="gsh-title">GitHub Telemetry &amp; Animated Streak — ShraddhaParmar09</title>
-  <desc id="gsh-desc">Animated dark-indigo bento HUD displaying live GitHub metrics for ShraddhaParmar09: 4 repositories, 30 contributions over the last year, 6 Days current streak, and 6 Days longest streak.</desc>
+  <desc id="gsh-desc">Animated dark-indigo bento HUD displaying live GitHub metrics for ShraddhaParmar09: 4 repositories, 30 contributions over the last year, 0 Days current streak, and 6 Days longest streak.</desc>
   <defs>
     <linearGradient id="streakFlame" x1="0.5" y1="0" x2="0.5" y2="1">
       <stop offset="0" stop-color="#FDE68A"/>
@@ -56,7 +56,7 @@
       </g>
 
       <text y="6" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800">
-        6 Days
+        0 Days
         <animate attributeName="opacity" values="1;0.75;1" dur="2.2s" repeatCount="indefinite"/>
       </text>
       <text y="23" text-anchor="middle" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">CURRENT</text>
@@ -65,7 +65,7 @@
     <g transform="translate(174 42)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
       <rect width="186" height="36" rx="8" fill="#070918" stroke="#2E2A72"/>
       <text x="12" y="15" fill="#94A3B8" font-size="10" font-weight="700">WINDOW</text>
-      <text x="12" y="30" fill="#F8FAFC" font-size="12.5" font-weight="700">Dec 1 – Dec 6, 2026</text>
+      <text x="12" y="30" fill="#F8FAFC" font-size="12.5" font-weight="700">No active streak</text>
 
       <rect y="42" width="186" height="36" rx="8" fill="#070918" stroke="#2E2A72"/>
       <text x="12" y="57" fill="#94A3B8" font-size="10" font-weight="700">LONGEST STREAK</text>
