@@ -88,13 +88,13 @@
       <line x1="14" y1="29" x2="446" y2="29" stroke="#1E1B4B" stroke-width="1"/>
       <line x1="14" y1="46" x2="446" y2="46" stroke="#1E1B4B" stroke-width="1"/>
 
-      <path d="M18.0 46.0 L50.6 35.8 L83.2 46.0 L115.8 46.0 L148.5 42.6 L181.1 46.0 L213.7 35.8 L246.3 32.4 L278.9 46.0 L311.5 46.0 L344.2 46.0 L376.8 12.0 L409.4 15.4 L442.0 46.0" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M18.0 35.8 L50.6 46.0 L83.2 46.0 L115.8 42.6 L148.5 46.0 L181.1 35.8 L213.7 32.4 L246.3 46.0 L278.9 46.0 L311.5 46.0 L344.2 12.0 L376.8 15.4 L409.4 46.0 L442.0 46.0" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       <circle r="4" fill="#FB923C" filter="url(#gshGlow)">
-        <animateMotion dur="4s" repeatCount="indefinite" path="M18.0,46.0 L50.6,35.8 L83.2,46.0 L115.8,46.0 L148.5,42.6 L181.1,46.0 L213.7,35.8 L246.3,32.4 L278.9,46.0 L311.5,46.0 L344.2,46.0 L376.8,12.0 L409.4,15.4 L442.0,46.0"/>
+        <animateMotion dur="4s" repeatCount="indefinite" path="M18.0,35.8 L50.6,46.0 L83.2,46.0 L115.8,42.6 L148.5,46.0 L181.1,35.8 L213.7,32.4 L246.3,46.0 L278.9,46.0 L311.5,46.0 L344.2,12.0 L376.8,15.4 L409.4,46.0 L442.0,46.0"/>
       </circle>
 
-      <circle cx="376.8" cy="12.0" r="4.2" fill="#FB923C" filter="url(#gshGlow)"/><circle cx="442.0" cy="46.0" r="3.8" fill="#34D399" filter="url(#gshGlow)"/>
-      <text x="18.0" y="60" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Sep</text><text x="83.2" y="60" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Oct</text><text x="246.3" y="60" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Nov</text><text x="376.8" y="60" fill="#A5F3FC" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">Dec</text>
+      <circle cx="344.2" cy="12.0" r="4.2" fill="#FB923C" filter="url(#gshGlow)"/><circle cx="442.0" cy="46.0" r="3.8" fill="#34D399" filter="url(#gshGlow)"/>
+      <text x="18.0" y="60" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Sep</text><text x="83.2" y="60" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Oct</text><text x="213.7" y="60" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Nov</text><text x="344.2" y="60" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Dec</text>
     </g>
 
     <g transform="translate(496 34)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
