@@ -94,7 +94,7 @@
       </circle>
 
       <circle cx="442.0" cy="12.0" r="4.2" fill="#FB923C" filter="url(#gshGlow)"/>
-      <text x="18.0" y="60" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Oct</text><text x="181.1" y="60" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Nov</text><text x="311.5" y="60" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Dec</text>
+      <text x="18.0" y="60" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Oct</text><text x="181.1" y="60" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Nov</text><text x="311.5" y="60" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Dec</text><text x="426.0" y="60" fill="#A5F3FC" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">Jan</text>
     </g>
 
     <g transform="translate(496 34)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
