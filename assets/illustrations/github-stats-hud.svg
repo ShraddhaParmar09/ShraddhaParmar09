@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="344" viewBox="0 0 820 344" role="img" aria-labelledby="gsh-title gsh-desc">
   <title id="gsh-title">GitHub Telemetry &amp; Animated Streak — ShraddhaParmar09</title>
-  <desc id="gsh-desc">Animated dark-indigo bento HUD displaying live GitHub metrics for ShraddhaParmar09: 6 repositories, 50 contributions over the last year, 0 Days current streak, and 6 Days longest streak.</desc>
+  <desc id="gsh-desc">Animated dark-indigo bento HUD displaying live GitHub metrics for ShraddhaParmar09: 6 repositories, 51 contributions over the last year, 1 Day current streak, and 6 Days longest streak.</desc>
   <defs>
     <linearGradient id="streakFlame" x1="0.5" y1="0" x2="0.5" y2="1">
       <stop offset="0" stop-color="#FDE68A"/>
@@ -27,7 +27,7 @@
 
     <rect x="202" y="42" width="168" height="62" rx="9" fill="#070918" stroke="#2E2A72"/>
     <text x="216" y="64" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">CONTRIBUTIONS (1Y)</text>
-    <text x="216" y="92" fill="#A5B4FC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800">50</text>
+    <text x="216" y="92" fill="#A5B4FC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800">51</text>
 
     <text x="18" y="136" fill="#CBD5E1" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600">Language Mix</text>
     <text x="370" y="136" text-anchor="end" fill="#94A3B8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12">Python (4) · Java (1) · JavaScript (1)</text>
@@ -56,7 +56,7 @@
       </g>
 
       <text y="6" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800">
-        0 Days
+        1 Day
         <animate attributeName="opacity" values="1;0.75;1" dur="2.2s" repeatCount="indefinite"/>
       </text>
       <text y="23" text-anchor="middle" fill="#FDBA74" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">CURRENT</text>
@@ -65,7 +65,7 @@
     <g transform="translate(174 42)" font-family="Inter, 'Segoe UI', Arial, sans-serif">
       <rect width="186" height="36" rx="8" fill="#070918" stroke="#2E2A72"/>
       <text x="12" y="15" fill="#94A3B8" font-size="10" font-weight="700">WINDOW</text>
-      <text x="12" y="30" fill="#F8FAFC" font-size="12.5" font-weight="700">No active streak</text>
+      <text x="12" y="30" fill="#F8FAFC" font-size="12.5" font-weight="700">Jan 2, 2027</text>
 
       <rect y="42" width="186" height="36" rx="8" fill="#070918" stroke="#2E2A72"/>
       <text x="12" y="57" fill="#94A3B8" font-size="10" font-weight="700">LONGEST STREAK</text>
@@ -73,7 +73,7 @@
 
       <rect y="84" width="186" height="36" rx="8" fill="#070918" stroke="#2E2A72"/>
       <text x="12" y="99" fill="#94A3B8" font-size="10" font-weight="700">ACTIVE DAYS (1Y)</text>
-      <text x="12" y="114" fill="#22D3EE" font-size="13" font-weight="700">14 Days</text>
+      <text x="12" y="114" fill="#22D3EE" font-size="13" font-weight="700">15 Days</text>
     </g>
   </g>
 
@@ -88,9 +88,9 @@
       <line x1="14" y1="29" x2="446" y2="29" stroke="#1E1B4B" stroke-width="1"/>
       <line x1="14" y1="46" x2="446" y2="46" stroke="#1E1B4B" stroke-width="1"/>
 
-      <path d="M18.0 46.0 L50.6 46.0 L83.2 44.0 L115.8 46.0 L148.5 40.0 L181.1 38.0 L213.7 46.0 L246.3 46.0 L278.9 46.0 L311.5 26.0 L344.2 28.0 L376.8 46.0 L409.4 40.0 L442.0 12.0" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M18.0 46.0 L50.6 46.0 L83.2 44.1 L115.8 46.0 L148.5 40.3 L181.1 38.4 L213.7 46.0 L246.3 46.0 L278.9 46.0 L311.5 27.1 L344.2 29.0 L376.8 46.0 L409.4 40.3 L442.0 12.0" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       <circle r="4" fill="#FB923C" filter="url(#gshGlow)">
-        <animateMotion dur="4s" repeatCount="indefinite" path="M18.0,46.0 L50.6,46.0 L83.2,44.0 L115.8,46.0 L148.5,40.0 L181.1,38.0 L213.7,46.0 L246.3,46.0 L278.9,46.0 L311.5,26.0 L344.2,28.0 L376.8,46.0 L409.4,40.0 L442.0,12.0"/>
+        <animateMotion dur="4s" repeatCount="indefinite" path="M18.0,46.0 L50.6,46.0 L83.2,44.1 L115.8,46.0 L148.5,40.3 L181.1,38.4 L213.7,46.0 L246.3,46.0 L278.9,46.0 L311.5,27.1 L344.2,29.0 L376.8,46.0 L409.4,40.3 L442.0,12.0"/>
       </circle>
 
       <circle cx="442.0" cy="12.0" r="4.2" fill="#FB923C" filter="url(#gshGlow)"/>
